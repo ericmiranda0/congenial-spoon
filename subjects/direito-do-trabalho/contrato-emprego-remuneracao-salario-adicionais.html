@@ -1,0 +1,1685 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Direito do Trabalho – Contrato de Trabalho, Remuneração, Salário &amp; Adicionais | Resumo Consolidado 04</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../../base-style.css">
+
+  <style>
+    /* Identidade Visual: Direito do Trabalho (Âmbar Dourado / Terracota) */
+    :root {
+      --p-700: #78350F;
+      --p-600: #B45309;
+      --p-500: #F59E0B;
+      --p-400: #FBBF24;
+      --p-100: #FEF3C7;
+      --p-50: #FFFBEB;
+      --primary: #F59E0B;
+      --primary-dark: #78350F;
+      --accent-gold: #D4AF37;
+      --accent-teal: #0D9488;
+      --bg-card: #ffffff;
+      --text-main: #1f2937;
+      --text-muted: #4b5563;
+      --border-color: #e5e7eb;
+    }
+
+    [data-theme="dark"] {
+      --bg-card: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-color: #334155;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-main, #f8fafc);
+      color: var(--text-main);
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--p-700) 0%, #1c130b 100%);
+      color: white;
+      padding: 70px 20px 50px;
+      text-align: center;
+      border-radius: 0 0 35px 35px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .header-content {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+      padding: 6px 18px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    header h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin: 20px 0 12px;
+      font-weight: 800;
+      line-height: 1.18;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      font-family: 'Lora', serif;
+      font-size: 1.12rem;
+      opacity: 0.92;
+      max-width: 860px;
+      margin: 0 auto 24px;
+      font-style: italic;
+    }
+
+    .meta {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .meta span {
+      background: rgba(255, 255, 255, 0.12);
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 30px 20px 60px;
+    }
+
+    section {
+      background: var(--bg-card);
+      border-radius: 18px;
+      padding: 35px;
+      margin-bottom: 35px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    }
+
+    .section-label {
+      color: var(--p-600);
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    [data-theme="dark"] .section-label {
+      color: var(--p-400);
+    }
+
+    h2 {
+      font-family: 'Outfit', sans-serif;
+      color: var(--p-700);
+      font-size: 1.85rem;
+      margin-top: 5px;
+      margin-bottom: 20px;
+      border-left: 6px solid var(--p-500);
+      padding-left: 15px;
+      line-height: 1.3;
+    }
+
+    [data-theme="dark"] h2 {
+      color: var(--p-400);
+    }
+
+    h3 {
+      font-family: 'Outfit', sans-serif;
+      color: var(--p-600);
+      font-size: 1.32rem;
+      margin-top: 28px;
+      margin-bottom: 12px;
+    }
+
+    [data-theme="dark"] h3 {
+      color: #fbbf24;
+    }
+
+    h4 {
+      font-family: 'Outfit', sans-serif;
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 1.08rem;
+      color: var(--p-700);
+    }
+
+    [data-theme="dark"] h4 {
+      color: #fcd34d;
+    }
+
+    ul, ol {
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    /* Objetivos de Aprendizagem */
+    .objectives-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .objective-item {
+      background: var(--p-50);
+      border: 1px solid #fde68a;
+      border-left: 5px solid var(--p-600);
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 0.95rem;
+    }
+
+    [data-theme="dark"] .objective-item {
+      background: rgba(245, 158, 11, 0.08);
+      border-color: rgba(245, 158, 11, 0.25);
+    }
+
+    .objective-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 800;
+      color: var(--p-600);
+      font-size: 0.8rem;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    [data-theme="dark"] .objective-num {
+      color: var(--p-400);
+    }
+
+    /* Explanação em 3 Níveis */
+    .level-container {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin: 20px 0;
+    }
+
+    .level-box {
+      padding: 18px 22px;
+      border-radius: 12px;
+      border-left: 5px solid;
+    }
+
+    .level-1 {
+      background: rgba(245, 158, 11, 0.08);
+      border-color: #f59e0b;
+    }
+
+    .level-2 {
+      background: rgba(13, 148, 136, 0.08);
+      border-color: #0d9488;
+    }
+
+    .level-3 {
+      background: rgba(120, 53, 15, 0.08);
+      border-color: #78350F;
+    }
+
+    [data-theme="dark"] .level-3 {
+      background: rgba(245, 158, 11, 0.14);
+      border-color: #f59e0b;
+    }
+
+    .level-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .level-1 .level-title { color: #b45309; }
+    .level-2 .level-title { color: #0f766e; }
+    .level-3 .level-title { color: #78350F; }
+    [data-theme="dark"] .level-1 .level-title { color: #fbbf24; }
+    [data-theme="dark"] .level-2 .level-title { color: #2dd4bf; }
+    [data-theme="dark"] .level-3 .level-title { color: #fcd34d; }
+
+    /* Lei Seca Interativa */
+    .artigo {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      margin: 15px 0;
+      padding: 14px 18px;
+      transition: all 0.25s ease;
+    }
+
+    .artigo summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-family: 'Outfit', sans-serif;
+      color: var(--p-700);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: transparent;
+      padding: 4px 0;
+    }
+
+    [data-theme="dark"] .artigo summary {
+      color: var(--p-400);
+    }
+
+    .artigo summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .artigo summary::after {
+      content: '➕';
+      font-size: 0.88rem;
+      flex-shrink: 0;
+    }
+
+    .artigo[open] summary::after {
+      content: '➖';
+    }
+
+    .lei-seca {
+      background: #0F172A;
+      color: #E2E8F0;
+      padding: 18px 20px;
+      border-radius: 10px;
+      margin-top: 14px;
+      border-left: 4px solid var(--p-500);
+      font-family: 'Lora', serif;
+      font-size: 0.97rem;
+      line-height: 1.75;
+    }
+
+    .lei-seca .kw {
+      background: rgba(245, 158, 11, 0.22);
+      color: #FDE68A;
+      border-color: rgba(245, 158, 11, 0.45);
+    }
+
+    .lei-comentario {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.2);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      color: #CBD5E1;
+    }
+
+    .kw {
+      font-weight: 700;
+      color: #92400e;
+      background: #fef3c7;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.86em;
+    }
+
+    [data-theme="dark"] .kw {
+      background: rgba(245, 158, 11, 0.22);
+      color: #fcd34d;
+    }
+
+    /* Grids e Cards */
+    .grid2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin: 20px 0;
+    }
+
+    .grid3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin: 20px 0;
+    }
+
+    .card {
+      background: var(--bg-card);
+      padding: 22px;
+      border-radius: 14px;
+      border: 1px solid var(--border-color);
+      border-top: 4px solid var(--p-500);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    }
+
+    .card.gold { border-top-color: var(--accent-gold); }
+    .card.teal { border-top-color: var(--accent-teal); }
+    .card.dark { border-top-color: var(--p-700); }
+
+    /* Boxes Informativos Coloridos */
+    .box-info {
+      position: relative;
+      padding: 20px 24px;
+      border-radius: 14px;
+      margin: 22px 0;
+      border: 1px solid;
+    }
+
+    .box-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      text-transform: uppercase;
+      color: white;
+      margin-bottom: 0.75rem;
+      line-height: 1.4;
+    }
+
+    .exam-tip {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 6px solid #d97706;
+      color: #78350f;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .exam-tip .box-label { background: #d97706; }
+
+    .pitfall {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-left: 6px solid #dc2626;
+      color: #991b1b;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .pitfall .box-label { background: #dc2626; }
+
+    .doctrine {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 6px solid #16a34a;
+      color: #166534;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .doctrine .box-label { background: #16a34a; }
+
+    .jurisprudence {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 6px solid #0284c7;
+      color: #075985;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .jurisprudence .box-label { background: #0284c7; }
+
+    .note-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 6px solid #475569;
+      color: #334155;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .note-box .box-label { background: #475569; }
+
+    .callout-revisao {
+      background: #fff1f2;
+      border: 1px solid #fecdd3;
+      border-left: 6px solid #e11d48;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+      color: #881337;
+    }
+    .callout-revisao .box-label { background: #e11d48; }
+
+    [data-theme="dark"] .exam-tip { background: rgba(245, 158, 11, 0.1); border-color: rgba(245, 158, 11, 0.25); color: #fef3c7; }
+    [data-theme="dark"] .pitfall { background: rgba(239, 68, 68, 0.1); border-color: rgba(239, 68, 68, 0.25); color: #fee2e2; }
+    [data-theme="dark"] .doctrine { background: rgba(22, 163, 74, 0.1); border-color: rgba(22, 163, 74, 0.25); color: #dcfce7; }
+    [data-theme="dark"] .jurisprudence { background: rgba(2, 132, 199, 0.1); border-color: rgba(2, 132, 199, 0.25); color: #e0f2fe; }
+    [data-theme="dark"] .note-box { background: rgba(148, 163, 184, 0.1); border-color: rgba(148, 163, 184, 0.25); color: #e2e8f0; }
+    [data-theme="dark"] .callout-revisao { background: rgba(225, 29, 72, 0.12); border-color: rgba(244, 63, 94, 0.3); color: #ffe4e6; }
+
+    /* Tabelas */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 22px 0;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--bg-card);
+      margin: 0;
+    }
+
+    th {
+      background: var(--p-700);
+      color: white;
+      padding: 14px;
+      text-align: left;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.94rem;
+    }
+
+    td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 0.92rem;
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Exemplos Práticos 3D */
+    .examples-3d {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin: 22px 0;
+    }
+
+    .ex-dim {
+      border-radius: 14px;
+      padding: 18px 20px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    .ex-dim-tag {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .ex-cotidiano { border-top: 4px solid #f59e0b; }
+    .ex-cotidiano .ex-dim-tag { background: #d97706; }
+
+    .ex-forense { border-top: 4px solid #0d9488; }
+    .ex-forense .ex-dim-tag { background: #0d9488; }
+
+    .ex-exame { border-top: 4px solid #78350F; }
+    .ex-exame .ex-dim-tag { background: #78350F; }
+
+    /* Mapa Mental Monospace */
+    .mindmap {
+      background: #0F172A;
+      color: #38BDF8;
+      font-family: 'JetBrains Mono', monospace;
+      padding: 24px;
+      border-radius: 14px;
+      line-height: 1.65;
+      font-size: 0.87rem;
+      overflow-x: auto;
+      margin: 22px 0;
+      border: 1px solid #1E293B;
+      box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.45);
+      white-space: pre;
+    }
+
+    .mindmap .hl {
+      color: #FACC15;
+      font-weight: 700;
+    }
+
+    .mindmap .sub {
+      color: #34D399;
+      font-weight: 700;
+    }
+
+    .mindmap .warn {
+      color: #FB7185;
+      font-weight: 700;
+    }
+
+    /* Mnemônicos (Pílulas Amarelas Alto Contraste) */
+    .mnemonic-card {
+      background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+      color: #F8FAFC;
+      padding: 24px;
+      border-radius: 16px;
+      margin: 22px 0;
+      border: 2px solid var(--p-500);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.25);
+    }
+
+    .mnemonic-card h3 {
+      color: #FACC15 !important;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    .mnemonic-card p, .mnemonic-card li {
+      color: #F8FAFC;
+    }
+
+    .mnemonic-pill {
+      background: #FACC15;
+      color: #0F172A;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 900;
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-size: 1.05rem;
+      display: inline-block;
+      margin-right: 6px;
+      border: 1px solid #EAB308;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Questões e Revisão Ativa */
+    .exercise {
+      background: var(--bg-card);
+      padding: 22px;
+      border-radius: 14px;
+      margin-bottom: 20px;
+      border: 1px solid var(--border-color);
+    }
+
+    .question-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .badge-banca {
+      background: var(--p-700);
+      color: white;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .gabarito {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: rgba(13, 148, 136, 0.08);
+      border-left: 4px solid var(--accent-teal);
+      border-radius: 8px;
+      color: var(--text-main);
+      font-size: 0.94rem;
+    }
+
+    .gabarito summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--accent-teal);
+      background: transparent;
+      padding: 0;
+    }
+
+    /* Flashcards */
+    .flashcards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin: 22px 0;
+    }
+
+    .flashcard {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-top: 4px solid var(--p-500);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .flashcard-q {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      color: var(--p-700);
+      margin-bottom: 10px;
+      font-size: 1rem;
+    }
+
+    [data-theme="dark"] .flashcard-q {
+      color: #FCD34D;
+    }
+
+    .flashcard-a {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      border-top: 1px dashed var(--border-color);
+      padding-top: 10px;
+    }
+
+    /* Cheat Sheet Final */
+    .cheatsheet {
+      background: linear-gradient(135deg, var(--p-50) 0%, #FFFFFF 100%);
+      border: 2px dashed var(--p-500);
+      border-radius: 16px;
+      padding: 26px;
+      margin-top: 20px;
+    }
+
+    [data-theme="dark"] .cheatsheet {
+      background: rgba(15, 23, 42, 0.65);
+    }
+
+    .formula-box {
+      background: var(--p-50);
+      border: 1px solid #fcd34d;
+      border-radius: 12px;
+      padding: 16px 20px;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      text-align: center;
+      color: var(--p-700);
+      margin: 18px 0;
+      font-size: 1rem;
+    }
+
+    [data-theme="dark"] .formula-box {
+      background: rgba(245, 158, 11, 0.14);
+      border-color: rgba(245, 158, 11, 0.35);
+      color: #fde68a;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- ══════════════════════════════ HERO SECTION ══════════════════════════════ -->
+  <header>
+    <div class="header-content">
+      <div class="badge">Direito do Trabalho I · Resumo Consolidado 04</div>
+      <h1>Contrato de Trabalho, Remuneração, Salário &amp; Adicionais</h1>
+      <div class="subtitle">Morfologia e Validade do Contrato de Emprego (Capacidade, Licitude, Nulidades e Forma), Estrutura da Remuneração vs. Salário, Gorjetas, Salário-Utilidade, Reforma Trabalhista, Adicionais Legais, Gratificações e Comissões</div>
+      <div class="meta">
+        <span>⚖️ Arts. 29, 59, 73, 78, 189–193, 403–405, 457–458, 466 CLT</span>
+        <span>🏛️ Art. 7º CF/88 · Lei 13.467/2017 · Súmulas e OJs TST</span>
+        <span>🎯 Foco em Faculdade, OAB e Concursos</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container">
+      <a href="../../index.html" class="home-btn" title="Voltar ao Portal">← Portal</a>
+      <div class="nav-list">
+        <a href="#objetivos" class="nav-item active">Objetivos</a>
+        <a href="#morfologia-validade" class="nav-item">Morfologia &amp; Nulidades</a>
+        <a href="#remuneracao-salario" class="nav-item">Remuneração &amp; Gorjetas</a>
+        <a href="#caracteristicas-classificacao" class="nav-item">Atributos &amp; Aferição</a>
+        <a href="#utilidades-reforma" class="nav-item">Utilidades &amp; Reforma</a>
+        <a href="#adicionais" class="nav-item">Adicionais &amp; Hora Extra</a>
+        <a href="#gratificacoes-comissoes" class="nav-item">Gratificações &amp; Comissões</a>
+        <a href="#mapas-mnemonicos" class="nav-item">Mapas &amp; Mnemônicos</a>
+        <a href="#revisao-ativa" class="nav-item">Questões</a>
+        <a href="#flashcards-cheatsheet" class="nav-item">Flashcards &amp; Véspera</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro">🌓</button>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- ══════════════════════════════ 0. OBJETIVOS DE APRENDIZAGEM ══════════════════════════════ -->
+    <section id="objetivos">
+      <div class="section-label">Plano de Estudo · Competências-Chave</div>
+      <h2>0. Objetivos de Aprendizagem</h2>
+      <p>Ao concluir este módulo integral — estruturado a partir das aulas de Direito do Trabalho I (Prof.ª Naiara Carneiro Marinho) e do manual consolidado — você dominará com profundidade acadêmica e prática:</p>
+      <div class="objectives-grid">
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 01</span>
+          Aplicar os requisitos de existência, validade (Art. 104 do CC) e eficácia ao contrato de emprego, distinguindo trabalho do menor, emancipação civil e exceções de forma escrita.
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 02</span>
+          Diferenciar com precisão o <strong>trabalho proibido/irregular</strong> do <strong>trabalho ilícito</strong> e do <strong>contrato nulo estatal</strong>, aplicando a teoria trabalhista das nulidades (Súmulas 386 e 363 e OJ 199 da SDI-1 do TST).
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 03</span>
+          Distinguir <strong>remuneração</strong>, <strong>salário</strong> e <strong>gorjetas</strong> (Art. 457 e Art. 29 da CLT), identificando exatamente sobre quais verbas a gorjeta incide ou não (Súmula 354 do TST).
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 04</span>
+          Classificar denominações próprias e impróprias do salário, os modos de aferição (tempo, obra e tarefa), salário complessivo (Súmula 91) e a proteção heterônoma do salário mínimo (OJs 71, 272 e 358).
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 05</span>
+          Avaliar o fornecimento de utilidades <em>in natura</em> (PELO vs. PARA o trabalho, Art. 458, § 2º, PAT e Súmula 241) e o impacto da Reforma Trabalhista (Art. 457, §§ 1º e 2º) sobre o efeito expansionista circular.
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 06</span>
+          Calcular e enquadrar adicionais (insalubridade, periculosidade, noturno, quebra de caixa, penosidade e horas extras), além do regime das gratificações e comissões (Art. 466 da CLT).
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 1. MORFOLOGIA E VALIDADE DO CONTRATO ══════════════════════════════ -->
+    <section id="morfologia-validade">
+      <div class="section-label">Parte I · Teoria Geral do Negócio Jurídico Trabalhista</div>
+      <h2>1. Morfologia do Contrato de Trabalho: Existência, Validade, Licitude e Forma</h2>
+
+      <p>O contrato de emprego é um negócio jurídico privado especial, submetido à clássica escada ponteana em três planos: <strong>Existência</strong> (requisitos fáticos do Art. 3º da CLT), <strong>Validade</strong> (requisitos extrínsecos do Art. 104 do Código Civil) e <strong>Eficácia</strong> (produção de efeitos jurídicos no tempo).</p>
+
+      <div class="level-container">
+        <div class="level-box level-1">
+          <div class="level-title">🟢 Nível 1 · Linguagem Direta &amp; Intuição Prática</div>
+          <p>Pense no contrato de emprego como uma casa em três etapas: primeiro ela precisa <strong>existir</strong> no terreno (alguém trabalhando pessoalmente, com horário/ordens, recebendo salário). Depois verificamos se está dentro da lei — ou seja, se tem <strong>validade</strong> (idade permitida, atividade não criminosa, forma livre ou escrita quando a lei mandar). Por fim, se algo estiver errado, perguntamos: o trabalhador perde tudo ou recebe pelo que já suou? Essa é a <strong>eficácia</strong>!</p>
+        </div>
+        <div class="level-box level-2">
+          <div class="level-title">🔵 Nível 2 · Dogmática Formal &amp; Enquadramento Legal</div>
+          <p>Aplicam-se subsidiariamente ao contrato de emprego os requisitos de validade extrínsecos do <strong>Art. 104 do Código Civil</strong>: <strong>(I) agente capaz</strong>; <strong>(II) objeto lícito, possível, determinado ou determinável</strong>; e <strong>(III) forma prescrita ou não defesa em lei</strong>. Na esfera trabalhista, a capacidade para trabalhar segue regras constitucionais e celetistas próprias de tutela do adolescente, a ilicitude do objeto separa o trabalho meramente irregular do trabalho criminoso, e a forma é, em regra, <strong>não solene (consensual/tácita)</strong>.</p>
+        </div>
+        <div class="level-box level-3">
+          <div class="level-title">🟣 Nível 3 · Foco Concursos &amp; Pegadinhas de Banca</div>
+          <p><strong>1) Emancipação Civil vs. Proteção Trabalhista:</strong> O menor com 16 anos completos emancipado pelo emprego com economia própria (Art. 5º, parágrafo único, V, CC) adquire plena capacidade civil, <strong>mas NÃO perde a proteção trabalhista</strong> de menor de 18 anos (continua proibido de trabalho noturno, perigoso ou insalubre).<br>
+          <strong>2) Teoria Trabalhista das Nulidades:</strong> Diferente do Direito Civil (onde o ato nulo opera efeitos <em>ex tunc</em>, retroagindo ao zero), no trabalho <strong>proibido/irregular</strong> não há como devolver a energia gasta pelo trabalhador; para evitar enriquecimento ilícito do tomador, a nulidade opera efeitos <strong>ex nunc</strong>, garantindo as verbas trabalhistas do período laborado.</p>
+        </div>
+      </div>
+
+      <h3>1.1 Agente Capaz: Trabalho do Adolescente, Aprendizagem e Emancipação</h3>
+
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ Art. 7º, XXXIII da CF/88 · Art. 403 da CLT · Art. 104 e Art. 5º do CC</summary>
+          <div class="lei-seca">
+            <strong>Art. 104, CC:</strong> A validade do negócio jurídico requer: I - agente capaz; II - objeto lícito, possível, determinado ou determinável; III - forma prescrita ou não defesa em lei.<br><br>
+            <strong>Art. 7º, XXXIII, CF/88 (EC nº 20/1998):</strong> Proibição de trabalho <span class="kw">noturno, perigoso ou insalubre a menores de dezoito</span> e de <span class="kw">qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz, a partir de quatorze anos</span>.<br><br>
+            <strong>Art. 403, CLT (Lei nº 10.097/2000):</strong> É proibido qualquer trabalho a menores de dezesseis anos de idade, salvo na condição de aprendiz, a partir dos quatorze anos.<br>
+            <strong>Parágrafo único:</strong> O trabalho do menor não poderá ser realizado em locais prejudiciais à sua formação, ao seu desenvolvimento físico, psíquico, moral e social e em horários e locais que não permitam a frequência à escola.<br><br>
+            <strong>Art. 5º, Parágrafo único, V, CC:</strong> Cessará, para os menores, a incapacidade: (...) V - pelo estabelecimento civil ou comercial, ou pela existência de relação de emprego, desde que, em função deles, o menor com <span class="kw">dezesseis anos completos</span> tenha <span class="kw">economia própria</span>.
+            <div class="lei-comentario">
+              <strong>Comentário Integrado:</strong> A idade mínima geral é de 16 anos (14 anos apenas como aprendiz). Entre 16 e 18 anos pode trabalhar sob contrato comum, mas jamais em trabalho noturno (Art. 404 CLT), insalubre, perigoso ou prejudicial à moralidade (Art. 405 CLT), em consonância com a <strong>Convenção nº 138 da OIT (Arts. 2º e 8º)</strong>. Mesmo que emancipado aos 16 anos pelo Art. 5º, V, CC, o desenvolvimento do adolescente continua privilegiado e as vedações protetivas dos Arts. 403 a 405 da CLT permanecem intactas.
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <h3>1.2 Licitude do Objeto: Trabalho Proibido/Irregular vs. Trabalho Ilícito vs. Contrato Nulo Estatal</h3>
+      <p>Quando o contrato viola uma norma jurídica, a extensão dos efeitos trabalhistas depende da natureza da violação:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Modalidade</th>
+              <th>Conceito &amp; Exemplos</th>
+              <th>Teoria das Nulidades</th>
+              <th>Efeitos Jurídicos / Súmula ou OJ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Trabalho Proibido / Irregular</strong></td>
+              <td>A atividade em si é lícita, mas há violação a norma protetiva ou estatutária de quem a exerce (ex.: <strong>menor de 13 anos</strong> trabalhando; <strong>policial militar</strong> trabalhando para empresa privada).</td>
+              <td><strong>Aplicação PLENA</strong> da teoria trabalhista das nulidades (efeitos <em>ex nunc</em>). Impossível retornar ao <em>status quo ante</em>; veda-se o enriquecimento ilícito.</td>
+              <td>Reconhecem-se todos os efeitos e verbas trabalhistas do período trabalhado.<br><strong>Súmula 386 do TST:</strong> Legítimo o reconhecimento de vínculo entre policial militar e empresa privada (preenchido o Art. 3º CLT), sem prejuízo de punição disciplinar militar.</td>
+            </tr>
+            <tr>
+              <td><strong>Trabalho Ilícito</strong></td>
+              <td>A própria atividade laboral configura ou concorre diretamente para <strong>crime ou contravenção penal</strong> (ex.: tráfico de drogas, apontador/gerente de <strong>jogo do bicho</strong>).</td>
+              <td><strong>NÃO se aplica</strong> a teoria trabalhista das nulidades (nulidade civil <em>ex tunc</em>). O Estado não pode chancelar ganhos em atividade repudiada pela sociedade.</td>
+              <td>Contrato absolutamente nulo, sem geração de efeitos trabalhistas.<br><strong>OJ 199 da SDI-1 do TST:</strong> É nulo o contrato celebrado para atividade inerente ao jogo do bicho por ilicitude do objeto.</td>
+            </tr>
+            <tr>
+              <td><strong>Contrato Nulo na Administração Pública</strong></td>
+              <td>Contratação de servidor/empregado público após a CF/1988 <strong>sem prévia aprovação em concurso público</strong> (violação ao Art. 37, II e § 2º, CF/88).</td>
+              <td><strong>Aplicabilidade PARCIAL</strong> da teoria trabalhista das nulidades.</td>
+              <td><strong>Súmula 363 do TST:</strong> Confere direito <strong>apenas</strong> ao pagamento da contraprestação pactuada pelas horas trabalhadas (respeitado o valor da hora do salário mínimo) + depósitos do <strong>FGTS</strong>. <strong>Vedada</strong> a anotação na CTPS (Art. 37, CF).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="jurisprudence">
+        <span class="box-label">⚖️ Jurisprudência Consolidada · Súmulas 386, 363 e OJ 199 SDI-1 (TST)</span>
+        <ul>
+          <li><strong>Súmula 386, TST:</strong> <em>"Preenchidos os requisitos do art. 3º da CLT, é legítimo o reconhecimento de relação de emprego entre policial militar e empresa privada, independentemente do eventual cabimento de penalidade disciplinar prevista no Estatuto do Policial Militar."</em></li>
+          <li><strong>OJ 199, SDI-1, TST:</strong> <em>"É nulo o contrato de trabalho celebrado para o desempenho de atividade inerente à prática do jogo do bicho, ante a ilicitude de seu objeto, o que subtrai o requisito de validade para a formação do ato jurídico."</em></li>
+          <li><strong>Súmula 363, TST:</strong> <em>"A contratação de servidor público, após a CF/1988, sem prévia aprovação em concurso público, encontra óbice no respectivo art. 37, II e § 2º, somente lhe conferindo direito ao pagamento da contraprestação pactuada, em relação ao número de horas trabalhadas, respeitado o valor da hora do salário mínimo, e dos valores referentes aos depósitos do FGTS."</em></li>
+        </ul>
+      </div>
+
+      <h3>1.3 Forma Prescrita ou Não Defesa em Lei</h3>
+      <div class="grid2">
+        <div class="card dark">
+          <h4>Regra Geral: Informalidade</h4>
+          <p><strong>Não se exige forma explícita</strong> (nem escritura, nem papel assinado) para o contrato de trabalho. Ele pode ser ajustado tácita ou expressamente, verbalmente ou por escrito (Art. 442 e 443 da CLT).</p>
+        </div>
+        <div class="card gold">
+          <h4>Exceções Legais (Contrato Escrito Obrigatório)</h4>
+          <p>Quando a lei especial exigir expressamente a forma escrita para validade do ajuste específico, como ocorre na <strong>Lei do Atleta Profissional</strong> e na <strong>Lei do Artista Profissional</strong>.</p>
+        </div>
+      </div>
+
+      <div class="examples-3d">
+        <div class="ex-dim ex-cotidiano">
+          <span class="ex-dim-tag">🏡 Cotidiano</span>
+          <p>Um adolescente de 15 anos é contratado informalmente para empacotar compras em um mercado fora do regime de aprendizagem. Embora o trabalho seja proibido antes dos 16 anos, se o mercado já utilizou sua mão de obra, o juiz determinará a cessação do labor irregular e condenará a empresa a pagar salários, férias, 13º e FGTS pelo período trabalhado (efeitos <em>ex nunc</em>).</p>
+        </div>
+        <div class="ex-dim ex-forense">
+          <span class="ex-dim-tag">⚖️ Prática Forense</span>
+          <p>Um vigilante que também é policial militar trabalha com escala fixa, ordens e salário mensal em um supermercado privado. Ao propor reclamação trabalhista, o supermercado alega que o Estatuto Militar proíbe "bico". O advogado invoca a <strong>Súmula 386 do TST</strong>: a infração disciplinar na corporação não impede o reconhecimento do vínculo celetista privado.</p>
+        </div>
+        <div class="ex-dim ex-exame">
+          <span class="ex-dim-tag">📝 Questão de Exame</span>
+          <p>Prefeitura contrata recepcionista em 2024 sem concurso público (fora das hipóteses temporárias). Na ação trabalhista, a trabalhadora pede aviso prévio, 13º, férias + 1/3 e anotação na CTPS. Pela <strong>Súmula 363 do TST</strong>, ela só receberá o <strong>saldo de salário</strong> (horas trabalhadas, respeitada a hora do SM) e os <strong>depósitos do FGTS</strong>, sem anotação na CTPS.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 2. REMUNERAÇÃO, SALÁRIO E GORJETAS ══════════════════════════════ -->
+    <section id="remuneracao-salario">
+      <div class="section-label">Parte II · Morfologia da Contraprestação Laboral</div>
+      <h2>2. Remuneração vs. Salário em Sentido Estrito &amp; Gorjetas (Art. 457 e Súmula 354)</h2>
+
+      <div class="formula-box">
+        REMUNERAÇÃO (Gênero) = SALÁRIO (Pago diretamente pelo Empregador) + GORJETAS (Pagas por Terceiros / Clientes)
+      </div>
+
+      <div class="level-container">
+        <div class="level-box level-1">
+          <div class="level-title">🟢 Nível 1 · Linguagem Direta &amp; Intuição Prática</div>
+          <p>Imagine um garçom: o dinheiro que sai do caixa do restaurante todo mês em razão do trabalho é o <strong>salário</strong>. Já as caixinhas espontâneas deixadas pelos clientes na mesa ou os 10% cobrados na nota fiscal são as <strong>gorjetas</strong>. Juntando os dois bolsos (o que o patrão paga + o que o cliente dá), temos a <strong>remuneração</strong>.</p>
+        </div>
+        <div class="level-box level-2">
+          <div class="level-title">🔵 Nível 2 · Dogmática Formal &amp; Registro na CTPS</div>
+          <p>Nos termos do <strong>Art. 457 da CLT</strong>, a remuneração é gênero que compreende tanto o salário devido e pago diretamente pelo empregador em função do contrato de trabalho quanto as gorjetas recebidas pelo empregado. Pelo <strong>Art. 29 e § 1º da CLT</strong>, o empregador tem o prazo de <strong>5 dias úteis</strong> para anotar na CTPS a admissão e a remuneração, devendo especificar o salário (em dinheiro ou em utilidades) bem como a <strong>estimativa da gorjeta</strong>.</p>
+        </div>
+        <div class="level-box level-3">
+          <div class="level-title">🟣 Nível 3 · Por que a Distinção Cai Tanto em Prova? (Súmula 354 do TST)</div>
+          <p>Porque certas verbas trabalhistas são calculadas sobre a <strong>remuneração</strong> (incluem gorjetas) e outras são calculadas exclusivamente sobre o <strong>salário</strong> (excluem gorjetas)! Como a gorjeta tem origem em terceiros e alta volatilidade sem controle direto do empregador, a <strong>Súmula 354 do TST</strong> afasta sua incidência sobre parcelas ligadas à duração/intensidade da jornada ou dispensa.</p>
+        </div>
+      </div>
+
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ Art. 29, caput e § 1º da CLT &amp; Súmula nº 354 do TST</summary>
+          <div class="lei-seca">
+            <strong>Art. 29, CLT (Redação da Lei nº 13.874/2019):</strong> O empregador terá o prazo de <span class="kw">5 (cinco) dias úteis</span> para anotar na CTPS, em relação aos trabalhadores que admitir, a data de admissão, a remuneração e as condições especiais, se houver, facultada a adoção de sistema manual, mecânico ou eletrônico, conforme instruções a serem expedidas pelo Ministério da Economia.<br>
+            <strong>§ 1º:</strong> As anotações concernentes à remuneração devem especificar o salário, qualquer que seja sua forma de pagamento, seja ele em dinheiro ou em utilidades, bem como a <span class="kw">estimativa da gorjeta</span>.<br><br>
+            <strong>Súmula nº 354 do TST:</strong> As gorjetas, cobradas pelo empregador na nota de serviço ou oferecidas espontaneamente pelos clientes, integram a remuneração do empregado, <span class="kw">não servindo de base de cálculo para as parcelas de aviso-prévio, adicional noturno, horas extras e repouso semanal remunerado</span>.
+          </div>
+        </details>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Critério</th>
+              <th>Salário (Espécie Direta)</th>
+              <th>Gorjetas (Espécie Indireta)</th>
+              <th>Remuneração (Gênero)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Quem paga?</strong></td>
+              <td>Diretamente o <strong>empregador</strong> em função do contrato de trabalho.</td>
+              <td><strong>Terceiros (clientes)</strong>, de modo espontâneo ou compulsório na nota de serviço.</td>
+              <td>Soma do salário direto + gorjetas recebidas.</td>
+            </tr>
+            <tr>
+              <td><strong>Registro na CTPS (Art. 29, § 1º)</strong></td>
+              <td>Especificação obrigatória (em dinheiro ou em utilidades).</td>
+              <td>Registro obrigatório da <strong>estimativa da gorjeta</strong>.</td>
+              <td>Salário-base especificado + estimativa das gorjetas.</td>
+            </tr>
+            <tr>
+              <td><strong>Repercussão nas Verbas (Súm. 354)</strong></td>
+              <td>Integra a base de cálculo de <strong>todas</strong> as verbas (13º, férias, FGTS, HE, AN, AP, RSR).</td>
+              <td><strong>Integra:</strong> Férias, 13º Salário e FGTS.<br><strong>NÃO integra:</strong> Aviso-Prévio, Adicional Noturno, Horas Extras e RSR.</td>
+              <td>Base de cálculo para Férias, 13º Salário e FGTS.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pitfall">
+        <span class="box-label">⚠️ Erro Comum em Prova · As 4 Parcelas Excluídas pela Súmula 354</span>
+        <p>As bancas adoram afirmar que "como a gorjeta integra a remuneração, ela reflete nas horas extras e no aviso-prévio". <strong>ERRADO!</strong> As gorjetas refletem em <strong>13º Salário, Férias e FGTS</strong>, mas <strong>NÃO</strong> servem de base de cálculo para: <strong>1) Aviso-prévio</strong>, <strong>2) Adicional noturno</strong>, <strong>3) Horas extras</strong> e <strong>4) Repouso Semanal Remunerado (RSR)</strong>.</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 3. CARACTERÍSTICAS, DENOMINAÇÕES E AFERIÇÃO ══════════════════════════════ -->
+    <section id="caracteristicas-classificacao">
+      <div class="section-label">Parte III · Natureza, Classificações e Proteção do Salário Mínimo</div>
+      <h2>3. Características do Salário, Denominações, Salário Complessivo &amp; Modos de Aferição</h2>
+
+      <h3>3.1 As 9 Características Fundamentais do Salário</h3>
+      <div class="grid3">
+        <div class="card">
+          <h4>1. Essencialidade (Onerosidade)</h4>
+          <p>Elemento constitutivo indispensável da relação de emprego; não existe contrato de emprego gratuito.</p>
+        </div>
+        <div class="card">
+          <h4>2. Natureza Alimentar</h4>
+          <p>Destina-se à subsistência vital do trabalhador e de sua família (moradia, saúde, alimentação, educação).</p>
+        </div>
+        <div class="card">
+          <h4>3. Reciprocidade</h4>
+          <p>Contraprestação devida pela força de trabalho efetivamente prestada ou colocada à disposição do empregador.</p>
+        </div>
+        <div class="card teal">
+          <h4>4. Sucessividade</h4>
+          <p>Obrigação de trato continuado que se renova no tempo enquanto durar o vínculo contratual.</p>
+        </div>
+        <div class="card teal">
+          <h4>5. Periodicidade</h4>
+          <p>Pagamento em intervalos regulares e previsíveis, não podendo o período de aferição exceder 1 mês.</p>
+        </div>
+        <div class="card teal">
+          <h4>6. Irredutibilidade</h4>
+          <p>Proteção constitucional (Art. 7º, VI, CF/88): o salário não pode ser reduzido, <strong>salvo por negociação coletiva</strong> (ACT ou CCT).</p>
+        </div>
+        <div class="card gold">
+          <h4>7. Quantificação</h4>
+          <p>O empregado tem direito de saber antecipadamente quanto receberá, ainda que de forma potencial.</p>
+        </div>
+        <div class="card gold">
+          <h4>8. Natureza Composta</h4>
+          <p>Pode somar ao salário-base diversos acréscimos e adicionais legais/contratuais (adicionais, comissões, etc.).</p>
+        </div>
+        <div class="card gold">
+          <h4>9. Caráter Forfetário</h4>
+          <p>Obrigação absoluta e incondicionada ao lucro da empresa; decorre do risco do empreendimento (Princípio da Alteridade).</p>
+        </div>
+      </div>
+
+      <h3>3.2 Denominações Impróprias vs. Denominações Próprias</h3>
+      <div class="grid2">
+        <div class="card dark">
+          <h4>Denominações Impróprias (Não são salário trabalhista puro)</h4>
+          <ul>
+            <li><strong>Salário de Contribuição e Salário de Benefício:</strong> Conceitos previdenciários do RGPS (base sobre a qual incide a alíquota de recolhimento / base de cálculo do benefício pago pelo INSS).</li>
+            <li><strong>Salário-Família (Lei nº 4.266/1963):</strong> Benefício previdenciário devido ao trabalhador de baixa renda em função do número de dependentes.</li>
+            <li><strong>Salário-Maternidade (Arts. 71–73 da Lei 8.213/91):</strong> Remuneração integral da gestante/adotante/guarda judicial em afastamento para parto, aleitamento ou adoção. Em regra, é efetivado pelo empregador com <strong>compensação contábil</strong> junto ao INSS, <strong>mas é pago diretamente pela Previdência Social</strong> à segurada <strong>doméstica</strong>, <strong>avulsa</strong> e <strong>empregada adotante ou que obtiver guarda judicial para fins de adoção</strong>.</li>
+            <li><strong>Salário-Educação:</strong> Contribuição social recolhida pelas empresas vinculadas ao RGPS para custear a educação básica pública.</li>
+          </ul>
+        </div>
+        <div class="card gold">
+          <h4>Denominações Próprias (Genuínas espécies salariais)</h4>
+          <ul>
+            <li><strong>Salário Mínimo:</strong> Patamar heterônomo mínimo fixado em lei nacionalmente unificado (Art. 7º, IV, CF).</li>
+            <li><strong>Piso Salarial:</strong> Patamar mínimo estabelecido para categoria profissional específica (norma coletiva ou lei estadual).</li>
+            <li><strong>Salário-Básico / Salário-Base:</strong> Contraprestação fixa, despojada das demais parcelas somadas.</li>
+            <li><strong>Salário-Condição:</strong> Parcela paga em razão de circunstância específica gravosa ou transitória (horas extras, adicional de insalubridade, adicional noturno). <strong>Se a condição específica é retirada, retira-se licitamente a parcela salarial!</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>3.3 Proibição do Salário Complessivo (Súmula 91 do TST)</h3>
+      <div class="jurisprudence">
+        <span class="box-label">⚖️ Súmula nº 91 do TST · Salário Complessivo</span>
+        <p><em>"Nula é a cláusula contratual que fixa determinada importância ou percentagem para atender englobadamente vários direitos legais ou contratuais do trabalhador."</em></p>
+        <p style="margin-top:8px;"><strong>Regra Prática:</strong> O empregador não pode pagar um "pacote único" no holerite dizendo que ali já estão embutidos salário-base + horas extras + adicional noturno. Cada direito deve vir discriminado separadamente; caso contrário, a cláusula é nula e o empregador pode ser condenado a pagar novamente a verba (como as horas extras pleiteadas na Justiça).</p>
+      </div>
+
+      <h3>3.4 Determinação Heterônoma Mínima: Proteção ao Salário Mínimo</h3>
+      <p>O <strong>Art. 7º, IV, da CF/88</strong> garante salário mínimo fixado em lei, nacionalmente unificado, capaz de atender às necessidades vitais básicas do trabalhador e de sua família (moradia, alimentação, educação, saúde, lazer, vestuário, higiene, transporte e previdência social), com reajustes periódicos que preservem seu poder aquisitivo, <strong>sendo vedada sua vinculação para qualquer fim</strong>.</p>
+
+      <div class="note-box">
+        <span class="box-label">📝 Atributos do Salário Mínimo</span>
+        <p><strong>Imperatividade</strong> (norma de ordem pública) · <strong>Generalidade</strong> (nenhuma categoria excluída — inclusive comissionistas pelo <strong>Art. 78 da CLT</strong>) · <strong>Irrenunciabilidade</strong> · <strong>Intransacionabilidade</strong> (não se admite transação para pagar abaixo do mínimo legal — salvo a proporcionalidade à jornada reduzida no setor privado).</p>
+      </div>
+
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ OJs 71 (SDI-2), 272 (SDI-1) e 358 (SDI-1) do TST + Tema 900 do STF</summary>
+          <div class="lei-seca">
+            <strong>OJ 272, SDI-1, TST:</strong> A verificação do respeito ao direito ao salário mínimo não se apura pelo confronto isolado do salário-base com o mínimo legal, mas deste com a <span class="kw">soma de todas as parcelas de natureza salarial</span> recebidas pelo empregado diretamente do empregador.<br>
+            <em>(Cuidado: se o básico é R$ 800 + Gratificação Especial de R$ 800, verifica-se se a gratificação é fixa ou se é salário-condição!).</em><br><br>
+            <strong>OJ 358, SDI-1, TST (e Tema 900 da Repercussão Geral do STF):</strong><br>
+            <strong>I –</strong> Havendo contratação para cumprimento de jornada reduzida, inferior à previsão constitucional de 8h diárias ou 44h semanais, <span class="kw">é lícito o pagamento do piso salarial ou do salário mínimo proporcional</span> ao tempo trabalhado.<br>
+            <strong>II –</strong> Na Administração Pública direta, autárquica e fundacional <span class="kw">não é válida</span> remuneração de empregado público inferior ao salário mínimo, ainda que cumpra jornada de trabalho reduzida.<br><br>
+            <strong>OJ 71, SDI-2, TST:</strong> A estipulação do salário profissional em múltiplos do salário mínimo não afronta o art. 7º, inciso IV, da CF/88, só incorrendo em vulneração do referido preceito constitucional a <span class="kw">fixação de correção automática</span> do salário pelo reajuste do salário mínimo.
+          </div>
+        </details>
+      </div>
+
+      <h3>3.5 Modos de Aferição do Salário (Tempo, Obra e Tarefa)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Modo de Aferição</th>
+              <th>Critério de Cálculo</th>
+              <th>Características e Regras Legais</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Salário por Unidade de Tempo</strong></td>
+              <td>Duração do serviço prestado (tempo laborado ou à disposição).</td>
+              <td>Independe da produção/produtividade do obreiro. Medido por mês, dia ou hora — <strong>não há parâmetro superior ao mês</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>2. Salário por Unidade de Obra</strong></td>
+              <td>Produção alcançada pelo empregado (número de unidades produzidas ou comissões).</td>
+              <td>Independe do tempo laborado ou à disposição. O valor unitário por peça chama-se <strong>"tarifa"</strong>. Muito usado quando não há controle efetivo de jornada (ex.: <em>home office</em>). É <strong>vedado ao empregador reduzir substantivamente</strong> o número de peças encomendadas. Garantia mínima do <strong>Art. 78 CLT</strong> e cálculo de horas extras do comissionista pela <strong>Súmula 340 do TST</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>3. Salário-Tarefa</strong></td>
+              <td>Fórmula combinatória: certo parâmetro temporal + certo montante mínimo de produção.</td>
+              <td>Cumprida a meta dentro do período, libera-se o empregado nos dias/horas restantes ou permite-se produção adicional remunerada no tempo disponível.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="exam-tip">
+        <span class="box-label">💡 Dica de Prova · Comissionista e Horas Extras (Súmula 340 do TST)</span>
+        <p>O empregado remunerado à base de comissões e sujeito a controle de horário que faz horas extras já recebeu pelas horas simples por meio das próprias comissões geradas naquelas horas. Por isso, pela <strong>Súmula 340 do TST</strong>, ele recebe apenas o <strong>adicional de no mínimo 50%</strong> sobre o valor-hora das comissões do mês, usando como divisor o <strong>número de horas efetivamente trabalhadas</strong>.</p>
+        <p style="margin-top:6px;"><strong>Exemplo numérico da aula:</strong> Comissão mensal de R$ 8.000,00 ÷ 400 horas trabalhadas = R$ 20,00/hora × 0,5 (50%) = <strong>R$ 10,00 por hora extra</strong> a título de adicional.</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 4. UTILIDADES E REFORMA TRABALHISTA ══════════════════════════════ -->
+    <section id="utilidades-reforma">
+      <div class="section-label">Parte IV · Pagamento In Natura e Lei nº 13.467/2017</div>
+      <h2>4. Salário-Utilidade (In Natura), Efeito Expansionista Circular &amp; Reforma Trabalhista</h2>
+
+      <div class="level-container">
+        <div class="level-box level-1">
+          <div class="level-title">🟢 Nível 1 · Linguagem Direta &amp; Intuição Prática</div>
+          <p>Salário não precisa ser pago só em dinheiro; a empresa pode fornecer benefícios materiais (moradia, carro, comida). Mas atenção à pergunta de ouro: o benefício foi dado <strong>PELO trabalho</strong> (um agrado/ganho econômico pelo serviço, como viagens anuais de lazer) ou <strong>PARA o trabalho</strong> (uma ferramenta sem a qual o empregado nem trabalha, como uniforme ou notebook)? Se for <strong>PELO trabalho</strong>, é salário! Se for <strong>PARA o trabalho</strong>, é instrumento de trabalho e não entra como salário.</p>
+        </div>
+        <div class="level-box level-2">
+          <div class="level-title">🔵 Nível 2 · Dogmática Formal (Art. 458 e Art. 457 da CLT)</div>
+          <p>Pelo <strong>Art. 458 da CLT</strong>, compreendem-se no salário a alimentação, habitação, vestuário ou outras prestações <em>in natura</em> fornecidas com <strong>habitualidade</strong> e <strong>causa/objetivo contraprestativo</strong>. É absolutamente proibido o pagamento com bebidas alcoólicas ou drogas nocivas. O <strong>§ 2º do Art. 458</strong> lista bens/serviços que <strong>não</strong> têm natureza salarial, e normas coletivas (ACT ou CCT) também podem retirar o caráter salarial da utilidade.</p>
+        </div>
+        <div class="level-box level-3">
+          <div class="level-title">🟣 Nível 3 · Reforma Trabalhista &amp; Efeito Expansionista Circular</div>
+          <p>O <strong>Efeito Expansionista Circular</strong> é a aptidão de uma parcela salarial repercutir em cadeia sobre outras verbas trabalhistas (13º, férias, FGTS, aviso prévio) e previdenciárias. A Lei nº 13.467/2017 modificou o <strong>Art. 457, §§ 1º e 2º</strong>, retirando expressamente a natureza salarial e o efeito expansionista de ajuda de custo, auxílio-alimentação (vedado em dinheiro), diárias para viagem, prêmios e abonos — permitindo inclusive que o empregador suprima ou reduza essas parcelas sem ofensa ao contrato.</p>
+        </div>
+      </div>
+
+      <h3>4.1 Salário-Utilidade e Regimes de Alimentação (Art. 458, § 2º · PAT · Súmula 241)</h3>
+
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ Art. 458, caput e § 2º da CLT — Utilidades Salariais vs. Excluídas por Lei</summary>
+          <div class="lei-seca">
+            <strong>Art. 458, CLT:</strong> Além do pagamento em dinheiro, compreende-se no salário, para todos os efeitos legais, a alimentação, habitação, vestuário ou outras prestações "in natura" que a empresa, por força do contrato ou do costume, fornecer habitualmente ao empregado. <span class="kw">Em caso algum será permitido o pagamento com bebidas alcoólicas ou drogas nocivas.</span><br><br>
+            <strong>§ 2º:</strong> Para os efeitos previstos neste artigo, <span class="kw">NÃO serão consideradas como salário</span> as seguintes utilidades concedidas pelo empregador:<br>
+            <strong>I –</strong> vestuários, equipamentos e outros acessórios fornecidos aos empregados e utilizados no local de trabalho, para a prestação do serviço;<br>
+            <strong>II –</strong> educação, em estabelecimento de ensino próprio ou de terceiros (matrícula, mensalidade, anuidade, livros e material didático);<br>
+            <strong>III –</strong> transporte destinado ao deslocamento para o trabalho e retorno, em percurso servido ou não por transporte público;<br>
+            <strong>IV –</strong> assistência médica, hospitalar e odontológica, prestada diretamente ou mediante seguro-saúde;<br>
+            <strong>V –</strong> seguros de vida e de acidentes pessoais;<br>
+            <strong>VI –</strong> previdência privada;<br>
+            <strong>VII –</strong> (VETADO);<br>
+            <strong>VIII –</strong> o valor correspondente ao vale-cultura.
+          </div>
+        </details>
+      </div>
+
+      <div class="doctrine">
+        <span class="box-label">📚 Regimes Jurídicos da Alimentação (Súmula 241 vs. PAT vs. Art. 457, § 2º CLT)</span>
+        <ul>
+          <li><strong>Vale-Refeição Contratual Tradicional (Súmula 241 do TST):</strong> O vale para refeição fornecido por força do contrato de trabalho (fora do PAT e antes/fora das regras do § 2º ou em dinheiro) tem <strong>caráter salarial</strong>, integrando a remuneração para todos os efeitos legais.</li>
+          <li><strong>Programa de Alimentação do Trabalhador (PAT):</strong> Se a alimentação é ofertada nos moldes do PAT, <strong>NÃO tem caráter salarial</strong> por força de lei. É isenta de encargos sociais (FGTS e INSS) e o empregador tributado pelo Lucro Real pode deduzir parte das despesas no Imposto de Renda (MTE, 2023).</li>
+          <li><strong>Auxílio-Alimentação Pós-Reforma (Art. 457, § 2º CLT):</strong> Qualquer empregador — <strong>independentemente de estar inscrito no PAT</strong> — pode fornecer auxílio-alimentação sem caráter salarial, <strong>desde que vedado seu pagamento em dinheiro</strong> (ex.: cartão alimentação/refeição ou cesta <em>in natura</em>), conforme orientação do Ministério do Trabalho e Emprego (2023).</li>
+          <li><strong>Negociação Coletiva:</strong> ACT ou CCT também pode prever expressamente que a alimentação/utilidade não possui natureza salarial.</li>
+        </ul>
+      </div>
+
+      <h3>4.2 Tipologia das Parcelas e o Art. 457 Antes e Depois da Reforma Trabalhista</h3>
+
+      <div class="grid3">
+        <div class="card">
+          <h4>a) Parcelas Tipificadas</h4>
+          <p>Previstas expressamente em regra legal: salário-básico, 13º salário, adicionais e comissões.</p>
+        </div>
+        <div class="card teal">
+          <h4>b) Parcelas Não Tipificadas</h4>
+          <p>Concedidas por criatividade privada da empresa; submetem-se às regras trabalhistas cabíveis (ex.: prêmios, hoje regulados no Art. 457, § 2º e § 4º).</p>
+        </div>
+        <div class="card dark">
+          <h4>c) Parcelas Dissimuladas</h4>
+          <p>Não têm previsão formal salarial, mas cumprem função contraprestativa disfarçada pelo uso irregular (ex.: falsas diárias para viagem, ajudas de custo fictícias e verbas de representação).</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Parcela</th>
+              <th>Antes da Reforma (Redação Original CLT)</th>
+              <th>Depois da Reforma (Lei nº 13.467/2017 · Art. 457, §§ 1º e 2º)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Salário Fixo, Comissões e Gratificações</strong></td>
+              <td>Integravam o salário (importância fixa, comissões, percentagens e gratificações ajustadas).</td>
+              <td><strong>Integram o salário</strong> (§ 1º): importância fixa estipulada, gratificações legais e comissões pagas pelo empregador.</td>
+            </tr>
+            <tr>
+              <td><strong>Diárias para Viagem</strong></td>
+              <td>Dividiam-se em <em>próprias</em> (com comprovantes) e <em>impróprias</em> (sem comprovantes). Se excedessem <strong>50% do salário</strong> mensal, integravam pelo valor total (<strong>Súmulas 101 e 318 do TST</strong>).</td>
+              <td><strong>NÃO integram a remuneração</strong> (§ 2º), ainda que habituais e independentemente de ultrapassarem 50% do salário.</td>
+            </tr>
+            <tr>
+              <td><strong>Ajuda de Custo</strong></td>
+              <td>Ressarcimento de despesas para viabilizar o serviço (ex.: combustível); não integrava se não ultrapassasse o limite/finalidade indenizatória.</td>
+              <td><strong>NÃO integra</strong> a remuneração, não se incorpora ao contrato e não gera encargos (§ 2º).</td>
+            </tr>
+            <tr>
+              <td><strong>Auxílio-Alimentação</strong></td>
+              <td>Natureza salarial (Súmula 241 TST), salvo PAT ou norma coletiva.</td>
+              <td><strong>NÃO integra</strong> a remuneração, <strong>vedado seu pagamento em dinheiro</strong> (§ 2º).</td>
+            </tr>
+            <tr>
+              <td><strong>Prêmios</strong></td>
+              <td>Se habituais, tinham natureza salarial.</td>
+              <td><strong>NÃO integram</strong> a remuneração (§ 2º): liberalidade por desempenho superior ao ordinariamente esperado.</td>
+            </tr>
+            <tr>
+              <td><strong>Abonos</strong></td>
+              <td>Integravam o salário na redação original do Art. 457, § 1º.</td>
+              <td><strong>NÃO integram</strong> a remuneração (§ 2º): antecipações pecuniárias efetuadas pelo empregador.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="exam-tip">
+        <span class="box-label">💡 Consequências Decisivas do Art. 457, § 2º da CLT</span>
+        <p>As 5 parcelas listadas no Art. 457, § 2º (<strong>ajuda de custo, auxílio-alimentação não pago em dinheiro, diárias para viagem, prêmios e abonos</strong>), <strong>ainda que habituais</strong>:</p>
+        <ol>
+          <li><strong>Não integram</strong> a remuneração do empregado;</li>
+          <li><strong>Não se incorporam</strong> ao contrato de trabalho (o empregador pode suprimir ou reduzir a parcela sem violar a irredutibilidade ou configurar alteração lesiva);</li>
+          <li><strong>Não constituem base de incidência</strong> de qualquer encargo trabalhista (FGTS, 13º, férias) nem previdenciário (INSS).</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 5. ADICIONAIS E HORAS EXTRAS ══════════════════════════════ -->
+    <section id="adicionais">
+      <div class="section-label">Parte V · Parcelas Contraprestativas Suplementares (Aula 12)</div>
+      <h2>5. Adicionais Legais: Insalubridade, Periculosidade, Noturno, Quebra de Caixa, Penosidade &amp; Hora Extra</h2>
+
+      <p>Os <strong>adicionais</strong> são parcelas contraprestativas suplementares devidas ao empregado em virtude do exercício do trabalho em circunstâncias tipificadas mais gravosas. <strong>Atenção:</strong> eles não têm caráter indenizatório — sua natureza é <strong>SALARIAL</strong> (espécie de <em>salário-condição</em>).</p>
+
+      <h3>5.1 Adicional de Insalubridade (Art. 7º, XXIII, CF · Arts. 189 a 192 CLT · NR-15)</h3>
+      <div class="level-container">
+        <div class="level-box level-1">
+          <div class="level-title">🟢 Nível 1 · Ideia Central</div>
+          <p>Insalubre é o trabalho que agride lentamente a saúde do trabalhador (ruído excessivo, calor, agentes químicos/biológicos acima da tolerância). O pagamento depende do grau (10%, 20% ou 40%) e pode acabar se a empresa eliminar o risco ou fornecer EPI que neutralize efetivamente o agente nocivo.</p>
+        </div>
+        <div class="level-box level-2">
+          <div class="level-title">🔵 Nível 2 · Dogmática, Deslegificação e Graus</div>
+          <p>Pelo <strong>Art. 190 da CLT</strong>, o Ministério do Trabalho aprova o quadro das atividades insalubres e os limites de tolerância (<strong>NR-15</strong>) — fenômeno da <strong>deslegificação/deslegalização</strong> (matéria técnica delegada ao Executivo). Os percentuais do <strong>Art. 192 da CLT</strong> são <strong>40% (grau máximo)</strong>, <strong>20% (grau médio)</strong> e <strong>10% (grau mínimo)</strong>. Havendo exposição a mais de um fator, aplica-se apenas o <strong>grau mais elevado</strong> (NR-15, item 15.3). O trabalho em caráter intermitente não afasta o direito (<strong>Súmula 47 do TST</strong>).</p>
+        </div>
+        <div class="level-box level-3">
+          <div class="level-title">🟣 Nível 3 · Base de Cálculo (SV 4 STF / Súmula 228 TST) e Neutralização</div>
+          <p><strong>1) Base de cálculo:</strong> A <strong>Súmula Vinculante nº 4 do STF</strong> proibiu usar o salário mínimo como indexador, mas aplicou a técnica da <strong>declaração de inconstitucionalidade sem pronúncia de nulidade</strong>, cassando a Súmula 228 do TST (que tentou fixar o salário básico). Resultado prático: <strong>continua-se usando o salário mínimo</strong> até que venha lei posterior ou norma coletiva expressa (ou norma empresarial mais vantajosa) estipulando outra base.<br>
+          <strong>2) Previsão Oficial Obrigatória (Súmula 448, I, TST):</strong> Não basta laudo pericial constatando insalubridade; a atividade deve estar classificada na relação oficial do MTE (ex.: mera exposição ao sol sem previsão normativa não gera adicional).<br>
+          <strong>3) EPI e Reclassificação:</strong> O fornecimento de EPI aprovado exclui o adicional se neutralizar o risco (<strong>Súmula 80 TST</strong>), mas o <em>simples fornecimento</em> não exime o patrão — ele deve fiscalizar o uso efetivo (<strong>Súmula 289 TST</strong>). Se o MTE reclassificar ou descaracterizar a insalubridade (ex.: reduzir de 40% para 20%), a redução ou supressão é lícita sem violar direito adquirido nem irredutibilidade, por ser salário-condição (<strong>Súmula 248 TST</strong>).</p>
+        </div>
+      </div>
+
+      <h3>5.2 Adicional de Periculosidade (Art. 7º, XXIII, CF · Art. 193 CLT · NR-16)</h3>
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ Art. 193 da CLT — Hipóteses de Risco Acentuado, Base de Cálculo e Opção</summary>
+          <div class="lei-seca">
+            <strong>Art. 193, CLT:</strong> São consideradas atividades ou operações perigosas, na forma da regulamentação aprovada pelo MTE, aquelas que impliquem risco acentuado em virtude de exposição permanente do trabalhador a:<br>
+            <strong>I -</strong> <span class="kw">inflamáveis, explosivos ou energia elétrica</span> (Lei nº 12.740/2012);<br>
+            <strong>II -</strong> <span class="kw">roubos ou outras espécies de violência física</span> nas atividades profissionais de segurança pessoal ou patrimonial (Lei nº 12.740/2012 — devida a partir da Portaria MTE nº 1.885/2013);<br>
+            <strong>III –</strong> <span class="kw">colisões, atropelamentos ou outras espécies de acidentes ou violências</span> nas atividades profissionais dos agentes das autoridades de trânsito (Lei nº 14.684/2023).<br>
+            <strong>§ 1º:</strong> Adicional de <span class="kw">30% sobre o salário sem os acréscimos</span> resultantes de gratificações, prêmios ou participações nos lucros da empresa.<br>
+            <strong>§ 2º:</strong> O empregado poderá <span class="kw">optar pelo adicional de insalubridade</span> que porventura lhe seja devido.<br>
+            <strong>§ 4º:</strong> São também consideradas perigosas as atividades de <span class="kw">trabalhador em motocicleta</span> (Lei nº 12.997/2014).<br>
+            <strong>§ 5º:</strong> Não se aplica o inciso I às quantidades de inflamáveis contidas nos tanques originais de fábrica e suplementares certificados para consumo próprio de veículos de carga, transporte coletivo, máquinas/equipamentos e refrigeração de carga.
+          </div>
+        </details>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Aspecto</th>
+              <th>Adicional de Insalubridade (Art. 192 CLT)</th>
+              <th>Adicional de Periculosidade (Art. 193 CLT)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Bem Protegido</strong></td>
+              <td>Saúde física/biológica do trabalhador (dano paulatino).</td>
+              <td>Vida e integridade física imediata (risco acentuado e súbito).</td>
+            </tr>
+            <tr>
+              <td><strong>Percentual</strong></td>
+              <td><strong>10%</strong> (mínimo), <strong>20%</strong> (médio) ou <strong>40%</strong> (máximo).</td>
+              <td><strong>30%</strong> (percentual único).</td>
+            </tr>
+            <tr>
+              <td><strong>Base de Cálculo</strong></td>
+              <td><strong>Salário Mínimo</strong> (enquanto não houver lei ou norma coletiva/empresarial expressa — SV 4 STF e Súm. 228 TST).</td>
+              <td><strong>Salário Básico</strong> (salário sem acréscimos de gratificações, prêmios ou PLR). <em>Nota: redução da base por norma coletiva (Súm. 364, II, TST) aguarda julgamento de repercussão geral no STF.</em></td>
+            </tr>
+            <tr>
+              <td><strong>Tempo de Exposição</strong></td>
+              <td>Trabalho intermitente <strong>não afasta</strong> o adicional (Súmula 47 TST).</td>
+              <td><strong>Súmula 364, I, TST:</strong> devido na exposição permanente ou intermitente; indevido apenas se <strong>eventual (fortuito)</strong> ou habitual por <strong>tempo extremamente reduzido</strong> (ex.: analisar risco envolvido — inflamáveis 10 min/dia pode configurar risco letal).</td>
+            </tr>
+            <tr>
+              <td><strong>Cumulação &amp; Reflexos</strong></td>
+              <td><strong>OJ 47 SDI-1 TST:</strong> integra a base de cálculo da hora extra (salário contratual + insalubridade).<br><strong>Impossível acumular</strong> com periculosidade (Art. 193, § 2º CLT), mesmo que os fatos geradores sejam totalmente distintos!</td>
+              <td><strong>Súmula 132 TST:</strong> I - pago em caráter permanente, integra indenização e <strong>horas extras</strong>; II - <strong>não</strong> integra horas de sobreaviso.<br><strong>OJ 259 SDI-1:</strong> integra base do adicional noturno.<br><strong>Súm. 39 TST:</strong> frentista/bomba de gasolina tem direito.<br><strong>OJ 345 SDI-1:</strong> radiação ionizante gera periculosidade (exceto de 12.12.2002 a 06.04.2003 sob Portaria 496, quando gerava insalubridade).<br><strong>Súm. 447 TST:</strong> tripulantes/auxiliares que ficam a bordo durante abastecimento de aeronave <strong>não</strong> têm direito.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>5.3 Adicional Noturno, Quebra de Caixa e Penosidade</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Categoria / Adicional</th>
+              <th>Horário Noturno / Regra</th>
+              <th>Duração da Hora</th>
+              <th>Percentual Mínimo</th>
+              <th>Fundamento Legal / Súmula</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Urbano (Regra Geral)</strong></td>
+              <td>22h de um dia às 5h do dia seguinte.</td>
+              <td><strong>52 min e 30 seg</strong> (hora ficta — 22h às 5h = 8h noturnas).</td>
+              <td><strong>20%</strong> sobre a hora diurna.</td>
+              <td>Art. 7º, IX, CF e Art. 73, §§ 1º e 2º da CLT.</td>
+            </tr>
+            <tr>
+              <td><strong>Rural — Lavoura</strong></td>
+              <td>21h de um dia às 5h do dia seguinte.</td>
+              <td>60 minutos (sem hora ficta).</td>
+              <td><strong>25%</strong> sobre a remuneração normal.</td>
+              <td>Art. 7º e parágrafo único da Lei nº 5.889/1973.</td>
+            </tr>
+            <tr>
+              <td><strong>Rural — Pecuária</strong></td>
+              <td>20h de um dia às 4h do dia seguinte.</td>
+              <td>60 minutos (sem hora ficta).</td>
+              <td><strong>25%</strong> sobre a remuneração normal.</td>
+              <td>Art. 7º e parágrafo único da Lei nº 5.889/1973.</td>
+            </tr>
+            <tr>
+              <td><strong>Portuário</strong></td>
+              <td>19h de um dia às 7h do dia seguinte (diurno: 7h às 19h).</td>
+              <td><strong>60 minutos</strong> (expressamente).</td>
+              <td>Regra especial portuária.</td>
+              <td>Art. 4º, § 1º da Lei nº 4.860/1965 e <strong>OJ 60, I, SDI-1 TST</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Advogado</strong></td>
+              <td>20h de um dia às 5h do dia seguinte.</td>
+              <td>60 minutos.</td>
+              <td><strong>25%</strong>.</td>
+              <td>Art. 20, § 3º da Lei nº 8.906/1994 (EOAB).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="jurisprudence">
+        <span class="box-label">⚖️ Prorrogação da Jornada Noturna, Efeito Cascata, Quebra de Caixa e Penosidade</span>
+        <ul>
+          <li><strong>Súmula 60 do TST &amp; Art. 73, § 5º CLT:</strong> I - O adicional noturno habitual integra o salário para todos os efeitos. II - Cumprida <strong>integralmente</strong> a jornada no período noturno e prorrogada esta após as 5h, <strong>é devido o adicional noturno também quanto às horas diurnas prorrogadas</strong>.</li>
+          <li><strong>Base de Cálculo em Cascata:</strong> Pela <strong>OJ 259 SDI-1 TST</strong>, o adicional de periculosidade integra a base de cálculo do adicional noturno. Pela <strong>OJ 97 SDI-1 TST</strong>, o adicional noturno integra a base de cálculo das horas extras prestadas no período noturno (Hora extra = hora normal acrescida do adicional noturno + 50%).</li>
+          <li><strong>Quebra de Caixa (Súmula 247 do TST):</strong> Pago a ocupantes de cargo de caixa (bancários, financiários, comerciários) para retribuir atividade desgastante e eventuais diferenças/descontos. A parcela paga aos bancários sob essa denominação possui <strong>natureza salarial</strong>, integrando o salário para todos os efeitos legais.</li>
+          <li><strong>Adicional de Penosidade (Art. 7º, XXIII, CF/88):</strong> Previsto "na forma da lei", sofre de <strong>carência de amparo legal</strong> (ainda sem lei geral regulamentadora); hoje depende de previsão em norma coletiva ou regulamento empresarial. <em>Nota:</em> atenção à discussão sobre possibilidade/impossibilidade de cumulação entre adicional de insalubridade e penosidade conforme fonte autônoma.</li>
+        </ul>
+      </div>
+
+      <h3>5.4 Horas Extras / Serviço Suplementar (Art. 7º, XVI, CF · Art. 59 CLT)</h3>
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ Art. 59 da CLT e Súmulas 264, 291 e 366 do TST</summary>
+          <div class="lei-seca">
+            <strong>Art. 59, CLT:</strong> A duração diária do trabalho poderá ser acrescida de horas extras, em número não excedente de <span class="kw">duas</span>, por acordo individual, convenção coletiva ou acordo coletivo de trabalho.<br>
+            <strong>§ 1º:</strong> A remuneração da hora extra será, pelo menos, <span class="kw">50% superior</span> à da hora normal.<br>
+            <strong>§ 2º (Banco de Horas Coletivo):</strong> Poderá ser dispensado o acréscimo de salário se, por força de acordo ou convenção coletiva de trabalho, o excesso de horas em um dia for compensado pela correspondente diminuição em outro dia, de maneira que não exceda, no período máximo de <span class="kw">um ano</span>, à soma das jornadas semanais previstas, nem seja ultrapassado o limite máximo de <span class="kw">dez horas diárias</span>.<br><br>
+            <strong>Súmula 264, TST:</strong> A remuneração do serviço suplementar é composta do valor da hora normal, <span class="kw">integrado por parcelas de natureza salarial</span> e acrescido do adicional previsto em lei, contrato, acordo, convenção coletiva ou sentença normativa.<br><br>
+            <strong>Súmula 366, TST (Minutos Residuais):</strong> Não serão descontadas nem computadas como jornada extraordinária as variações de horário do registro de ponto não excedentes de <span class="kw">5 minutos</span>, observado o limite máximo de <span class="kw">10 minutos diários</span>. Se ultrapassado esse limite, será considerada como extra a <strong>totalidade</strong> do tempo que exceder a jornada normal.<br><br>
+            <strong>Súmula 291, TST (Supressão de Horas Extras Habituais):</strong> A supressão total ou parcial, pelo empregador, de serviço suplementar prestado com habitualidade, durante pelo menos <span class="kw">1 ano</span>, assegura ao empregado o direito à <strong>indenização</strong> correspondente ao valor de 1 mês das horas suprimidas, total ou parcialmente, para cada ano ou fração igual ou superior a 6 meses de prestação de serviço acima da jornada normal (média dos últimos 12 meses × valor da hora extra do dia da supressão).
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 6. GRATIFICAÇÕES E COMISSÕES ══════════════════════════════ -->
+    <section id="gratificacoes-comissoes">
+      <div class="section-label">Parte VI · Gratificações, 13º Salário e Comissões</div>
+      <h2>6. Gratificações (Semestral, Função, Tempo de Serviço e Natalina) &amp; Comissões (Art. 466 CLT)</h2>
+
+      <div class="grid2">
+        <div class="card dark">
+          <h4>Gratificações (Art. 457, § 1º da CLT)</h4>
+          <p>Parcelas pagas em decorrência de evento ou circunstância relevante ou norma. Antes da Reforma falava-se em <em>"gratificações ajustadas"</em>; pós-Reforma o texto diz <em>"gratificações legais"</em> — mas a interpretação jurisprudencial mantém a <strong>natureza salarial</strong> das gratificações contratuais habituais.</p>
+          <ul>
+            <li><strong>Gratificação de Função:</strong> Retribui função especial em exercício.</li>
+            <li><strong>Gratificação por Tempo de Serviço (Súmula 203, TST):</strong> Ex.: 1% a cada ano na empresa — possui <strong>natureza salarial</strong> e integra o salário para todos os efeitos legais.</li>
+            <li><strong>Gratificação Natalina (13º Salário):</strong> Corresponde a <strong>1/12 avos</strong> por mês de serviço. Fração igual ou superior a <strong>15 dias</strong> no mês conta como mês integral (ex.: trabalhando de <strong>17/05 a 31/05</strong> = 15 dias -> já garante 1/12!).</li>
+          </ul>
+        </div>
+
+        <div class="card gold">
+          <h4>Peculiaridade da Gratificação Semestral (Súmula 253 do TST)</h4>
+          <p><em>"A gratificação semestral <strong>não repercute</strong> no cálculo das horas extras, das férias e do aviso prévio, ainda que indenizados. Repercute, contudo, pelo seu <strong>duodécimo</strong> na indenização por antiguidade e na gratificação natalina [13º salário]."</em></p>
+          <p style="margin-top:8px;"><strong>Fórmula do duodécimo:</strong> <code>(Gratificação 1 + Gratificação 2) ÷ 12</code>.</p>
+          <p style="margin-top:8px;"><strong>Atenção (Pegadinha):</strong> "Posso pagar mensalmente uma gratificação semestral?" Se o empregador paga todo mês sob o rótulo de "semestral", pela Primazia da Realidade ela perde a periodicidade semestral e passa a integrar mensalmente como salário normal para todas as verbas!</p>
+        </div>
+      </div>
+
+      <h3>6.1 Comissões e Princípio da Alteridade (Art. 466 da CLT)</h3>
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ Art. 466 da CLT — Exigibilidade, Inadimplemento, Insolvência e Rescisão</summary>
+          <div class="lei-seca">
+            <strong>Art. 466, CLT:</strong> O pagamento de comissões e percentagens só é exigível depois de <span class="kw">ultimada a transação</span> a que se referem.<br>
+            <strong>§ 1º:</strong> Nas transações realizadas por prestações sucessivas, é exigível o pagamento das percentagens e comissões que lhes disserem respeito <span class="kw">proporcionalmente à respectiva liquidação</span>.<br>
+            <strong>§ 2º:</strong> A <span class="kw">cessação das relações de trabalho não prejudica</span> a percepção das comissões e percentagens devidas na forma estabelecida por este artigo.
+            <div class="lei-comentario">
+              <strong>Regras de Ouro das Comissões (Alteridade):</strong><br>
+              • <strong>Ultimada a transação</strong> (fechado o acordo entre comprador e vendedor), a comissão é <strong>DEVIDA mesmo em caso de inadimplemento do cliente, troca de mercadoria ou cancelamento</strong> — o risco do negócio é do empregador (Alteridade)!<br>
+              • <strong>Única Exceção para Estorno:</strong> <strong>Insolvência do comprador</strong> declarada por sentença cível -> permite estornar a comissão.<br>
+              • <strong>Vendas parceladas (Art. 466, § 1º):</strong> Pagas conforme o vencimento das prestações, independentemente de o comprador estar adimplente.<br>
+              • <strong>Fim do contrato (Art. 466, § 2º):</strong> Mesmo após a demissão, as comissões de vendas já ultimadas continuam sendo devidas, independentemente do número de parcelas faltantes.
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 7. MAPAS MENTAIS E MNEMÔNICOS ══════════════════════════════ -->
+    <section id="mapas-mnemonicos">
+      <div class="section-label">Parte VII · Fixação Visual &amp; Memorização Rápida</div>
+      <h2>7. Mapas Mentais Visuais &amp; Mnemônicos de Alto Contraste</h2>
+
+      <div class="mindmap">
+<span class="hl">MAPA MENTAL 01 · VALIDADE DO CONTRATO &amp; REMUNERAÇÃO (CLT / CF / TST)</span>
+│
+├── <span class="sub">1. MORFOLOGIA DO CONTRATO (Art. 104 CC + CLT)</span>
+│   ├── Agente Capaz: ≥16 anos (14 anos só Aprendiz) · &lt;18 sem noturno/perigoso/insalubre
+│   │   └── Emancipado aos 16 (Art. 5º, V, CC) → <span class="warn">mantém proteção trabalhista (&lt;18)</span>
+│   ├── Objeto &amp; Nulidades:
+│   │   ├── Proibido/Irregular (menor 13 anos; PM Súm. 386) → Efeitos <span class="hl">EX NUNC</span> (recebe tudo)
+│   │   ├── Ilícito (Jogo do Bicho OJ 199; Tráfico) → <span class="warn">NULO</span> (sem efeito trabalhista)
+│   │   └── Sem Concurso (Súm. 363 TST) → Nulidade PARCIAL (<span class="hl">Saldo Salário SM + FGTS</span>; sem CTPS)
+│   └── Forma: Livre (regra) | Escrita (Atleta Profissional, Artista Profissional)
+│
+├── <span class="sub">2. REMUNERAÇÃO = SALÁRIO + GORJETAS (Art. 457 CLT)</span>
+│   ├── CTPS: 5 dias úteis (Art. 29) → especificar salário + estimativa de gorjeta
+│   └── Gorjetas (Súm. 354 TST):
+│       ├── Integra: 13º Salário, Férias, FGTS
+│       └── <span class="warn">NÃO integra: Aviso-Prévio, Adicional Noturno, Horas Extras, RSR</span>
+│
+└── <span class="sub">3. REFORMA TRABALHISTA (Art. 457, § 2º CLT — NÃO SÃO SALÁRIO)</span>
+    ├── Ajuda de Custo | Auxílio-Alimentação (<span class="warn">vedado em dinheiro</span>)
+    ├── Diárias para Viagem (qualquer %) | Prêmios | Abonos
+    └── Efeito: Sem incorporação ao contrato + Sem encargos trabalhistas/previdenciários
+      </div>
+
+      <div class="mindmap">
+<span class="hl">MAPA MENTAL 02 · ADICIONAIS &amp; EFEITO CASCATA (AULA 12)</span>
+│
+├── <span class="sub">INSALUBRIDADE (Art. 192 CLT)</span> → 10% / 20% / 40% sobre <span class="hl">Salário Mínimo</span> (SV 4 STF)
+│   ├── Exige norma oficial do MTE (NR-15 / Súm. 448, I) — Intermitente recebe (Súm. 47)
+│   ├── EPI eficaz exclui (Súm. 80), mas empresa deve fiscalizar uso (Súm. 289)
+│   └── Integra Hora Extra (OJ 47 SDI-1) | Não acumula com Periculosidade (Art. 193, § 2º)
+│
+├── <span class="sub">PERICULOSIDADE (Art. 193 CLT)</span> → <span class="hl">30%</span> sobre <span class="hl">Salário Básico</span>
+│   ├── Inflamáveis/Explosivos/Elétrica + Segurança (Port. 1.885/13) + Trânsito + Motocicleta
+│   ├── Permanente/Intermitente = SIM | Eventual/tempo extrem. reduzido = NÃO (Súm. 364, I)
+│   └── Integra HE e Indenização (Súm. 132, I) + Adic. Noturno (OJ 259) | Sobreaviso = NÃO (Súm. 132, II)
+│
+├── <span class="sub">ADICIONAL NOTURNO</span>
+│   ├── Urbano: 22h–5h | 20% | Hora ficta 52'30" (Art. 73 CLT) + Prorrogação (Súm. 60, II)
+│   ├── Rural: Lavoura 21h–5h / Pecuária 20h–4h | 25% | 60' (Lei 5.889/73)
+│   ├── Portuário: 19h–7h | 60' (OJ 60 SDI-1) | Advogado: 20h–5h | 25% (Lei 8.906/94)
+│   └── Integra Hora Extra Noturna (OJ 97 SDI-1)
+│
+└── <span class="sub">HORA EXTRA (Art. 59 CLT)</span> → Máx. 2h/dia | Mín. +50% | Minutos residuais 5'/10' (Súm. 366)
+    └── Supressão ≥ 1 ano = Indenização (Súm. 291) | Comissionista = só adicional 50% (Súm. 340)
+      </div>
+
+      <div class="mnemonic-card">
+        <h3>🧠 Mnemônico 01 · As 4 Verbas onde a Gorjeta NÃO Incide (Súmula 354 TST)</h3>
+        <p>Guarde o acrônimo <span class="mnemonic-pill">A · A · H · R</span> ("Ah, Raro!") para lembrar o que <strong>NÃO</strong> recebe reflexo das gorjetas:</p>
+        <p><span class="mnemonic-pill">A</span> <strong>Aviso-prévio</strong></p>
+        <p><span class="mnemonic-pill">A</span> <strong>Adicional noturno</strong></p>
+        <p><span class="mnemonic-pill">H</span> <strong>Horas extras</strong></p>
+        <p><span class="mnemonic-pill">R</span> <strong>Repouso Semanal Remunerado (RSR)</strong></p>
+      </div>
+
+      <div class="mnemonic-card">
+        <h3>🧠 Mnemônico 02 · As 5 Parcelas NÃO Salariais Pós-Reforma (Art. 457, § 2º CLT)</h3>
+        <p>Lembre da sigla <span class="mnemonic-pill">D · A · A · P · A</span> ("Dá pra pagar sem encargo!"):</p>
+        <p><span class="mnemonic-pill">D</span> <strong>Diárias para viagem</strong> (mesmo se &gt; 50% do salário!)</p>
+        <p><span class="mnemonic-pill">A</span> <strong>Ajuda de custo</strong> (ex.: combustível para viabilizar o serviço)</p>
+        <p><span class="mnemonic-pill">A</span> <strong>Auxílio-alimentação</strong> (desde que <strong>NÃO</strong> pago em dinheiro)</p>
+        <p><span class="mnemonic-pill">P</span> <strong>Prêmios</strong> (desempenho superior ao ordinariamente esperado)</p>
+        <p><span class="mnemonic-pill">A</span> <strong>Abonos</strong> (antecipações pecuniárias do empregador)</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 8. REVISÃO ATIVA (QUESTÕES COMENTADAS) ══════════════════════════════ -->
+    <section id="revisao-ativa">
+      <div class="section-label">Parte VIII · Treinamento Direcionado</div>
+      <h2>8. Revisão Ativa: Questões Discursivas, V/F, CEBRASPE &amp; FGV/OAB</h2>
+
+      <div class="exercise">
+        <div class="question-header">
+          <span class="badge-banca">FGV · OAB / Concurso</span>
+          <strong>Questão 01 — Morfologia, Nulidades e Trabalho Ilícito vs. Proibido</strong>
+        </div>
+        <p>João, policial militar da ativa, trabalha nos dias de folga como segurança patrimonial em uma loja de departamentos com subordinação, horário fixo e salário mensal. Em paralelo, Pedro trabalha como apontador de "jogo do bicho" em uma banca no centro da cidade, também com horário e salário fixo. Ajuizadas ações trabalhistas por ambos buscando o reconhecimento do vínculo de emprego e todas as verbas rescisórias, assinale a alternativa correta:</p>
+        <p>A) Ambos terão o vínculo reconhecido, pois vigora no Direito do Trabalho o princípio da primazia da realidade.<br>
+        B) Nenhum dos dois terá o vínculo reconhecido, pois João violou estatuto militar e Pedro praticou contravenção penal.<br>
+        C) João terá o vínculo reconhecido com base na Súmula 386 do TST, enquanto o contrato de Pedro é nulo por ilicitude do objeto (OJ 199 da SDI-1 do TST), não gerando efeitos trabalhistas.<br>
+        D) João terá direito apenas a saldo de salários e FGTS (Súmula 363 do TST), enquanto Pedro receberá todas as verbas pela vedação ao enriquecimento ilícito.</p>
+        <details class="gabarito">
+          <summary>🔍 Ver resposta comentada</summary>
+          <div style="margin-top:10px;">
+            <strong>Gabarito: C.</strong><br>
+            João exerce atividade lícita em si (trabalho proibido/irregular pelo estatuto militar), aplicando-se a teoria trabalhista das nulidades e a <strong>Súmula 386 do TST</strong>. Já Pedro exerce atividade contravencional (trabalho ilícito), atraindo a <strong>OJ 199 da SDI-1 do TST</strong>, sem produção de efeitos trabalhistas.
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise">
+        <div class="question-header">
+          <span class="badge-banca">CEBRASPE · Julgamento V / F</span>
+          <strong>Questão 02 — Reforma Trabalhista, Diárias e Salário-Utilidade</strong>
+        </div>
+        <p>Julgue os itens a seguir como <strong>Verdadeiro (V)</strong> ou <strong>Falso (F)</strong>:</p>
+        <p><strong>Item I:</strong> Após a Lei nº 13.467/2017, as diárias para viagem continuam integrando o salário pelo seu valor total sempre que excederem a 50% do salário mensal do empregado, conforme as Súmulas 101 e 318 do TST.<br>
+        <strong>Item II:</strong> Qualquer empregador, ainda que não inscrito no PAT, pode pagar auxílio-alimentação sem natureza salarial com base no Art. 457, § 2º da CLT, desde que não efetue o pagamento em dinheiro.<br>
+        <strong>Item III:</strong> Os prêmios concedidos habitualmente por desempenho superior ao ordinariamente esperado não se incorporam ao contrato de trabalho nem sofrem incidência de FGTS ou INSS.</p>
+        <details class="gabarito">
+          <summary>🔍 Ver resposta comentada</summary>
+          <div style="margin-top:10px;">
+            <strong>Gabarito: I - FALSO | II - VERDADEIRO | III - VERDADEIRO.</strong><br>
+            • <strong>Item I (Falso):</strong> O Art. 457, § 2º da CLT excluiu totalmente as diárias para viagem da remuneração, independentemente de superarem 50% do salário (superação da antiga regra das Súmulas 101 e 318).<br>
+            • <strong>Item II (Verdadeiro):</strong> Conforme o Art. 457, § 2º da CLT e nota técnica do MTE (2023), a não incidência salarial independe de inscrição no PAT, desde que vedado o pagamento em dinheiro.<br>
+            • <strong>Item III (Verdadeiro):</strong> Redação literal do Art. 457, § 2º da CLT.
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise">
+        <div class="question-header">
+          <span class="badge-banca">FGV · OAB Exame de Ordem</span>
+          <strong>Questão 03 — Insalubridade, Periculosidade e Adicional Noturno</strong>
+        </div>
+        <p>Carlos trabalha em indústria química exposto a agente insalubre em grau médio (20%) e também entra diariamente, de forma intermitente, em área de risco acentuado com inflamáveis, além de cumprir jornada noturna urbana das 22h às 5h. Sobre os adicionais devidos a Carlos, assinale a afirmativa correta:</p>
+        <p>A) Carlos poderá cumular o adicional de insalubridade e o de periculosidade, pois os fatos geradores são totalmente distintos.<br>
+        B) Carlos deverá optar por um dos dois adicionais (insalubridade ou periculosidade), não sendo possível cumular, e caso opte pela periculosidade, esta integrará a base de cálculo do seu adicional noturno.<br>
+        C) Se Carlos receber EPIs aprovados pelo MTE, o simples fornecimento pela empresa já a exime do pagamento da insalubridade, mesmo que Carlos não os utilize.<br>
+        D) No trabalho urbano, a hora noturna entre 22h e 5h equivale a 60 minutos, com acréscimo mínimo de 25%.</p>
+        <details class="gabarito">
+          <summary>🔍 Ver resposta comentada</summary>
+          <div style="margin-top:10px;">
+            <strong>Gabarito: B.</strong><br>
+            • Pela jurisprudência do TST e Art. 193, § 2º da CLT, é vedada a cumulação entre insalubridade e periculosidade, mesmo com fatos geradores distintos, cabendo ao empregado optar pelo mais vantajoso.<br>
+            • Pela <strong>OJ 259 da SDI-1 do TST</strong>, o adicional de periculosidade compõe a base de cálculo do adicional noturno.<br>
+            • Erro da C: a <strong>Súmula 289 do TST</strong> exige que o empregador fiscalize e garanta o uso efetivo do EPI.<br>
+            • Erro da D: no urbano, a hora ficta é de 52'30" e o adicional é de 20% (Art. 73 CLT).
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise">
+        <div class="question-header">
+          <span class="badge-banca">Questão Discursiva · Prova Acadêmica</span>
+          <strong>Questão 04 — Gorjetas, Comissões e Salário Complessivo</strong>
+        </div>
+        <p><strong>a)</strong> Diferencie remuneração e salário e explique quais parcelas trabalhistas sofrem e quais não sofrem repercussão das gorjetas segundo a Súmula 354 do TST.<br>
+        <strong>b)</strong> Um vendedor comissionista ultimou uma venda parcelada em 10 vezes no dia 10 de março e foi dispensado sem justa causa em 20 de março. Em abril, o cliente deixou de pagar a segunda parcela. A empresa pode recusar o pagamento das comissões restantes ao ex-empregado ou estornar a comissão pela inadimplência do comprador?</p>
+        <details class="gabarito">
+          <summary>🔍 Ver resposta comentada</summary>
+          <div style="margin-top:10px;">
+            <strong>Padrão de Resposta:</strong><br>
+            <strong>a)</strong> Conforme o Art. 457 da CLT, <strong>remuneração é gênero</strong> que abrange o <strong>salário</strong> (pago diretamente pelo empregador em função do contrato) somado às <strong>gorjetas</strong> (pagas por terceiros/clientes). Pela <strong>Súmula 354 do TST</strong>, as gorjetas integram a remuneração para fins de <strong>13º salário, férias e FGTS</strong>, mas <strong>não</strong> servem de base de cálculo para <strong>aviso-prévio, adicional noturno, horas extras e repouso semanal remunerado (RSR)</strong>.<br>
+            <strong>b)</strong> <strong>NÃO.</strong> Pelo <strong>Art. 466, §§ 1º e 2º da CLT</strong> e pelo <strong>Princípio da Alteridade</strong>, uma vez ultimada a transação, a comissão é devida proporcionalmente ao vencimento das prestações, <strong>independentemente do adimplemento</strong> do comprador e sem prejuízo pela cessação do contrato de trabalho. O estorno só seria admitido na hipótese excepcional de <strong>insolvência do comprador declarada por sentença cível</strong>.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 9. FLASHCARDS E CHEAT SHEET FINAL ══════════════════════════════ -->
+    <section id="flashcards-cheatsheet">
+      <div class="section-label">Parte IX · Véspera de Prova</div>
+      <h2>9. Flashcards de Memorização Rápida &amp; Cheat Sheet Final</h2>
+
+      <div class="flashcards-grid">
+        <div class="flashcard">
+          <div class="flashcard-q">Menor emancipado aos 16 anos pelo emprego perde a proteção trabalhista?</div>
+          <div class="flashcard-a"><strong>Não.</strong> A emancipação (Art. 5º, V, CC) cessa a incapacidade civil, mas as proibições trabalhistas ao menor de 18 anos (noturno, perigoso, insalubre) continuam valendo integralmente.</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Quais os dois únicos direitos na Súmula 363 do TST (sem concurso)?</div>
+          <div class="flashcard-a"><strong>1) Saldo de salários</strong> pelas horas trabalhadas (respeitada a hora do salário mínimo) e <strong>2) Depósitos do FGTS</strong>. Sem anotação na CTPS.</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Qual o prazo para anotar a CTPS após admissão?</div>
+          <div class="flashcard-a"><strong>5 dias úteis</strong> (Art. 29 da CLT), especificando o salário (dinheiro/utilidades) e a estimativa da gorjeta (§ 1º).</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Empregado público com jornada reduzida pode ganhar menos que 1 salário mínimo?</div>
+          <div class="flashcard-a"><strong>Não</strong> (OJ 358, II, SDI-1 e Tema 900 STF). A proporcionalidade só vale para o setor privado (OJ 358, I).</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Qual a diferença entre utilidade PELO trabalho e PARA o trabalho?</div>
+          <div class="flashcard-a"><strong>PELO trabalho</strong> = contraprestação (é salário). <strong>PARA o trabalho</strong> = ferramenta/meio de execução (não é salário).</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Qual o divisor de horas extras do comissionista sujeito a controle de ponto?</div>
+          <div class="flashcard-a">O número de <strong>horas efetivamente trabalhadas</strong> no mês, recebendo apenas o adicional de <strong>50%</strong> (Súmula 340 do TST).</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Gratificação semestral reflete em horas extras, férias e aviso prévio?</div>
+          <div class="flashcard-a"><strong>Não</strong> (Súmula 253 TST). Repercute apenas pelo seu duodécimo (1/12) na indenização por antiguidade e no <strong>13º salário</strong>.</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Adicional de periculosidade incide sobre horas de sobreaviso?</div>
+          <div class="flashcard-a"><strong>Não</strong> (Súmula 132, II, TST), pois no sobreaviso o empregado não está exposto às condições de risco.</div>
+        </div>
+      </div>
+
+      <div class="cheatsheet">
+        <h3 style="margin-top:0;">⚡ Cheat Sheet de 1 Página · Resumo Denso para Véspera de Prova</h3>
+        <ul>
+          <li><strong>Capacidade (Art. 7º, XXXIII, CF / Art. 403 CLT):</strong> Proibido &lt;16 anos (salvo aprendiz ≥14). Proibido noturno/perigoso/insalubre &lt;18 anos. Emancipação civil aos 16 anos (Art. 5º, V, CC) não retira proteção trabalhista.</li>
+          <li><strong>Nulidades:</strong> Trabalho proibido/irregular (menor de 13 anos; PM Súm. 386) → efeitos <em>ex nunc</em> (recebe direitos). Trabalho ilícito (jogo do bicho OJ 199; tráfico) → nulo sem efeitos trabalhistas. Sem concurso público (Súm. 363) → só horas trabalhadas (valor SM) + FGTS, sem CTPS.</li>
+          <li><strong>Forma:</strong> Livre em regra; escrita por exceção (Atleta Profissional, Artista Profissional).</li>
+          <li><strong>Remuneração vs. Salário (Art. 457 e Súm. 354):</strong> Remuneração = Salário + Gorjetas. CTPS em 5 dias úteis (Art. 29). Gorjetas integram 13º, Férias e FGTS; <strong>NÃO</strong> integram Aviso-Prévio, Adicional Noturno, Horas Extras e RSR.</li>
+          <li><strong>Denominações Impróprias:</strong> Salário de contribuição/benefício, Salário-família (Lei 4.266/63), Salário-maternidade (INSS paga direto à doméstica, avulsa e adotante/guarda judicial) e Salário-educação.</li>
+          <li><strong>Proteções Salariais:</strong> Súm. 91 (nulo salário complessivo); Art. 78 CLT (garantia do SM ao comissionista); OJ 272 (soma das parcelas salariais diretas ≥ SM); OJ 358 (proporcionalidade só no privado; vedada no setor público — Tema 900 STF); OJ 71 SDI-2 (múltiplo de SM pode, reajuste automático não).</li>
+          <li><strong>Utilidades &amp; Reforma:</strong> Fornecida <em>pelo</em> trabalho = salário; <em>para</em> o trabalho = instrumento (Art. 458, § 2º). Proibido pagar com bebidas alcoólicas ou drogas nocivas. PAT e Auxílio-Alimentação não em dinheiro (Art. 457, § 2º) não são salário; vale-refeição contratual tradicional (Súm. 241) é salário. Art. 457, § 2º exclui da remuneração, incorporação e encargos: ajuda de custo, auxílio-alimentação (não dinheiro), diárias de viagem (qualquer %), prêmios e abonos.</li>
+          <li><strong>Insalubridade (10/20/40%):</strong> Base = Salário Mínimo (SV 4 STF / Súm. 228 TST). Exige NR-15 (Súm. 448, I). Intermitente recebe (Súm. 47). EPI neutralizador exclui se fiscalizado (Súm. 80 e 289). Reclassificação reduz/retira sem ferir irredutibilidade (Súm. 248). Integra HE (OJ 47).</li>
+          <li><strong>Periculosidade (30%):</strong> Base = Salário Básico (Art. 193, § 1º). Inclui inflamáveis, explosivos, elétrica, segurança (Port. 1.885/13), agentes de trânsito e motocicleta (§ 4º). Permanente/intermitente recebe; eventual/tempo extremamente reduzido não (Súm. 364, I). Integra HE/indenização (Súm. 132, I) e Adic. Noturno (OJ 259); não integra sobreaviso (Súm. 132, II). <strong>Vedada cumulação</strong> com insalubridade (Art. 193, § 2º).</li>
+          <li><strong>Noturno &amp; Hora Extra:</strong> Urbano 22h–5h, 20%, hora 52'30" + prorrogação (Súm. 60, II). Rural 21h–5h (lavoura) / 20h–4h (pecuária), 25%. Portuário 19h–7h, 60'. Advogado 20h–5h, 25%. Hora extra (+50%): máx. 2h/dia; minutos residuais 5'/10' (Súm. 366); supressão ≥1 ano gera indenização (Súm. 291); comissionista recebe só +50% (Súm. 340).</li>
+          <li><strong>Gratificações &amp; Comissões:</strong> Tempo de serviço integra (Súm. 203). Semestral reflete por 1/12 só em antiguidade e 13º (Súm. 253). 13º: ≥15 dias no mês = 1/12 integral. Comissões (Art. 466): devidas após ultimada a transação mesmo com inadimplemento/cancelamento/fim do contrato; único estorno lícito = insolvência declarada por sentença cível.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="text-align: center; color: #94a3b8; font-size: 0.9rem;">
+      <p><strong>Portal de Estudos Acadêmicos · Direito do Trabalho I</strong></p>
+      <p>&copy; 2026 - Material Consolidado, Integral e Atualizado com Foco em Provas, OAB e Concursos.</p>
+    </div>
+  </footer>
+
+  <script src="../../portal-core.js"></script>
+</body>
+
+</html>

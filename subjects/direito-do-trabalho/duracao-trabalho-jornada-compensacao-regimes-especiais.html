@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Direito do Trabalho – Duração do Trabalho, Jornada, Compensação &amp; Regimes Especiais | Resumo Consolidado 05</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../../base-style.css">
+
+  <style>
+    /* Identidade Visual: Direito do Trabalho (Âmbar Dourado / Terracota) */
+    :root {
+      --p-700: #78350F;
+      --p-600: #B45309;
+      --p-500: #F59E0B;
+      --p-400: #FBBF24;
+      --p-100: #FEF3C7;
+      --p-50: #FFFBEB;
+      --primary: #F59E0B;
+      --primary-dark: #78350F;
+      --accent-gold: #D4AF37;
+      --accent-teal: #0D9488;
+      --bg-card: #ffffff;
+      --text-main: #1f2937;
+      --text-muted: #4b5563;
+      --border-color: #e5e7eb;
+    }
+
+    [data-theme="dark"] {
+      --bg-card: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-color: #334155;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-main, #f8fafc);
+      color: var(--text-main);
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--p-700) 0%, #1c130b 100%);
+      color: white;
+      padding: 70px 20px 50px;
+      text-align: center;
+      border-radius: 0 0 35px 35px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .header-content {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+      padding: 6px 18px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    header h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin: 20px 0 12px;
+      font-weight: 800;
+      line-height: 1.18;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      font-family: 'Lora', serif;
+      font-size: 1.12rem;
+      opacity: 0.92;
+      max-width: 860px;
+      margin: 0 auto 24px;
+      font-style: italic;
+    }
+
+    .meta {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .meta span {
+      background: rgba(255, 255, 255, 0.12);
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 30px 20px 60px;
+    }
+
+    section {
+      background: var(--bg-card);
+      border-radius: 18px;
+      padding: 35px;
+      margin-bottom: 35px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    }
+
+    .section-label {
+      color: var(--p-600);
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    [data-theme="dark"] .section-label {
+      color: var(--p-400);
+    }
+
+    h2 {
+      font-family: 'Outfit', sans-serif;
+      color: var(--p-700);
+      font-size: 1.85rem;
+      margin-top: 5px;
+      margin-bottom: 20px;
+      border-left: 6px solid var(--p-500);
+      padding-left: 15px;
+      line-height: 1.3;
+    }
+
+    [data-theme="dark"] h2 {
+      color: var(--p-400);
+    }
+
+    h3 {
+      font-family: 'Outfit', sans-serif;
+      color: var(--p-600);
+      font-size: 1.32rem;
+      margin-top: 28px;
+      margin-bottom: 12px;
+    }
+
+    [data-theme="dark"] h3 {
+      color: #fbbf24;
+    }
+
+    h4 {
+      font-family: 'Outfit', sans-serif;
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 1.08rem;
+      color: var(--p-700);
+    }
+
+    [data-theme="dark"] h4 {
+      color: #fcd34d;
+    }
+
+    ul, ol {
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    /* Objetivos de Aprendizagem */
+    .objectives-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .objective-item {
+      background: var(--p-50);
+      border: 1px solid #fde68a;
+      border-left: 5px solid var(--p-600);
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 0.95rem;
+    }
+
+    [data-theme="dark"] .objective-item {
+      background: rgba(245, 158, 11, 0.08);
+      border-color: rgba(245, 158, 11, 0.25);
+    }
+
+    .objective-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 800;
+      color: var(--p-600);
+      font-size: 0.8rem;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    [data-theme="dark"] .objective-num {
+      color: var(--p-400);
+    }
+
+    /* Explanação em 3 Níveis */
+    .level-container {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin: 20px 0;
+    }
+
+    .level-box {
+      padding: 18px 22px;
+      border-radius: 12px;
+      border-left: 5px solid;
+    }
+
+    .level-1 {
+      background: rgba(245, 158, 11, 0.08);
+      border-color: #f59e0b;
+    }
+
+    .level-2 {
+      background: rgba(13, 148, 136, 0.08);
+      border-color: #0d9488;
+    }
+
+    .level-3 {
+      background: rgba(120, 53, 15, 0.08);
+      border-color: #78350F;
+    }
+
+    [data-theme="dark"] .level-3 {
+      background: rgba(245, 158, 11, 0.14);
+      border-color: #f59e0b;
+    }
+
+    .level-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .level-1 .level-title { color: #b45309; }
+    .level-2 .level-title { color: #0f766e; }
+    .level-3 .level-title { color: #78350F; }
+    [data-theme="dark"] .level-1 .level-title { color: #fbbf24; }
+    [data-theme="dark"] .level-2 .level-title { color: #2dd4bf; }
+    [data-theme="dark"] .level-3 .level-title { color: #fcd34d; }
+
+    /* Lei Seca Interativa */
+    .artigo {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      margin: 15px 0;
+      padding: 14px 18px;
+      transition: all 0.25s ease;
+    }
+
+    .artigo summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-family: 'Outfit', sans-serif;
+      color: var(--p-700);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: transparent;
+      padding: 4px 0;
+    }
+
+    [data-theme="dark"] .artigo summary {
+      color: var(--p-400);
+    }
+
+    .artigo summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .artigo summary::after {
+      content: '➕';
+      font-size: 0.88rem;
+      flex-shrink: 0;
+    }
+
+    .artigo[open] summary::after {
+      content: '➖';
+    }
+
+    .lei-seca {
+      background: #0F172A;
+      color: #E2E8F0;
+      padding: 18px 20px;
+      border-radius: 10px;
+      margin-top: 14px;
+      border-left: 4px solid var(--p-500);
+      font-family: 'Lora', serif;
+      font-size: 0.97rem;
+      line-height: 1.75;
+    }
+
+    .lei-seca .kw {
+      background: rgba(245, 158, 11, 0.22);
+      color: #FDE68A;
+      border-color: rgba(245, 158, 11, 0.45);
+    }
+
+    .lei-comentario {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.2);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      color: #CBD5E1;
+    }
+
+    .kw {
+      font-weight: 700;
+      color: #92400e;
+      background: #fef3c7;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.86em;
+    }
+
+    [data-theme="dark"] .kw {
+      background: rgba(245, 158, 11, 0.22);
+      color: #fcd34d;
+    }
+
+    /* Grids e Cards */
+    .grid2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin: 20px 0;
+    }
+
+    .grid3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin: 20px 0;
+    }
+
+    .card {
+      background: var(--bg-card);
+      padding: 22px;
+      border-radius: 14px;
+      border: 1px solid var(--border-color);
+      border-top: 4px solid var(--p-500);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    }
+
+    .card.gold { border-top-color: var(--accent-gold); }
+    .card.teal { border-top-color: var(--accent-teal); }
+    .card.dark { border-top-color: var(--p-700); }
+
+    /* Boxes Informativos Coloridos */
+    .box-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      text-transform: uppercase;
+      color: white;
+      margin-bottom: 0.75rem;
+      line-height: 1.4;
+    }
+
+    .exam-tip {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 6px solid #d97706;
+      color: #78350f;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .exam-tip .box-label { background: #d97706; }
+
+    .pitfall {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-left: 6px solid #dc2626;
+      color: #991b1b;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .pitfall .box-label { background: #dc2626; }
+
+    .doctrine {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 6px solid #16a34a;
+      color: #166534;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .doctrine .box-label { background: #16a34a; }
+
+    .jurisprudence {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 6px solid #0284c7;
+      color: #075985;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .jurisprudence .box-label { background: #0284c7; }
+
+    .note-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 6px solid #475569;
+      color: #334155;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .note-box .box-label { background: #475569; }
+
+    .callout-revisao {
+      background: #fff1f2;
+      border: 1px solid #fecdd3;
+      border-left: 6px solid #e11d48;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+      color: #881337;
+    }
+    .callout-revisao .box-label { background: #e11d48; }
+
+    [data-theme="dark"] .exam-tip { background: rgba(245, 158, 11, 0.1); border-color: rgba(245, 158, 11, 0.25); color: #fef3c7; }
+    [data-theme="dark"] .pitfall { background: rgba(239, 68, 68, 0.1); border-color: rgba(239, 68, 68, 0.25); color: #fee2e2; }
+    [data-theme="dark"] .doctrine { background: rgba(22, 163, 74, 0.1); border-color: rgba(22, 163, 74, 0.25); color: #dcfce7; }
+    [data-theme="dark"] .jurisprudence { background: rgba(2, 132, 199, 0.1); border-color: rgba(2, 132, 199, 0.25); color: #e0f2fe; }
+    [data-theme="dark"] .note-box { background: rgba(148, 163, 184, 0.1); border-color: rgba(148, 163, 184, 0.25); color: #e2e8f0; }
+    [data-theme="dark"] .callout-revisao { background: rgba(225, 29, 72, 0.12); border-color: rgba(244, 63, 94, 0.3); color: #ffe4e6; }
+
+    /* Tabelas */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 22px 0;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--bg-card);
+      margin: 0;
+    }
+
+    th {
+      background: var(--p-700);
+      color: white;
+      padding: 14px;
+      text-align: left;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.94rem;
+    }
+
+    td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 0.92rem;
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Exemplos Práticos 3D */
+    .examples-3d {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin: 22px 0;
+    }
+
+    .ex-dim {
+      border-radius: 14px;
+      padding: 18px 20px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    .ex-dim-tag {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .ex-cotidiano { border-top: 4px solid #f59e0b; }
+    .ex-cotidiano .ex-dim-tag { background: #d97706; }
+
+    .ex-forense { border-top: 4px solid #0d9488; }
+    .ex-forense .ex-dim-tag { background: #0d9488; }
+
+    .ex-exame { border-top: 4px solid #78350F; }
+    .ex-exame .ex-dim-tag { background: #78350F; }
+
+    /* Mapa Mental Monospace */
+    .mindmap {
+      background: #0F172A;
+      color: #38BDF8;
+      font-family: 'JetBrains Mono', monospace;
+      padding: 24px;
+      border-radius: 14px;
+      line-height: 1.65;
+      font-size: 0.87rem;
+      overflow-x: auto;
+      margin: 22px 0;
+      border: 1px solid #1E293B;
+      box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.45);
+      white-space: pre;
+    }
+
+    .mindmap .hl {
+      color: #FACC15;
+      font-weight: 700;
+    }
+
+    .mindmap .sub {
+      color: #34D399;
+      font-weight: 700;
+    }
+
+    .mindmap .warn {
+      color: #FB7185;
+      font-weight: 700;
+    }
+
+    /* Mnemônicos */
+    .mnemonic-card {
+      background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+      color: #F8FAFC;
+      padding: 24px;
+      border-radius: 16px;
+      margin: 22px 0;
+      border: 2px solid var(--p-500);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.25);
+    }
+
+    .mnemonic-card h3 {
+      color: #FACC15 !important;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    .mnemonic-card p, .mnemonic-card li {
+      color: #F8FAFC;
+    }
+
+    .mnemonic-pill {
+      background: #FACC15;
+      color: #0F172A;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 900;
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-size: 1.05rem;
+      display: inline-block;
+      margin-right: 6px;
+      border: 1px solid #EAB308;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Questões e Revisão Ativa */
+    .exercise {
+      background: var(--bg-card);
+      padding: 22px;
+      border-radius: 14px;
+      margin-bottom: 20px;
+      border: 1px solid var(--border-color);
+    }
+
+    .question-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .badge-banca {
+      background: var(--p-700);
+      color: white;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .gabarito {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: rgba(13, 148, 136, 0.08);
+      border-left: 4px solid var(--accent-teal);
+      border-radius: 8px;
+      color: var(--text-main);
+      font-size: 0.94rem;
+    }
+
+    .gabarito summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--accent-teal);
+      background: transparent;
+      padding: 0;
+    }
+
+    /* Flashcards */
+    .flashcards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin: 22px 0;
+    }
+
+    .flashcard {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-top: 4px solid var(--p-500);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .flashcard-q {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      color: var(--p-700);
+      margin-bottom: 10px;
+      font-size: 1rem;
+    }
+
+    [data-theme="dark"] .flashcard-q {
+      color: #FCD34D;
+    }
+
+    .flashcard-a {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      border-top: 1px dashed var(--border-color);
+      padding-top: 10px;
+    }
+
+    /* Cheat Sheet Final */
+    .cheatsheet {
+      background: linear-gradient(135deg, var(--p-50) 0%, #FFFFFF 100%);
+      border: 2px dashed var(--p-500);
+      border-radius: 16px;
+      padding: 26px;
+      margin-top: 20px;
+    }
+
+    [data-theme="dark"] .cheatsheet {
+      background: rgba(15, 23, 42, 0.65);
+    }
+
+    .formula-box {
+      background: var(--p-50);
+      border: 1px solid #fcd34d;
+      border-radius: 12px;
+      padding: 16px 20px;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      text-align: center;
+      color: var(--p-700);
+      margin: 18px 0;
+      font-size: 1rem;
+    }
+
+    [data-theme="dark"] .formula-box {
+      background: rgba(245, 158, 11, 0.14);
+      border-color: rgba(245, 158, 11, 0.35);
+      color: #fde68a;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- ══════════════════════════════ HERO SECTION ══════════════════════════════ -->
+  <header>
+    <div class="header-content">
+      <div class="badge">Direito do Trabalho I · Resumo Consolidado 05</div>
+      <h1>Duração do Trabalho, Jornada, Compensação &amp; Regimes Especiais</h1>
+      <div class="subtitle">Conceitos Estruturantes (Duração × Jornada × Horário), Tempo à Disposição, Fim das Horas In Itinere vs. Acidente de Trajeto, Prontidão e Sobreaviso, Divisor 220h, Banco de Horas, Prorrogação Compulsória, Bancários, Turnos Ininterruptos, Escala 12x36 e Regime de Tempo Parcial</div>
+      <div class="meta">
+        <span>⚖️ Arts. 4º, 58, 58-A, 59, 59-A, 60, 61, 224 e 244 CLT</span>
+        <span>🏛️ Art. 7º, XIII, XIV, XVI e XXXIII CF/88 · Lei 13.467/2017</span>
+        <span>🎯 Foco em Faculdade, OAB e Concursos</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container">
+      <a href="../../index.html" class="home-btn" title="Voltar ao Portal">← Portal</a>
+      <div class="nav-list">
+        <a href="#objetivos" class="nav-item active">Objetivos</a>
+        <a href="#conceitos-composicao" class="nav-item">Conceitos &amp; Composição</a>
+        <a href="#tempo-disposicao-trajeto" class="nav-item">Tempo à Disposição &amp; Trajeto</a>
+        <a href="#prontidao-sobreaviso" class="nav-item">Prontidão &amp; Sobreaviso</a>
+        <a href="#jornada-compensacao" class="nav-item">Jornada &amp; Banco de Horas</a>
+        <a href="#prorrogacao-compulsoria" class="nav-item">Art. 61 &amp; Noturno</a>
+        <a href="#regimes-especiais" class="nav-item">Regimes Especiais</a>
+        <a href="#mapas-mnemonicos" class="nav-item">Mapas &amp; Mnemônicos</a>
+        <a href="#revisao-ativa" class="nav-item">Questões</a>
+        <a href="#flashcards-cheatsheet" class="nav-item">Flashcards &amp; Véspera</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro">🌓</button>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- ══════════════════════════════ 0. OBJETIVOS DE APRENDIZAGEM ══════════════════════════════ -->
+    <section id="objetivos">
+      <div class="section-label">Plano de Estudo · Aula 13 e Guia Prático</div>
+      <h2>0. Objetivos de Aprendizagem</h2>
+      <p>Ao concluir este módulo integral — elaborado a partir da Aula 13 da Prof.ª Naiara Carneiro Marinho e do Guia Prático de Duração do Trabalho — você dominará todos os critérios de contagem, limitação e flexibilização do tempo de trabalho:</p>
+      <div class="objectives-grid">
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 01</span>
+          Distinguir tecnicamente <strong>duração do trabalho</strong>, <strong>jornada de trabalho</strong> e <strong>horário de trabalho</strong>, compreendendo a função sanitária, de segurança e de produtividade das normas de jornada.
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 02</span>
+          Aplicar a <strong>Teoria do Tempo à Disposição</strong> (Art. 4º da CLT) e identificar as 8 hipóteses de atividades particulares excluídas pela Reforma Trabalhista (Art. 4º, § 2º, I–VIII).
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 03</span>
+          Diferenciar a extinção das <strong>horas <em>in itinere</em></strong> no Direito do Trabalho (Art. 58, § 2º, CLT) da manutenção do <strong>acidente de trajeto</strong> na esfera previdenciária (Art. 21, "d", Lei 8.213/91).
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 04</span>
+          Calcular os regimes especiais de disponibilidade (<strong>Prontidão</strong> a 2/3 e <strong>Sobreaviso</strong> a 1/3 — Art. 244 CLT e Súmula 229 TST) e o divisor mensal padrão de <strong>220 horas</strong>.
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 05</span>
+          Estruturar as três modalidades de compensação e banco de horas (Art. 59, §§ 2º, 3º, 5º e 6º CLT) e as hipóteses excepcionais de prorrogação compulsória sem anuência do empregado (Art. 61 CLT).
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 06</span>
+          Dominar os regimes especiais de trabalho: <strong>Bancários</strong> (Art. 224 e Súmula 102 TST), <strong>Turnos Ininterruptos</strong> (Art. 7º, XIV, CF), <strong>Escala 12x36</strong> (Súmula 444 vs. Art. 59-A e 60, p. único CLT), <strong>Jornada Noturna</strong> e <strong>Regime de Tempo Parcial</strong> (Art. 58-A CLT).
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 1. CONCEITOS E COMPOSIÇÃO ══════════════════════════════ -->
+    <section id="conceitos-composicao">
+      <div class="section-label">Parte I · Fundamentos Conceituais da Duração Laboral</div>
+      <h2>1. Duração × Jornada × Horário de Trabalho &amp; Critérios de Composição</h2>
+
+      <p>As normas sobre duração do trabalho são <strong>normas de ordem pública</strong> que não possuem caráter estritamente econômico: elas tutelam diretamente a <strong>saúde, higidez física/mental e segurança</strong> do trabalhador (prevenindo acidentes e fadiga) e também influenciam na <strong>produtividade</strong> do trabalho.</p>
+
+      <div class="level-container">
+        <div class="level-box level-1">
+          <div class="level-title">🟢 Nível 1 · Linguagem Direta &amp; Analogia Prática</div>
+          <p>Imagine um relógio de três tamanhos: a <strong>Duração</strong> é a visão ampla (quantas horas no mês, na semana ou no ano você trabalha — ex.: 44h por semana ou 220h por mês). A <strong>Jornada</strong> é o tamanho do seu dia de trabalho (ex.: 8 horas por dia à disposição do patrão). Já o <strong>Horário</strong> é o retrato exato do relógio na parede: "entro às 08h, almoço das 12h às 13h e saio às 17h".</p>
+        </div>
+        <div class="level-box level-2">
+          <div class="level-title">🔵 Nível 2 · Dogmática Formal (Duração, Jornada e Horário)</div>
+          <ul>
+            <li><strong>Duração do Trabalho (Gênero):</strong> Abrange o lapso temporal amplo de labor ou disponibilidade do empregado perante o empregador em virtude do contrato de emprego, mensurado em parâmetros como <strong>mês, semana ou ano</strong>.</li>
+            <li><strong>Jornada de Trabalho (Espécie Diária):</strong> Tempo diário em que o empregado se coloca à disposição do empregador, compreendendo o <strong>lapso temporal diário + os intervalos computados na jornada por força de lei</strong>.</li>
+            <li><strong>Horário de Trabalho:</strong> Delimitação qualitativa e cronológica do <strong>início e do fim</strong> da duração diária de trabalho, indicando os dias trabalhados e os intervalos de descanso.</li>
+          </ul>
+        </div>
+        <div class="level-box level-3">
+          <div class="level-title">🟣 Nível 3 · As 3 Teorias de Composição da Jornada &amp; Alteridade</div>
+          <p>Para definir o que entra na conta da jornada, existem três teorias: <strong>(1) Teoria do Trabalho Efetivo</strong> (só conta o tempo executando tarefas — rejeitada pelo ordenamento porque <strong>fere o Princípio da Alteridade</strong>, transferindo ao empregado a falta momentânea de demanda); <strong>(2) Teoria do Tempo à Disposição</strong> (computa todo o período aguardando ou executando ordens — <strong>adotada pelo Art. 4º, caput, da CLT</strong>); e <strong>(3) Teoria do Tempo de Deslocamento</strong> (inclui o trajeto casa-trabalho — hoje afastada pelo Art. 58, § 2º da CLT).</p>
+        </div>
+      </div>
+
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ Art. 4º, caput, da CLT — Adoção da Teoria do Tempo à Disposição</summary>
+          <div class="lei-seca">
+            <strong>Art. 4º, CLT:</strong> Considera-se como de serviço efetivo o período em que o empregado esteja <span class="kw">à disposição do empregador, aguardando ou executando ordens</span>, salvo disposição especial expressamente consignada.
+            <div class="lei-comentario">
+              <strong>Consequência Prática:</strong> Se o caixa de supermercado ou operário já bateu o ponto e está uniformizado aguardando cliente ou matéria-prima chegar, esse tempo é serviço efetivo e deve ser remunerado normalmente, pois o risco da ociosidade é do empregador (Alteridade).
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 2. TEMPO À DISPOSIÇÃO E TRAJETO ══════════════════════════════ -->
+    <section id="tempo-disposicao-trajeto">
+      <div class="section-label">Parte II · Impactos da Lei nº 13.467/2017 na Contagem da Jornada</div>
+      <h2>2. Tempo à Disposição (Art. 4º, § 2º) &amp; Tempo de Deslocamento (Art. 58, § 2º)</h2>
+
+      <h3>2.1 Atividades Particulares Excluídas &amp; Minutos Residuais (Art. 4º, § 2º e Art. 58, § 1º CLT)</h3>
+      <p>Pelo <strong>Art. 58, § 1º da CLT</strong> (incluído pela Lei nº 10.243/2001), não são descontadas nem computadas como jornada extraordinária as variações de horário no registro de ponto <strong>não excedentes de 5 minutos</strong> por marcação, observado o limite máximo de <strong>10 minutos diários</strong>. Contudo, a Reforma Trabalhista inseriu o <strong>Art. 4º, § 2º da CLT</strong> para afastar o cômputo como hora extra — <strong>ainda que ultrapasse os 5 minutos</strong> — quando o empregado permanece ou adentra a empresa por <strong>escolha própria</strong>.</p>
+
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ Art. 4º, § 2º da CLT — As 8 Hipóteses que NÃO são Tempo à Disposição</summary>
+          <div class="lei-seca">
+            <strong>Art. 4º, § 2º (Lei nº 13.467/2017):</strong> Por não se considerar tempo à disposição do empregador, não será computado como período extraordinário o que exceder a jornada normal, <span class="kw">ainda que ultrapasse o limite de cinco minutos</span> previsto no § 1º do art. 58 desta Consolidação, quando o empregado, <span class="kw">por escolha própria</span>, buscar proteção pessoal, em caso de insegurança nas vias públicas ou más condições climáticas, bem como adentrar ou permanecer nas dependências da empresa para exercer atividades particulares, entre outras:<br>
+            <strong>I -</strong> práticas religiosas;<br>
+            <strong>II -</strong> descanso;<br>
+            <strong>III -</strong> lazer;<br>
+            <strong>IV -</strong> estudo;<br>
+            <strong>V -</strong> alimentação;<br>
+            <strong>VI -</strong> atividades de relacionamento social;<br>
+            <strong>VII -</strong> higiene pessoal;<br>
+            <strong>VIII -</strong> <span class="kw">troca de roupa ou uniforme, quando não houver obrigatoriedade de realizar a troca na empresa</span>.
+          </div>
+        </details>
+      </div>
+
+      <div class="pitfall">
+        <span class="box-label">⚠️ Pegadinha Clássica · Inciso VIII (Troca de Uniforme)</span>
+        <p>Leia com atenção o inciso VIII! A troca de roupa ou uniforme só é excluída da jornada quando <strong>NÃO houver obrigatoriedade</strong> de realizá-la dentro da empresa (ou seja, o empregado poderia ir de casa já uniformizado, mas prefere trocar na empresa). Se a empresa <strong>obrigar</strong> (por regra sanitária, EPI, segurança ou norma interna) que a troca ocorra nas dependências patronais, esse tempo <strong>CONTINUA sendo tempo à disposição</strong>!</p>
+      </div>
+
+      <h3>2.2 O Fim das Horas In Itinere vs. Acidente de Trajeto</h3>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Critério</th>
+              <th>Antes da Reforma (Lei nº 10.243/2001)</th>
+              <th>Pós-Reforma (Lei nº 13.467/2017 · Art. 58, § 2º CLT)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Horas <em>in itinere</em></strong></td>
+              <td>Computavam-se na jornada quando preenchidos dois requisitos: <strong>(1) local de difícil acesso OU ausência de transporte público regular</strong> + <strong>(2) condução fornecida pelo empregador</strong>.</td>
+              <td><strong>Extintas!</strong> O tempo da residência até a efetiva ocupação do posto de trabalho e retorno — caminhando ou por qualquer transporte, <strong>inclusive fornecido pelo empregador</strong> — <strong>NÃO</strong> é tempo à disposição nem entra na jornada.</td>
+            </tr>
+            <tr>
+              <td><strong>Acidente de Trajeto (Esfera Previdenciária)</strong></td>
+              <td>Equiparado ao acidente do trabalho (Art. 21, "d", Lei 8.213/91).</td>
+              <td><strong>PERMANECE HÍGIDO!</strong> O Art. 58, § 2º da CLT só vale na esfera trabalhista/remuneratória. Para fins previdenciários (INSS), o Art. 21, IV, "d", da <strong>Lei nº 8.213/91</strong> segue equiparando a acidente de trabalho o ocorrido no percurso residência ↔ trabalho, por qualquer meio de locomoção, inclusive veículo do próprio segurado.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="examples-3d">
+        <div class="ex-dim ex-cotidiano">
+          <span class="ex-dim-tag">🏡 Cotidiano</span>
+          <p>Está chovendo muito às 17h e Maria decide ficar na sala de descanso da empresa até as 17h40 estudando e tomando café antes de ir para casa. Embora tenha permanecido 40 minutos além do horário, esses minutos não geram horas extras (Art. 4º, § 2º, IV e V, CLT).</p>
+        </div>
+        <div class="ex-dim ex-forense">
+          <span class="ex-dim-tag">⚖️ Prática Forense</span>
+          <p>Um trabalhador rural embarca às 05h30 em ônibus fretado pela fazenda situada em local sem linha pública de ônibus e sofre colisão na rodovia às 06h15. Na ação trabalhista, não receberá horas <em>in itinere</em> (Art. 58, § 2º CLT), mas perante o INSS terá direito ao auxílio por incapacidade acidentária e à estabilidade de 12 meses, pois configura <strong>acidente de trajeto</strong> (Art. 21, "d", Lei 8.213/91).</p>
+        </div>
+        <div class="ex-dim ex-exame">
+          <span class="ex-dim-tag">📝 Questão de Exame</span>
+          <p>Empresa de frigorífico exige que, por normas sanitárias, todos os empregados troquem suas roupas comuns pelo uniforme térmico exclusivamente no vestiário da fábrica, gastando 15 minutos na entrada e 15 minutos na saída. Por haver <strong>obrigatoriedade</strong> de troca na empresa, afasta-se a exceção do Art. 4º, § 2º, VIII, computando-se os 30 minutos diários como tempo à disposição!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 3. PRONTIDÃO E SOBREAVISO ══════════════════════════════ -->
+    <section id="prontidao-sobreaviso">
+      <div class="section-label">Parte III · Critérios Especiais de Disponibilidade (Art. 244 CLT)</div>
+      <h2>3. Tempo de Prontidão e Tempo de Sobreaviso</h2>
+
+      <p>Existem hipóteses intermediárias entre o tempo efetivamente trabalhado e o descanso extracontratual em que não se aplicam as regras ordinárias de jornada. O legislador remunera proporcionalmente conforme o <strong>grau de cerceamento da liberdade de locomoção</strong> do empregado.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Instituto</th>
+              <th>Onde o Empregado Aguarda?</th>
+              <th>Limite Máximo da Escala</th>
+              <th>Remuneração</th>
+              <th>Fundamento &amp; Abrangência</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Tempo de Prontidão</strong></td>
+              <td>Nas <strong>dependências da empresa ou na via férrea</strong>, aguardando ordens (alta restrição espacial).</td>
+              <td>Não pode ultrapassar <strong>24 horas</strong>.</td>
+              <td><strong>2/3 (dois terços)</strong> do salário-hora normal.</td>
+              <td><strong>Art. 244, § 3º da CLT</strong> (ferroviários e analogia).</td>
+            </tr>
+            <tr>
+              <td><strong>Tempo de Sobreaviso</strong></td>
+              <td>Em sua <strong>própria casa</strong>, aguardando a qualquer momento o chamado para o serviço (restrição moderada).</td>
+              <td>Não pode ultrapassar <strong>24 horas</strong>.</td>
+              <td><strong>1/3 (um terço)</strong> do salário-hora normal.</td>
+              <td><strong>Art. 244, § 2º da CLT</strong> (ferroviários) + <strong>Súmula 229 do TST</strong> (estendida aos <strong>eletricitários</strong>).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="jurisprudence">
+        <span class="box-label">⚖️ Súmula nº 229 do TST · Sobreaviso dos Eletricitários</span>
+        <p>Por construção analógica consagrada na <strong>Súmula nº 229 do TST</strong>, aplica-se aos <strong>eletricitários</strong> o regime de sobreaviso do Art. 244, § 2º da CLT, assegurando a remuneração de <strong>1/3 do salário-hora normal</strong> pelo período de permanência em residência aguardando chamado.</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 4. JORNADA PADRÃO E COMPENSAÇÃO ══════════════════════════════ -->
+    <section id="jornada-compensacao">
+      <div class="section-label">Parte IV · Limites Constitucionais, Divisor 220h e Compensação de Jornada</div>
+      <h2>4. Jornada Padrão, Divisor 220h, Horas Extras &amp; Modalidades de Banco de Horas</h2>
+
+      <h3>4.1 Jornada Padrão (Art. 7º, XIII, CF/88) e Cálculo do Divisor 220h</h3>
+      <p>O <strong>Art. 7º, inciso XIII, da CF/88</strong> estabelece a duração do trabalho normal não superior a <strong>8 horas diárias</strong> e <strong>44 horas semanais</strong>, facultada a compensação de horários e a redução da jornada mediante acordo ou convenção coletiva de trabalho.</p>
+
+      <div class="formula-box">
+        44 horas semanais ÷ 6 dias úteis (Seg a Sáb) = 7,3333... h/dia × 30 dias (com RSR inserido) = 220 horas/mês
+      </div>
+
+      <p>Na semana de segunda a sábado com repouso no domingo (S-T-Q-Q-S-S-D), o divisor mensal padrão para calcular o salário-hora do empregado submetido à jornada de 44h semanais é <strong>220 horas</strong>, já contemplando o Repouso Semanal Remunerado (RSR).</p>
+
+      <h3>4.2 Horas Extras &amp; Os 3 Regimes de Compensação (Art. 59 da CLT)</h3>
+      <p>A regra geral (Art. 59, caput e § 1º CLT; Art. 7º, XVI, CF/88) permite acrescer no máximo <strong>2 horas extras diárias</strong> (por acordo individual, CCT ou ACT), remuneradas com adicional mínimo de <strong>50%</strong> sobre a hora normal. Contudo, a lei admite a dispensa do adicional quando houver compensação válida. Veja a evolução desde a <strong>Lei nº 9.601/1998</strong> (criadora do Banco de Horas anual) até a Reforma Trabalhista (Lei nº 13.467/2017):</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Modalidade (Art. 59 CLT)</th>
+              <th>Instrumento Exigido</th>
+              <th>Prazo Máximo de Compensação</th>
+              <th>Limites &amp; Regras</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Banco de Horas Anual</strong><br>(Art. 59, § 2º · origem Lei 9.601/98)</td>
+              <td>Exige <strong>ACT ou CCT</strong> (negociação coletiva obrigatória).</td>
+              <td>Até <strong>1 (um) ano</strong>.</td>
+              <td>Não pode exceder a soma das jornadas semanais previstas nem ultrapassar o teto de <strong>10 horas diárias</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>2. Banco de Horas Semestral</strong><br>(Art. 59, § 5º · Reforma 2017)</td>
+              <td><strong>Acordo individual escrito</strong> (dispensa sindicato).</td>
+              <td>Até <strong>6 (seis) meses</strong>.</td>
+              <td>Permite compensação semestral mediante pacto escrito direto entre empregado e empregador.</td>
+            </tr>
+            <tr>
+              <td><strong>3. Compensação Mensal</strong><br>(Art. 59, § 6º · Reforma 2017)</td>
+              <td><strong>Acordo individual, tácito ou escrito</strong>.</td>
+              <td>Dentro do <strong>mesmo mês</strong>.</td>
+              <td>Compensação rápida dentro da competência mensal sem acréscimo salarial.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ Art. 59, §§ 2º, 3º, 5º e 6º da CLT — Rescisão sem Compensação &amp; Revogação do § 4º</summary>
+          <div class="lei-seca">
+            <strong>Art. 59, § 2º:</strong> Poderá ser dispensado o acréscimo de salário se, por força de acordo ou convenção coletiva de trabalho, o excesso de horas em um dia for compensado pela correspondente diminuição em outro dia, de maneira que não exceda, no período máximo de <span class="kw">um ano</span>, à soma das jornadas semanais de trabalho previstas, nem seja ultrapassado o limite máximo de <span class="kw">dez horas diárias</span>.<br>
+            <strong>§ 3º:</strong> Na hipótese de <span class="kw">rescisão do contrato de trabalho</span> sem que tenha havido a compensação integral da jornada extraordinária, na forma dos §§ 2º e 5º deste artigo, o trabalhador terá direito ao pagamento das horas extras não compensadas, <span class="kw">calculadas sobre o valor da remuneração na data da rescisão</span>.<br>
+            <strong>§ 4º:</strong> <em>(Revogado pela Lei nº 13.467/2017 — antes proibia horas extras no tempo parcial).</em><br>
+            <strong>§ 5º:</strong> O banco de horas de que trata o § 2º deste artigo poderá ser pactuado por <span class="kw">acordo individual escrito</span>, desde que a compensação ocorra no período máximo de <span class="kw">seis meses</span>.<br>
+            <strong>§ 6º:</strong> É lícito o regime de compensação de jornada estabelecido por <span class="kw">acordo individual, tácito ou escrito</span>, para a compensação no <span class="kw">mesmo mês</span>.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 5. PRORROGAÇÃO COMPULSÓRIA E NOTURNO ══════════════════════════════ -->
+    <section id="prorrogacao-compulsoria">
+      <div class="section-label">Parte V · Necessidade Imperiosa (Art. 61 CLT) &amp; Vedações Noturnas</div>
+      <h2>5. Prorrogação Compulsória sem Anuência do Empregado &amp; Regras da Jornada Noturna</h2>
+
+      <h3>5.1 Prorrogação por Necessidade Imperiosa (Art. 61 da CLT)</h3>
+      <p>Em regra, horas extras exigem acordo. Excepcionalmente, ocorrendo <strong>necessidade imperiosa</strong>, o empregador pode exigir a prorrogação da jornada <strong>sem anuência do empregado e independentemente de ACT ou CCT</strong> (Art. 61, § 1º, CLT).</p>
+
+      <div class="grid3">
+        <div class="card dark">
+          <h4>1. Motivo de Força Maior</h4>
+          <p>Acontecimentos inevitáveis e imprevisíveis alheios à vontade do empregador que atinjam a empresa.</p>
+          <p style="margin-top:8px;"><strong>Autorização prévia MTE?</strong> Não exige.</p>
+        </div>
+        <div class="card gold">
+          <h4>2. Serviços Inadiáveis ou Prejuízo Manifesto</h4>
+          <p>Atividades que não podem ser postergadas ou realizadas em horário predeterminado. <strong>Exemplos da aula:</strong> descarregamento de produtos perecíveis (<em>serviço inadiável</em>); conclusão de reparos de aparelhos de ar-condicionado essenciais (<em>prejuízo manifesto</em>).</p>
+          <p style="margin-top:8px;"><strong>Autorização prévia MTE?</strong> Não exige.</p>
+        </div>
+        <div class="card teal">
+          <h4>3. Reposição de Paralisações Empresariais (Art. 61, § 3º)</h4>
+          <p>Interrupção do trabalho por causas acidentais ou força maior: prorrogação de até <strong>2 horas/dia</strong> (máx. <strong>10h diárias</strong>), por até <strong>45 dias por ano</strong>.</p>
+          <p style="margin-top:8px;"><strong>Diferença Crítica:</strong> Ao contrário das anteriores, <strong>EXIGE comunicação e autorização prévia da autoridade competente (MTE)</strong>!</p>
+        </div>
+      </div>
+
+      <div class="pitfall">
+        <span class="box-label">⚠️ Pegadinha de Lei Seca · Art. 61, § 2º da CLT foi REVOGADO pela CF/88!</span>
+        <p>O texto antigo do Art. 61, § 2º da CLT dizia que, na força maior, a hora excedente não seria inferior à normal (0% de adicional) e nos demais casos seria de apenas <strong>25%</strong> (com limite de 12h). <strong>ATENÇÃO: essa regra é antiga e foi REVOGADA pelo Art. 7º, XVI, da CF/88</strong>, que garante remuneração do serviço extraordinário superior, no mínimo, em <strong>50%</strong> à da hora normal!</p>
+      </div>
+
+      <h3>5.2 Jornada Noturna: Proibições e Exceções</h3>
+      <div class="grid2">
+        <div class="card dark">
+          <h4>Vedação Absoluta aos Menores de 18 Anos</h4>
+          <p>Por força do <strong>Art. 7º, XXXIII, da CF/88</strong> e da CLT, é terminantemente proibido o trabalho noturno para menores de 18 anos, resguardando sua formação física, psíquica, moral e escolar.</p>
+        </div>
+        <div class="card gold">
+          <h4>Proibição para Bancários &amp; Suas Exceções</h4>
+          <p>Em regra, o trabalho noturno é <strong>proibido para bancários</strong>. <strong>Exceções:</strong> atividades específicas e indispensáveis ao funcionamento bancário — como <strong>processamento de dados</strong>, <strong>compensação de cheques</strong> e <strong>serviços de segurança</strong> — mediante pagamento do adicional noturno legal.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 6. REGIMES ESPECIAIS ══════════════════════════════ -->
+    <section id="regimes-especiais">
+      <div class="section-label">Parte VI · Bancários, Turnos Ininterruptos, 12x36 e Tempo Parcial</div>
+      <h2>6. Jornadas e Regimes Especiais de Trabalho</h2>
+
+      <h3>6.1 Bancários (Art. 224 da CLT e Súmula 102 do TST)</h3>
+      <p>Pelo <strong>Art. 224, caput, da CLT</strong>, os empregados em bancos, casas bancárias e Caixa Econômica Federal cumprem jornada especial de <strong>6 horas contínuas</strong> nos dias úteis (excetuados os sábados), totalizando <strong>30 horas semanais</strong>.</p>
+      <p>Excepcionam-se pelo <strong>Art. 224, § 2º, da CLT</strong> os exercentes de funções de direção, gerência, fiscalização, chefia e equivalentes ou outros cargos de confiança que recebam <strong>gratificação não inferior a 1/3 do salário do cargo efetivo</strong>.</p>
+
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ Súmula nº 102 do TST (Itens I a IV) — Cargo de Confiança Bancário</summary>
+          <div class="lei-seca">
+            <strong>I -</strong> A configuração, ou não, do exercício da função de confiança do art. 224, § 2º, da CLT depende da <span class="kw">prova das reais atribuições</span> do empregado, sendo insuscetível de exame mediante recurso de revista ou embargos. <em>(Obs.: advogado e caixa bancário, ainda que executivo, não caracterizam cargo de confiança por si sós).</em><br>
+            <strong>II -</strong> O bancário que exerce a função do § 2º do art. 224 da CLT e recebe gratificação não inferior a <span class="kw">1/3</span> de seu salário <span class="kw">já tem remuneradas as duas horas extraordinárias excedentes de seis</span> (7ª e 8ª horas).<br>
+            <strong>III -</strong> Ao bancário exercente de cargo de confiança do art. 224, § 2º, são <span class="kw">devidas as 7ª e 8ª horas como extras</span> no período em que se verificar o <span class="kw">pagamento a menor da gratificação de 1/3</span>.<br>
+            <strong>IV -</strong> O bancário sujeito à regra do art. 224, § 2º, da CLT cumpre jornada de trabalho de <span class="kw">8 horas</span>, sendo extraordinárias as trabalhadas <span class="kw">além da oitava</span>.
+          </div>
+        </details>
+      </div>
+
+      <h3>6.2 Turnos Ininterruptos de Revezamento (Art. 7º, XIV, CF/88)</h3>
+      <div class="level-container">
+        <div class="level-box level-1">
+          <div class="level-title">🟢 Conceito e Desgaste Biológico</div>
+          <p>Ocorre em empresas que funcionam <strong>24 horas</strong> (como farmácias, postos de gasolina e indústrias contínuas), onde o empregado alterna periodicamente seu horário (semanal, quinzenal ou mensalmente) em escalas rotativas — ex.: <strong>00h às 06h, 06h às 12h, 12h às 18h, 18h às 00h</strong> — entrando em contato com todas as fases do dia e da noite. Por agredir o relógio biológico, a CF/88 reduziu a jornada para <strong>6 horas diárias (36h semanais, com 15 min de intervalo)</strong>.</p>
+        </div>
+        <div class="level-box level-3">
+          <div class="level-title">🟣 Exceção ao Princípio da Norma Mais Favorável (Cláusula in pejus)</div>
+          <p>O Art. 7º, XIV, da CF/88 traz a ressalva <em>"salvo negociação coletiva"</em>. Assim, ACT ou CCT pode ampliar a jornada dos turnos ininterruptos para até <strong>8 horas diárias</strong>, retirando o caráter de horas extras da 7ª e 8ª horas! Trata-se de <strong>cláusula <em>in pejus</em> expressamente autorizada pela Constituição</strong> (exceção clássica ao Princípio da Norma Mais Favorável).</p>
+        </div>
+      </div>
+
+      <h3>6.3 Jornada 12x36: Súmula 444 do TST vs. Reforma Trabalhista (Arts. 59-A e 60, § único CLT)</h3>
+      <p>Na escala 12x36, o empregado trabalha <strong>12 horas seguidas</strong> (ex.: 07h às 19h) seguidas por <strong>36 horas ininterruptas de descanso</strong>. A Lei nº 13.467/2017 alterou profundamente o regime anterior da Súmula 444 do TST:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Ponto de Comparação</th>
+              <th>Súmula nº 444 do TST (Pré-Reforma)</th>
+              <th>Arts. 59-A e 60, Parágrafo Único da CLT (Pós-Reforma)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Forma de Pactuação</strong></td>
+              <td>Exigia <strong>lei, ACT ou CCT</strong> (vedava acordo individual).</td>
+              <td>Permitiu simples <strong>acordo individual escrito</strong> (além de ACT ou CCT), observados ou indenizados os intervalos.</td>
+            </tr>
+            <tr>
+              <td><strong>11ª e 12ª Horas</strong></td>
+              <td>Não gera adicional extraordinário.</td>
+              <td>Mantido: não são horas extras.</td>
+            </tr>
+            <tr>
+              <td><strong>Feriados Trabalhados &amp; Prorrogação Noturna</strong></td>
+              <td>Assegurava a <strong>remuneração em dobro dos feriados trabalhados</strong>.</td>
+              <td><strong>Considerou compensados</strong> não apenas o RSR, mas também os <strong>feriados trabalhados</strong> e as prorrogações de trabalho noturno (Art. 70 e Art. 73, § 5º, CLT).</td>
+            </tr>
+            <tr>
+              <td><strong>Atividades Insalubres (Art. 60)</strong></td>
+              <td>Exigia licença prévia das autoridades de higiene do trabalho.</td>
+              <td><strong>Dispensou a licença prévia</strong> das autoridades competentes em higiene do trabalho para a escala 12x36 (Art. 60, parágrafo único, CLT).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>6.4 Trabalho em Regime de Tempo Parcial (Art. 58-A da CLT)</h3>
+      <p>Antes da Reforma Trabalhista, o regime parcial limitava-se a <strong>25 horas semanais</strong> com <strong>vedação absoluta de horas extras</strong>. A Lei nº 13.467/2017 remodelou integralmente o Art. 58-A da CLT, criando <strong>dois sub-regimes</strong>:</p>
+
+      <div class="grid2">
+        <div class="card dark">
+          <h4>Os 2 Regimes do Art. 58-A, caput (Pós-Reforma)</h4>
+          <ul>
+            <li><strong>Modalidade A:</strong> Até <strong>30 horas semanais</strong>, <strong>SEM</strong> possibilidade de horas suplementares semanais.</li>
+            <li><strong>Modalidade B:</strong> Até <strong>26 horas semanais</strong>, <strong>COM</strong> possibilidade de acréscimo de até <strong>6 horas suplementares semanais</strong>.</li>
+            <li><strong>Contrato abaixo de 26h (§ 4º):</strong> As horas suplementares acima do contratado também são horas extras pagas com 50%, limitadas a 6h suplementares por semana.</li>
+          </ul>
+        </div>
+        <div class="card gold">
+          <h4>Demais Regras do Tempo Parcial (Art. 58-A, §§ 1º a 7º)</h4>
+          <ul>
+            <li><strong>Salário Proporcional (§ 1º):</strong> Proporcional à jornada em relação aos empregados em tempo integral na mesma função.</li>
+            <li><strong>Migração de Atuais Empregados (§ 2º):</strong> Exige opção manifestada perante a empresa na forma prevista em <strong>negociação coletiva</strong>.</li>
+            <li><strong>Adicional e Compensação (§§ 3º e 5º):</strong> Horas suplementares pagas com <strong>+50%</strong> ou compensadas diretamente até a <strong>semana imediatamente posterior</strong> (se não compensadas, quitação na folha do mês subsequente).</li>
+            <li><strong>Férias (§§ 6º e 7º):</strong> É facultado converter <strong>1/3 das férias em abono pecuniário</strong>, e as férias seguem a regra geral do <strong>Art. 130 da CLT</strong> (até 30 dias).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 7. MAPAS MENTAIS E MNEMÔNICOS ══════════════════════════════ -->
+    <section id="mapas-mnemonicos">
+      <div class="section-label">Parte VII · Fixação Visual &amp; Memorização Rápida</div>
+      <h2>7. Mapas Mentais Visuais &amp; Mnemônicos de Alto Contraste</h2>
+
+      <div class="mindmap">
+<span class="hl">MAPA MENTAL 01 · DURAÇÃO, TEMPO À DISPOSIÇÃO, DESLOCAMENTO &amp; COMPENSAÇÃO</span>
+│
+├── <span class="sub">1. TRÍADE CONCEITUAL</span>
+│   ├── Duração (Gênero: mês, semana, ano)
+│   ├── Jornada (Diária + intervalos computados)
+│   └── Horário (Início, fim, intervalos e dias)
+│
+├── <span class="sub">2. TEMPO À DISPOSIÇÃO (Art. 4º CLT)</span>
+│   ├── Regra: Aguardando ou executando ordens = Serviço Efetivo (Alteridade)
+│   ├── Tolerância de Ponto (Art. 58, § 1º): até 5' por marcação / máx. 10' diários
+│   └── <span class="warn">Exclusões Art. 4º, § 2º</span> (mesmo >5' se escolha própria):
+│       └── Segurança/clima + 8 atos particulares (religião, descanso, lazer, estudo,
+│           alimentação, social, higiene, troca de uniforme se NÃO obrigatória)
+│
+├── <span class="sub">3. DESLOCAMENTO (Art. 58, § 2º CLT vs. Lei 8.213/91)</span>
+│   ├── Trabalhista: <span class="warn">Fim das Horas In Itinere</span> (nem com condução da empresa)
+│   └── Previdenciário: <span class="hl">Acidente de Trajeto MANTIDO</span> (Art. 21, "d", Lei 8.213/91)
+│
+├── <span class="sub">4. DISPONIBILIDADE ESPECIAL (Art. 244 CLT)</span>
+│   ├── Prontidão (na empresa/via férrea, máx. 24h) → <span class="hl">2/3</span> do salário-hora
+│   └── Sobreaviso (em casa, máx. 24h; inclui eletricitários Súm. 229) → <span class="hl">1/3</span> do salário-hora
+│
+└── <span class="sub">5. COMPENSAÇÃO &amp; PRORROGAÇÃO (Arts. 59 e 61 CLT)</span>
+    ├── Banco Anual (ACT/CCT, teto 10h/dia) | Semestral (escrito individual) | Mensal (tácito/escrito)
+    ├── Rescisão sem compensação → paga sobre remuneração da <span class="hl">data da rescisão</span> (Art. 59, § 3º)
+    └── Art. 61 (sem anuência): Força maior / Inadiável / Paralisação (45d/ano + 2h + <span class="warn">exige MTE</span>)
+      </div>
+
+      <div class="mindmap">
+<span class="hl">MAPA MENTAL 02 · REGIMES ESPECIAIS DE JORNADA</span>
+│
+├── <span class="sub">BANCÁRIOS (Art. 224 CLT + Súm. 102 TST)</span>
+│   ├── Comum: 6h/dia · 30h/sem (dias úteis, exceto sábado)
+│   └── Confiança (§ 2º): gratificação ≥ 1/3 → 8h/dia (paga a menor = 7ª e 8ª são extras!)
+│
+├── <span class="sub">TURNOS ININTERRUPTOS (Art. 7º, XIV, CF)</span>
+│   ├── 6h/dia · 36h/sem (intervalo 15') — desgaste circadiano
+│   └── ACT/CCT pode ampliar até 8h → <span class="hl">Cláusula in pejus válida</span> (sem 7ª/8ª extras)
+│
+├── <span class="sub">ESCALA 12x36 (Art. 59-A e Art. 60, § único CLT)</span>
+│   ├── Pós-Reforma: acordo individual escrito, ACT ou CCT
+│   ├── Compensa RSR, <span class="hl">feriados trabalhados</span> e prorrogação noturna
+│   └── Atividade insalubre: <span class="hl">dispensa licença prévia</span> (Art. 60, parágrafo único)
+│
+└── <span class="sub">TEMPO PARCIAL (Art. 58-A CLT — Pós-Reforma)</span>
+    ├── Até 30h/sem (0 horas suplementares) OU Até 26h/sem (+ até 6h suplementares a +50%)
+    └── Férias: Art. 130 CLT (até 30 dias) + pode vender 1/3 em abono (§ 6º)
+      </div>
+
+      <div class="mnemonic-card">
+        <h3>🧠 Mnemônico 01 · Os 8 Atos Particulares do Art. 4º, § 2º da CLT (NÃO são Tempo à Disposição)</h3>
+        <p>Lembre da frase <span class="mnemonic-pill">R · E · D · E · H · A · L · T</span> ("REDE HALT" = pare o relógio!):</p>
+        <p><span class="mnemonic-pill">R</span> <strong>Religiosas</strong> (práticas religiosas) &nbsp;|&nbsp; <span class="mnemonic-pill">E</span> <strong>Estudo</strong></p>
+        <p><span class="mnemonic-pill">D</span> <strong>Descanso</strong> &nbsp;|&nbsp; <span class="mnemonic-pill">E</span> <strong>Relacionamento social</strong> (atividades sociais)</p>
+        <p><span class="mnemonic-pill">H</span> <strong>Higiene pessoal</strong> &nbsp;|&nbsp; <span class="mnemonic-pill">A</span> <strong>Alimentação</strong></p>
+        <p><span class="mnemonic-pill">L</span> <strong>Lazer</strong> &nbsp;|&nbsp; <span class="mnemonic-pill">T</span> <strong>Troca de roupa/uniforme</strong> (quando <em>não obrigatória</em> na empresa)</p>
+      </div>
+
+      <div class="mnemonic-card">
+        <h3>🧠 Mnemônico 02 · Prontidão vs. Sobreaviso (Frações Salariais)</h3>
+        <p><span class="mnemonic-pill">P</span> <strong>Prontidão</strong> (Preso no <strong>P</strong>átio / dependências da empresa): restrição maior → <strong>2/3</strong> (DOIS terços).</p>
+        <p><span class="mnemonic-pill">S</span> <strong>Sobreaviso</strong> (em <strong>S</strong>ua casa): restrição menor → <strong>1/3</strong> (UM terço).</p>
+        <p><em>Macete:</em> <strong>P</strong> de <strong>P</strong>erto (empresa) = <strong>2/3</strong> | <strong>S</strong> de <strong>S</strong>ofá (casa) = <strong>1/3</strong>. Ambos limitados a <strong>24h</strong>!</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 8. REVISÃO ATIVA ══════════════════════════════ -->
+    <section id="revisao-ativa">
+      <div class="section-label">Parte VIII · Treinamento Direcionado</div>
+      <h2>8. Revisão Ativa: Questões Discursivas, CEBRASPE &amp; FGV/OAB</h2>
+
+      <div class="exercise">
+        <div class="question-header">
+          <span class="badge-banca">FGV · OAB / Concurso</span>
+          <strong>Questão 01 — Tempo à Disposição, Deslocamento e Acidente de Trajeto</strong>
+        </div>
+        <p>Joana trabalha em uma fábrica situada em zona rural sem transporte público regular, utilizando diariamente o ônibus fretado gratuitamente pelo empregador (trajeto de 40 minutos na ida e 40 minutos na volta). Ao chegar à fábrica, Joana costuma entrar 20 minutos antes do início da jornada para tomar café e conversar com colegas na cantina por opção própria. Certo dia, no caminho de volta no ônibus da empresa, houve colisão e Joana fraturou o braço. À luz da CLT pós-Reforma e da Lei nº 8.213/91, assinale a alternativa correta:</p>
+        <p>A) Joana faz jus a 80 minutos diários de horas <em>in itinere</em> e mais 20 minutos extras pelo tempo na cantina, mas não tem acidente de trabalho.<br>
+        B) Nem os 80 minutos de percurso no ônibus fretado nem os 20 minutos particulares na cantina são computados na jornada de trabalho, mas a colisão no retorno caracteriza acidente de trajeto para fins previdenciários.<br>
+        C) Como a empresa forneceu o ônibus em local sem transporte público, as horas <em>in itinere</em> permanecem devidas, excluindo-se apenas o tempo na cantina.<br>
+        D) Como o tempo de deslocamento deixou de ser tempo à disposição pelo Art. 58, § 2º da CLT, o infortúnio no trajeto também deixou de ser equiparado a acidente do trabalho pelo INSS.</p>
+        <details class="gabarito">
+          <summary>🔍 Ver resposta comentada</summary>
+          <div style="margin-top:10px;">
+            <strong>Gabarito: B.</strong><br>
+            Pelo <strong>Art. 58, § 2º da CLT</strong> (Lei nº 13.467/2017), foram extintas as horas <em>in itinere</em>, mesmo em local sem transporte público com condução fornecida pelo empregador. Pelo <strong>Art. 4º, § 2º, V e VI da CLT</strong>, a permanência por escolha própria para alimentação e relacionamento social não é tempo à disposição (mesmo superando 5 minutos). Contudo, na esfera previdenciária, permanece vigente o <strong>Art. 21, IV, "d", da Lei nº 8.213/91</strong>, equiparando o acidente de trajeto a acidente de trabalho.
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise">
+        <div class="question-header">
+          <span class="badge-banca">CEBRASPE · Certo ou Errado</span>
+          <strong>Questão 02 — Banco de Horas, Art. 61 e Escala 12x36</strong>
+        </div>
+        <p>Julgue os itens a seguir:</p>
+        <p><strong>Item I:</strong> O banco de horas semestral pode ser pactuado por acordo individual escrito, enquanto a compensação dentro do mesmo mês admite até acordo individual tácito.<br>
+        <strong>Item II:</strong> Para a reposição de horas perdidas por paralisação acidental da empresa (Art. 61, § 3º da CLT), o empregador pode prorrogar a jornada em até 2 horas por até 45 dias ao ano, independentemente de prévia autorização do Ministério do Trabalho.<br>
+        <strong>Item III:</strong> Após a Reforma Trabalhista, a escala 12x36 em ambiente insalubre exige licença prévia da autoridade competente em higiene do trabalho e gera pagamento em dobro dos feriados trabalhados.</p>
+        <details class="gabarito">
+          <summary>🔍 Ver resposta comentada</summary>
+          <div style="margin-top:10px;">
+            <strong>Gabarito: I - CERTO | II - ERRADO | III - ERRADO.</strong><br>
+            • <strong>Item I (Certo):</strong> Expressa previsão do Art. 59, §§ 5º e 6º da CLT.<br>
+            • <strong>Item II (Errado):</strong> Diferentemente da força maior e dos serviços inadiáveis, a reposição de paralisações do Art. 61, § 3º da CLT <strong>exige prévia autorização da autoridade competente (MTE)</strong>.<br>
+            • <strong>Item III (Errado):</strong> O Art. 60, parágrafo único, da CLT <strong>dispensa</strong> a licença prévia na escala 12x36 em atividade insalubre, e o Art. 59-A, parágrafo único, considera os feriados trabalhados <strong>já compensados</strong> na remuneração mensal (superando nessa parte a Súmula 444 do TST).
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise">
+        <div class="question-header">
+          <span class="badge-banca">FGV · OAB Exame de Ordem</span>
+          <strong>Questão 03 — Tempo Parcial e Bancários</strong>
+        </div>
+        <p>Sobre o trabalho em regime de tempo parcial (Art. 58-A CLT) e a jornada dos bancários (Art. 224 CLT e Súmula 102 TST), assinale a opção correta:</p>
+        <p>A) No regime de tempo parcial de até 30 horas semanais, é lícito o acréscimo de até 6 horas suplementares semanais.<br>
+        B) O empregado contratado em tempo parcial não pode converter 1/3 de suas férias em abono pecuniário.<br>
+        C) Se o bancário exercente de função de confiança (Art. 224, § 2º CLT) receber gratificação inferior a 1/3 do salário efetivo, fará jus às 7ª e 8ª horas como extras no período correspondente.<br>
+        D) O caixa bancário executivo é automaticamente enquadrado no cargo de confiança do Art. 224, § 2º, cumprindo 8 horas sem horas extras.</p>
+        <details class="gabarito">
+          <summary>🔍 Ver resposta comentada</summary>
+          <div style="margin-top:10px;">
+            <strong>Gabarito: C.</strong><br>
+            • Erro da A: até 30h semanais é <strong>sem</strong> horas suplementares; até 6h suplementares só cabe no regime de até <strong>26h semanais</strong> (Art. 58-A, caput).<br>
+            • Erro da B: o Art. 58-A, § 6º faculta expressamente converter 1/3 das férias em abono pecuniário.<br>
+            • Correta C: texto expresso do <strong>Item III da Súmula 102 do TST</strong>.<br>
+            • Erro da D: pela Súmula 102 do TST, o caixa bancário, ainda que executivo, não caracteriza cargo de confiança.
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise">
+        <div class="question-header">
+          <span class="badge-banca">Questão Discursiva · Prova Acadêmica</span>
+          <strong>Questão 04 — Turnos Ininterruptos e Prontidão vs. Sobreaviso</strong>
+        </div>
+        <p><strong>a)</strong> Por que a flexibilização dos turnos ininterruptos de revezamento de 6 para 8 horas por negociação coletiva (Art. 7º, XIV, CF/88) é apontada pela doutrina como uma exceção ao Princípio da Norma Mais Favorável?<br>
+        <strong>b)</strong> Diferencie prontidão e sobreaviso quanto ao local de permanência, limite máximo da escala, fração remuneratória e aplicação aos eletricitários.</p>
+        <details class="gabarito">
+          <summary>🔍 Ver resposta comentada</summary>
+          <div style="margin-top:10px;">
+            <strong>Padrão de Resposta:</strong><br>
+            <strong>a)</strong> Porque o Art. 7º, XIV, da CF/88 fixa jornada reduzida de 6 horas diárias (36h semanais) para proteger a saúde do trabalhador sujeito a escalas rotativas, mas autoriza expressamente que acordo ou convenção coletiva amplie essa jornada para até 8 horas (retirando o caráter de extras da 7ª e 8ª horas). Trata-se de <strong>cláusula <em>in pejus</em></strong> constitucionalmente admitida, excepcionando o Princípio da Norma Mais Favorável.<br>
+            <strong>b)</strong> Na <strong>prontidão</strong> (Art. 244, § 3º CLT), o empregado permanece nas dependências da empresa ou via férrea aguardando ordens, em escala de no máximo 24h, recebendo <strong>2/3 do salário-hora</strong>. No <strong>sobreaviso</strong> (Art. 244, § 2º CLT), permanece em sua própria residência, em escala máxima de 24h, recebendo <strong>1/3 do salário-hora</strong>, regime estendido aos eletricitários pela <strong>Súmula 229 do TST</strong>.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 9. FLASHCARDS E CHEAT SHEET FINAL ══════════════════════════════ -->
+    <section id="flashcards-cheatsheet">
+      <div class="section-label">Parte IX · Véspera de Prova</div>
+      <h2>9. Flashcards de Memorização Rápida &amp; Cheat Sheet Final</h2>
+
+      <div class="flashcards-grid">
+        <div class="flashcard">
+          <div class="flashcard-q">Por que a Teoria do Trabalho Efetivo é rejeitada pela CLT?</div>
+          <div class="flashcard-a">Porque <strong>fere o Princípio da Alteridade</strong>; a CLT adota a <strong>Teoria do Tempo à Disposição</strong> (Art. 4º, caput — aguardando ou executando ordens).</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Quando a troca de uniforme na empresa conta na jornada?</div>
+          <div class="flashcard-a">Quando houver <strong>obrigatoriedade</strong> de realizar a troca na empresa. Se for escolha própria, não conta (Art. 4º, § 2º, VIII, CLT).</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Como se calcula o divisor mensal padrão de 220 horas?</div>
+          <div class="flashcard-a"><strong>44h ÷ 6 dias úteis = 7,3333... h/dia × 30 dias</strong> (com RSR inserido) = <strong>220 horas/mês</strong>.</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Qual o adicional mínimo do Art. 61 (necessidade imperiosa) hoje?</div>
+          <div class="flashcard-a"><strong>50%</strong> (Art. 7º, XVI, CF/88 revogou os antigos percentuais de 0% e 25% do Art. 61, § 2º da CLT).</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Qual hipótese do Art. 61 exige autorização prévia do MTE?</div>
+          <div class="flashcard-a">A <strong>reposição de paralisações empresariais</strong> por causas acidentais ou força maior (Art. 61, § 3º — máx. 2h/dia, até 10h/dia, por até 45 dias/ano).</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Bancário pode trabalhar em horário noturno?</div>
+          <div class="flashcard-a"><strong>Em regra, é proibido</strong>, salvo exceções legais (ex.: processamento de dados, compensação de cheques e segurança), com pagamento de adicional noturno.</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Qual o valor das horas não compensadas na rescisão?</div>
+          <div class="flashcard-a">Calculadas como horas extras sobre o valor da <strong>remuneração na data da rescisão</strong> (Art. 59, § 3º, CLT).</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Como ficam as férias no regime de tempo parcial pós-Reforma?</div>
+          <div class="flashcard-a">Regidas pelo <strong>Art. 130 da CLT</strong> (até 30 dias), sendo facultada a conversão de 1/3 em abono pecuniário (Art. 58-A, §§ 6º e 7º).</div>
+        </div>
+      </div>
+
+      <div class="cheatsheet">
+        <h3 style="margin-top:0;">⚡ Cheat Sheet de 1 Página · Resumo Denso para Véspera de Prova</h3>
+        <ul>
+          <li><strong>Tríade:</strong> <em>Duração</em> (gênero: semana/mês/ano) × <em>Jornada</em> (diário + intervalos computados) × <em>Horário</em> (início, fim, intervalos e dias). Normas tutelam saúde, segurança e produtividade.</li>
+          <li><strong>Art. 4º CLT:</strong> Teoria do Tempo à Disposição (aguardando ou executando ordens). Tolerância de ponto (Art. 58, § 1º): até 5' por marcação / 10' diários. Art. 4º, § 2º exclui (mesmo &gt;5') segurança/clima e 8 atos particulares por escolha própria (religião, descanso, lazer, estudo, alimentação, relacionamento social, higiene e troca de uniforme não obrigatória na empresa).</li>
+          <li><strong>Deslocamento:</strong> Reforma extinguiu as horas <em>in itinere</em> (Art. 58, § 2º CLT — nem com condução patronal). <strong>Acidente de trajeto continua valendo</strong> no INSS (Art. 21, "d", Lei 8.213/91), inclusive em veículo próprio.</li>
+          <li><strong>Prontidão &amp; Sobreaviso (Art. 244 CLT):</strong> Ambos escala máx. <strong>24h</strong>. Prontidão (na empresa/via férrea) = <strong>2/3</strong>; Sobreaviso (em casa; inclui eletricitários — Súm. 229 TST) = <strong>1/3</strong>.</li>
+          <li><strong>Jornada Padrão &amp; Compensação:</strong> 8h/dia e 44h/sem (divisor <strong>220h</strong>). Hora extra: máx. 2h/dia, +50% mínimo. Banco de Horas: <strong>Anual</strong> (ACT/CCT, teto 10h/dia — origem Lei 9.601/98); <strong>Semestral</strong> (acordo individual escrito); <strong>Mensal</strong> (acordo individual tácito/escrito). Rescisão sem compensação = paga na remuneração da rescisão (Art. 59, § 3º).</li>
+          <li><strong>Art. 61 CLT (sem anuência / sem ACT-CCT):</strong> Força maior; Serviços inadiáveis (ex.: perecíveis) ou prejuízo manifesto (ex.: reparo ar-condicionado essencial); Paralisação (Art. 61, § 3º: +2h, teto 10h, 45 dias/ano, <strong>exige autorização prévia do MTE</strong>). Adicional mínimo = 50% (CF revogou o § 2º).</li>
+          <li><strong>Bancários (Art. 224 e Súm. 102 TST):</strong> Comum = 6h contínuas / 30h semanais (sem sábados). Confiança (§ 2º) com gratificação ≥ 1/3 = 8h/dia (remunera 7ª e 8ª; se paga a menor, 7ª e 8ª são extras; caixa executivo e advogado não são confiança).</li>
+          <li><strong>Turnos Ininterruptos (Art. 7º, XIV, CF):</strong> 6h/dia (36h/sem, 15' intervalo). ACT/CCT pode ampliar para 8h (<em>cláusula in pejus</em> constitucional — exceção à norma mais favorável).</li>
+          <li><strong>12x36 (Art. 59-A e 60, § único CLT vs. Súm. 444 TST):</strong> Reforma permitiu acordo individual escrito, considerou feriados e prorrogação noturna já compensados na remuneração mensal e dispensou licença prévia em atividade insalubre.</li>
+          <li><strong>Tempo Parcial (Art. 58-A CLT):</strong> Antes: 25h sem HE. Pós-Reforma: <strong>30h</strong> (sem suplementares) OU <strong>26h</strong> (+ até <strong>6h suplementares</strong> com +50%, compensáveis até a semana seguinte). Salário proporcional; migração exige norma coletiva; férias pelo Art. 130 CLT com opção de abono de 1/3.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="text-align: center; color: #94a3b8; font-size: 0.9rem;">
+      <p><strong>Portal de Estudos Acadêmicos · Direito do Trabalho I</strong></p>
+      <p>&copy; 2026 - Material Consolidado, Integral e Atualizado com Foco em Provas, OAB e Concursos.</p>
+    </div>
+  </footer>
+
+  <script src="../../portal-core.js"></script>
+</body>
+
+</html>

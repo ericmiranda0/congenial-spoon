@@ -1,0 +1,1395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Direito do Trabalho – Períodos de Descanso, Férias, Aviso Prévio, FGTS &amp; Extinção Contratual | Resumo Consolidado 06</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../../base-style.css">
+
+  <style>
+    /* Identidade Visual: Direito do Trabalho (Âmbar Dourado / Terracota) */
+    :root {
+      --p-700: #78350F;
+      --p-600: #B45309;
+      --p-500: #F59E0B;
+      --p-400: #FBBF24;
+      --p-100: #FEF3C7;
+      --p-50: #FFFBEB;
+      --primary: #F59E0B;
+      --primary-dark: #78350F;
+      --accent-gold: #D4AF37;
+      --accent-teal: #0D9488;
+      --bg-card: #ffffff;
+      --text-main: #1f2937;
+      --text-muted: #4b5563;
+      --border-color: #e5e7eb;
+    }
+
+    [data-theme="dark"] {
+      --bg-card: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-color: #334155;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-main, #f8fafc);
+      color: var(--text-main);
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--p-700) 0%, #1c130b 100%);
+      color: white;
+      padding: 70px 20px 50px;
+      text-align: center;
+      border-radius: 0 0 35px 35px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .header-content {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+      padding: 6px 18px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    header h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin: 20px 0 12px;
+      font-weight: 800;
+      line-height: 1.18;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      font-family: 'Lora', serif;
+      font-size: 1.12rem;
+      opacity: 0.92;
+      max-width: 880px;
+      margin: 0 auto 24px;
+      font-style: italic;
+    }
+
+    .meta {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .meta span {
+      background: rgba(255, 255, 255, 0.12);
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 30px 20px 60px;
+    }
+
+    section {
+      background: var(--bg-card);
+      border-radius: 18px;
+      padding: 35px;
+      margin-bottom: 35px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    }
+
+    .section-label {
+      color: var(--p-600);
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    [data-theme="dark"] .section-label {
+      color: var(--p-400);
+    }
+
+    h2 {
+      font-family: 'Outfit', sans-serif;
+      color: var(--p-700);
+      font-size: 1.85rem;
+      margin-top: 5px;
+      margin-bottom: 20px;
+      border-left: 6px solid var(--p-500);
+      padding-left: 15px;
+      line-height: 1.3;
+    }
+
+    [data-theme="dark"] h2 {
+      color: var(--p-400);
+    }
+
+    h3 {
+      font-family: 'Outfit', sans-serif;
+      color: var(--p-600);
+      font-size: 1.32rem;
+      margin-top: 28px;
+      margin-bottom: 12px;
+    }
+
+    [data-theme="dark"] h3 {
+      color: #fbbf24;
+    }
+
+    h4 {
+      font-family: 'Outfit', sans-serif;
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 1.08rem;
+      color: var(--p-700);
+    }
+
+    [data-theme="dark"] h4 {
+      color: #fcd34d;
+    }
+
+    ul, ol {
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    /* Objetivos de Aprendizagem */
+    .objectives-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .objective-item {
+      background: var(--p-50);
+      border: 1px solid #fde68a;
+      border-left: 5px solid var(--p-600);
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 0.95rem;
+    }
+
+    [data-theme="dark"] .objective-item {
+      background: rgba(245, 158, 11, 0.08);
+      border-color: rgba(245, 158, 11, 0.25);
+    }
+
+    .objective-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 800;
+      color: var(--p-600);
+      font-size: 0.8rem;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    [data-theme="dark"] .objective-num {
+      color: var(--p-400);
+    }
+
+    /* Explanação em 3 Níveis */
+    .level-container {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin: 20px 0;
+    }
+
+    .level-box {
+      padding: 18px 22px;
+      border-radius: 12px;
+      border-left: 5px solid;
+    }
+
+    .level-1 {
+      background: rgba(245, 158, 11, 0.08);
+      border-color: #f59e0b;
+    }
+
+    .level-2 {
+      background: rgba(13, 148, 136, 0.08);
+      border-color: #0d9488;
+    }
+
+    .level-3 {
+      background: rgba(120, 53, 15, 0.08);
+      border-color: #78350F;
+    }
+
+    [data-theme="dark"] .level-3 {
+      background: rgba(245, 158, 11, 0.14);
+      border-color: #f59e0b;
+    }
+
+    .level-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .level-1 .level-title { color: #b45309; }
+    .level-2 .level-title { color: #0f766e; }
+    .level-3 .level-title { color: #78350F; }
+    [data-theme="dark"] .level-1 .level-title { color: #fbbf24; }
+    [data-theme="dark"] .level-2 .level-title { color: #2dd4bf; }
+    [data-theme="dark"] .level-3 .level-title { color: #fcd34d; }
+
+    /* Lei Seca Interativa */
+    .artigo {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      margin: 15px 0;
+      padding: 14px 18px;
+      transition: all 0.25s ease;
+    }
+
+    .artigo summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-family: 'Outfit', sans-serif;
+      color: var(--p-700);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: transparent;
+      padding: 4px 0;
+    }
+
+    [data-theme="dark"] .artigo summary {
+      color: var(--p-400);
+    }
+
+    .artigo summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .artigo summary::after {
+      content: '➕';
+      font-size: 0.88rem;
+      flex-shrink: 0;
+    }
+
+    .artigo[open] summary::after {
+      content: '➖';
+    }
+
+    .lei-seca {
+      background: #0F172A;
+      color: #E2E8F0;
+      padding: 18px 20px;
+      border-radius: 10px;
+      margin-top: 14px;
+      border-left: 4px solid var(--p-500);
+      font-family: 'Lora', serif;
+      font-size: 0.97rem;
+      line-height: 1.75;
+    }
+
+    .lei-seca .kw {
+      background: rgba(245, 158, 11, 0.22);
+      color: #FDE68A;
+      border-color: rgba(245, 158, 11, 0.45);
+    }
+
+    .lei-comentario {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.2);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      color: #CBD5E1;
+    }
+
+    .kw {
+      font-weight: 700;
+      color: #92400e;
+      background: #fef3c7;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.86em;
+    }
+
+    [data-theme="dark"] .kw {
+      background: rgba(245, 158, 11, 0.22);
+      color: #fcd34d;
+    }
+
+    /* Grids e Cards */
+    .grid2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin: 20px 0;
+    }
+
+    .grid3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin: 20px 0;
+    }
+
+    .card {
+      background: var(--bg-card);
+      padding: 22px;
+      border-radius: 14px;
+      border: 1px solid var(--border-color);
+      border-top: 4px solid var(--p-500);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    }
+
+    .card.gold { border-top-color: var(--accent-gold); }
+    .card.teal { border-top-color: var(--accent-teal); }
+    .card.dark { border-top-color: var(--p-700); }
+
+    /* Boxes Informativos */
+    .box-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      text-transform: uppercase;
+      color: white;
+      margin-bottom: 0.75rem;
+      line-height: 1.4;
+    }
+
+    .exam-tip {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 6px solid #d97706;
+      color: #78350f;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .exam-tip .box-label { background: #d97706; }
+
+    .pitfall {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-left: 6px solid #dc2626;
+      color: #991b1b;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .pitfall .box-label { background: #dc2626; }
+
+    .doctrine {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 6px solid #16a34a;
+      color: #166534;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .doctrine .box-label { background: #16a34a; }
+
+    .jurisprudence {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 6px solid #0284c7;
+      color: #075985;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .jurisprudence .box-label { background: #0284c7; }
+
+    .note-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 6px solid #475569;
+      color: #334155;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 22px 0;
+    }
+    .note-box .box-label { background: #475569; }
+
+    [data-theme="dark"] .exam-tip { background: rgba(245, 158, 11, 0.1); border-color: rgba(245, 158, 11, 0.25); color: #fef3c7; }
+    [data-theme="dark"] .pitfall { background: rgba(239, 68, 68, 0.1); border-color: rgba(239, 68, 68, 0.25); color: #fee2e2; }
+    [data-theme="dark"] .doctrine { background: rgba(22, 163, 74, 0.1); border-color: rgba(22, 163, 74, 0.25); color: #dcfce7; }
+    [data-theme="dark"] .jurisprudence { background: rgba(2, 132, 199, 0.1); border-color: rgba(2, 132, 199, 0.25); color: #e0f2fe; }
+    [data-theme="dark"] .note-box { background: rgba(148, 163, 184, 0.1); border-color: rgba(148, 163, 184, 0.25); color: #e2e8f0; }
+
+    /* Tabelas */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 22px 0;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--bg-card);
+      margin: 0;
+    }
+
+    th {
+      background: var(--p-700);
+      color: white;
+      padding: 13px 14px;
+      text-align: left;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.92rem;
+    }
+
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 0.9rem;
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Exemplos Práticos 3D */
+    .examples-3d {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin: 22px 0;
+    }
+
+    .ex-dim {
+      border-radius: 14px;
+      padding: 18px 20px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    .ex-dim-tag {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .ex-cotidiano { border-top: 4px solid #f59e0b; }
+    .ex-cotidiano .ex-dim-tag { background: #d97706; }
+
+    .ex-forense { border-top: 4px solid #0d9488; }
+    .ex-forense .ex-dim-tag { background: #0d9488; }
+
+    .ex-exame { border-top: 4px solid #78350F; }
+    .ex-exame .ex-dim-tag { background: #78350F; }
+
+    /* Mapa Mental Monospace */
+    .mindmap {
+      background: #0F172A;
+      color: #38BDF8;
+      font-family: 'JetBrains Mono', monospace;
+      padding: 24px;
+      border-radius: 14px;
+      line-height: 1.65;
+      font-size: 0.87rem;
+      overflow-x: auto;
+      margin: 22px 0;
+      border: 1px solid #1E293B;
+      box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.45);
+      white-space: pre;
+    }
+
+    .mindmap .hl {
+      color: #FACC15;
+      font-weight: 700;
+    }
+
+    .mindmap .sub {
+      color: #34D399;
+      font-weight: 700;
+    }
+
+    .mindmap .warn {
+      color: #FB7185;
+      font-weight: 700;
+    }
+
+    /* Mnemônicos */
+    .mnemonic-card {
+      background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+      color: #F8FAFC;
+      padding: 24px;
+      border-radius: 16px;
+      margin: 22px 0;
+      border: 2px solid var(--p-500);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.25);
+    }
+
+    .mnemonic-card h3 {
+      color: #FACC15 !important;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    .mnemonic-card p, .mnemonic-card li {
+      color: #F8FAFC;
+    }
+
+    .mnemonic-pill {
+      background: #FACC15;
+      color: #0F172A;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 900;
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-size: 1.05rem;
+      display: inline-block;
+      margin-right: 6px;
+      border: 1px solid #EAB308;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Questões e Revisão Ativa */
+    .exercise {
+      background: var(--bg-card);
+      padding: 22px;
+      border-radius: 14px;
+      margin-bottom: 20px;
+      border: 1px solid var(--border-color);
+    }
+
+    .question-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .badge-banca {
+      background: var(--p-700);
+      color: white;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .gabarito {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: rgba(13, 148, 136, 0.08);
+      border-left: 4px solid var(--accent-teal);
+      border-radius: 8px;
+      color: var(--text-main);
+      font-size: 0.94rem;
+    }
+
+    .gabarito summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--accent-teal);
+      background: transparent;
+      padding: 0;
+    }
+
+    /* Flashcards */
+    .flashcards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin: 22px 0;
+    }
+
+    .flashcard {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-top: 4px solid var(--p-500);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .flashcard-q {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      color: var(--p-700);
+      margin-bottom: 10px;
+      font-size: 1rem;
+    }
+
+    [data-theme="dark"] .flashcard-q {
+      color: #FCD34D;
+    }
+
+    .flashcard-a {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      border-top: 1px dashed var(--border-color);
+      padding-top: 10px;
+    }
+
+    /* Cheat Sheet Final */
+    .cheatsheet {
+      background: linear-gradient(135deg, var(--p-50) 0%, #FFFFFF 100%);
+      border: 2px dashed var(--p-500);
+      border-radius: 16px;
+      padding: 26px;
+      margin-top: 20px;
+    }
+
+    [data-theme="dark"] .cheatsheet {
+      background: rgba(15, 23, 42, 0.65);
+    }
+
+    .formula-box {
+      background: var(--p-50);
+      border: 1px solid #fcd34d;
+      border-radius: 12px;
+      padding: 16px 20px;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      text-align: center;
+      color: var(--p-700);
+      margin: 18px 0;
+      font-size: 0.98rem;
+    }
+
+    [data-theme="dark"] .formula-box {
+      background: rgba(245, 158, 11, 0.14);
+      border-color: rgba(245, 158, 11, 0.35);
+      color: #fde68a;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- ══════════════════════════════ HERO SECTION ══════════════════════════════ -->
+  <header>
+    <div class="header-content">
+      <div class="badge">Direito do Trabalho I · Resumo Consolidado 06</div>
+      <h1>Períodos de Descanso, Férias, Aviso Prévio, FGTS &amp; Extinção Contratual</h1>
+      <div class="subtitle">Intervalos Intrajornada e Interjornadas, Descanso Semanal Remunerado (DSR) e Feriados, Férias (Aquisição, Perda, Concessão, Terço e Abono), Aviso Prévio Proporcional, FGTS (Base, Saques e Multas) e Todas as Modalidades de Extinção do Contrato de Trabalho</div>
+      <div class="meta">
+        <span>⚖️ Arts. 66–72, 130–146, 473, 477-B, 482–491 CLT</span>
+        <span>🏛️ Lei 605/49 · Lei 8.036/90 · Lei 12.506/11 · Tema 152 STF</span>
+        <span>🎯 Foco em Faculdade, OAB e Concursos</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container">
+      <a href="../../index.html" class="home-btn" title="Voltar ao Portal">← Portal</a>
+      <div class="nav-list">
+        <a href="#objetivos" class="nav-item active">Objetivos</a>
+        <a href="#intervalos" class="nav-item">Intervalos</a>
+        <a href="#dsr-feriados" class="nav-item">DSR &amp; Feriados</a>
+        <a href="#ferias" class="nav-item">Férias</a>
+        <a href="#aviso-previo" class="nav-item">Aviso Prévio</a>
+        <a href="#fgts" class="nav-item">FGTS</a>
+        <a href="#extincao-justa-causa" class="nav-item">Justa Causa &amp; Indireta</a>
+        <a href="#verbas-extincao" class="nav-item">Verbas Rescisórias</a>
+        <a href="#mapas-mnemonicos" class="nav-item">Mapas &amp; Mnemônicos</a>
+        <a href="#revisao-ativa" class="nav-item">Questões</a>
+        <a href="#flashcards-cheatsheet" class="nav-item">Flashcards &amp; Véspera</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro">🌓</button>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- ══════════════════════════════ 0. OBJETIVOS DE APRENDIZAGEM ══════════════════════════════ -->
+    <section id="objetivos">
+      <div class="section-label">Plano de Estudo · Fechamento de Direito do Trabalho I</div>
+      <h2>0. Objetivos de Aprendizagem</h2>
+      <p>Este módulo sintetiza integralmente todo o conteúdo da reta final de Direito do Trabalho I (Prof.ª Naiara Carneiro Marinho e Guia Didático de Descansos e Extinção), garantindo domínio completo de:</p>
+      <div class="objectives-grid">
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 01</span>
+          Classificar os intervalos <strong>intrajornada</strong> (comuns e especiais remunerados) e <strong>interjornadas</strong>, dominando a natureza indenizatória e restrição ao período suprimido pós-Reforma (Art. 71, § 4º CLT e Súmulas 118, 346 e 438 TST).
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 02</span>
+          Aplicar as regras do <strong>Descanso Semanal Remunerado (DSR)</strong> e <strong>feriados</strong> (Lei 605/49, Art. 473 CLT, OJ 410 SBDI-1 e Súmula 146 TST), inclusive critérios de frequência, pontualidade e reflexo das horas extras habituais.
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 03</span>
+          Calcular a duração e remuneração das <strong>férias</strong> (Arts. 130–146 CLT), hipóteses de perda (Art. 133), fracionamento, dobra (Art. 137), terço constitucional e abono pecuniário (Art. 143).
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 04</span>
+          Dominar o <strong>aviso prévio proporcional</strong> (Lei 12.506/2011: 30 a 90 dias), redução de 2h ou 7 dias (Art. 488), irrenunciabilidade (Súmula 276) e justa causa no curso do aviso (Súmula 73).
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 05</span>
+          Identificar a base de cálculo, incidências (Súmulas 63 e 305 TST), prazos, penalidades (Art. 22), sistemáticas (saque-rescisão vs. saque-aniversário) e todas as hipóteses de saque do <strong>FGTS</strong> (Art. 20 da Lei 8.036/90).
+        </div>
+        <div class="objective-item">
+          <span class="objective-num">COMPETÊNCIA 06</span>
+          Diferenciar todas as modalidades de <strong>extinção contratual</strong>: dispensa sem justa causa, pedido de demissão (Súmula 261), PDV/PDI (Tema 152 STF e Art. 477-B), justa causa (Art. 482), rescisão indireta (Art. 483), culpa recíproca (Art. 484 e Súmula 14), morte, força maior e distrato (Art. 484-A).
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 1. PERÍODOS DE DESCANSO E INTERVALOS ══════════════════════════════ -->
+    <section id="intervalos">
+      <div class="section-label">Parte I · Normas de Saúde, Segurança e Recomposição Física</div>
+      <h2>1. Períodos de Descanso: Intervalos Intrajornada e Interjornadas</h2>
+
+      <p>Os <strong>períodos de descanso</strong> são lapsos temporais regulares, remunerados ou não, situados intra ou intermódulos diários, semanais ou anuais do labor, em que o empregado susta a prestação de serviços e sua disponibilidade perante o empregador para <strong>recuperação e implementação de suas energias</strong> e <strong>inserção familiar, comunitária e política</strong>. São normas de ordem pública que tutelam a saúde e a segurança do trabalhador.</p>
+
+      <div class="level-container">
+        <div class="level-box level-1">
+          <div class="level-title">🟢 Nível 1 · Visão Intuitiva</div>
+          <p><strong>Intrajornada</strong> é a pausa <em>dentro</em> do mesmo dia de trabalho (como a hora do almoço). <strong>Interjornada</strong> é o descanso <em>entre</em> um dia de trabalho e o dia seguinte (sair às 18h e só poder voltar depois de 11h, isto é, às 05h da manhã seguinte). Se a empresa corta o intervalo, hoje ela paga apenas os minutos cortados com +50%, sem reflexos em outras verbas.</p>
+        </div>
+        <div class="level-box level-2">
+          <div class="level-title">🔵 Nível 2 · Intervalos Intrajornada (Comuns e Especiais)</div>
+          <ul>
+            <li><strong>Regra Geral de Duração (Art. 71, caput e § 1º CLT):</strong> Trabalho contínuo <strong>&gt; 6h</strong> → intervalo obrigatório de <strong>1h a 2h</strong> (salvo acordo escrito ou norma coletiva permitindo mais de 2h). Trabalho de <strong>4h a 6h</strong> → intervalo obrigatório de <strong>15 minutos</strong>. Em regra, <strong>não são computados</strong> na duração do trabalho (§ 2º — não remunerados).</li>
+            <li><strong>Intervalos Especiais Remunerados (computados na jornada):</strong>
+              <ul>
+                <li><em>Mecanografia e Digitadores (Art. 72 CLT e Súmula 346 TST):</em> <strong>10 min</strong> a cada <strong>90 min</strong> de trabalho consecutivo.</li>
+                <li><em>Minas de Subsolo (Art. 298 CLT):</em> <strong>15 min</strong> a cada <strong>3h</strong> consecutivas de labor.</li>
+                <li><em>Telefonia, Telegrafia e Radiotelefonia (Art. 229 CLT):</em> <strong>20 min</strong> a cada <strong>3h</strong> em jornadas variáveis de 7h.</li>
+                <li><em>Câmaras Frigoríficas (Art. 253 CLT e Súmula 438 TST):</em> <strong>20 min</strong> a cada <strong>1h40min (100 min)</strong> de trabalho contínuo no frio ou transição quente/frio.</li>
+              </ul>
+            </li>
+            <li><strong>Categorias com Regras Próprias:</strong> <em>Rurícolas</em> (usos e costumes da região &gt;6h — Art. 5º Lei 5.889/73; Súmula 437, I, TST e Dec. 73.626/74 consolidam 1h); <em>Domésticos</em> (Art. 13 LC 150/15 — pode reduzir para 30 min por acordo bilateral escrito; se residir no local, pode desmembrar em 2 períodos de no mínimo 1h até o máximo de 4h/dia); <em>Transporte Coletivo de Passageiros</em> (Art. 71, § 5º, Lei 13.103/15 — ACT/CCT pode reduzir/fracionar entre o fim da 1ª hora e início da última hora).</li>
+          </ul>
+        </div>
+        <div class="level-box level-3">
+          <div class="level-title">🟣 Nível 3 · Pós-Reforma (Art. 71, § 4º e Art. 611-A, III), Súmula 118 &amp; Interjornada</div>
+          <p><strong>1) Desrespeito ao Intrajornada (Art. 71, § 4º CLT):</strong> A não concessão ou concessão parcial implica o pagamento de <strong>natureza INDENIZATÓRIA</strong> (não reflete em férias, 13º, FGTS, DSR), restrito <strong>apenas ao período suprimido</strong>, com acréscimo de <strong>50%</strong> sobre a hora normal.<br>
+          <strong>2) Redução do Intervalo:</strong> Por <strong>ACT ou CCT</strong>, respeitado o mínimo de <strong>30 minutos</strong> para jornadas &gt; 6h (Art. 611-A, III CLT); ou por <strong>ato do MTE</strong> (Art. 71, § 3º CLT) se houver refeitório organizado e ausência de horas extras.<br>
+          <strong>3) Intervalos Espontâneos Não Previstos (Súmula 118 TST):</strong> Se o empregador cria pausa não prevista em lei e a soma ao final da jornada, esse tempo é à disposição e deve ser pago como <strong>hora extra</strong>.<br>
+          <strong>4) Intervalo Antes da Sobrejornada:</strong> A Reforma <strong>revogou o Art. 384 da CLT</strong> (15 min da mulher antes de hora extra), mantendo a tutela ao menor (Art. 413, parágrafo único, CLT).</p>
+        </div>
+      </div>
+
+      <h3>1.1 Intervalos Interjornadas (Art. 66 CLT) e Módulo Intersemanal</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Categoria / Hipótese</th>
+              <th>Duração Mínima Interjornada</th>
+              <th>Observações e Consequências do Desrespeito</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Regra Geral (Art. 66 CLT)</strong></td>
+              <td><strong>11 horas consecutivas</strong> entre duas jornadas.</td>
+              <td>Desrespeito aplica por analogia o <strong>Art. 71, § 4º CLT</strong>: paga-se <strong>somente o período suprimido + 50%</strong>, com <strong>natureza indenizatória</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Módulo Intersemanal</strong></td>
+              <td><strong>35 horas consecutivas</strong> (11h interjornada + 24h DSR).</td>
+              <td>Garante recomposição plena entre uma semana de trabalho e a seguinte.</td>
+            </tr>
+            <tr>
+              <td><strong>Ferroviários</strong></td>
+              <td><strong>14 horas seguidas</strong>.</td>
+              <td>Regra especial pela penosidade da atividade ferroviária.</td>
+            </tr>
+            <tr>
+              <td><strong>Telefonia, Telegrafia e Radiotelefonia</strong></td>
+              <td><strong>17 horas</strong> (horários variáveis em jornada de 7h — Art. 229 CLT).</td>
+              <td>Intervalo não remunerado entre jornadas.</td>
+            </tr>
+            <tr>
+              <td><strong>Operadores Cinematográficos (Noturno)</strong></td>
+              <td><strong>12 horas</strong> (Art. 235, caput e § 2º CLT).</td>
+              <td>Intervalo não remunerado específico para trabalho noturno.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 2. DSR E FERIADOS ══════════════════════════════ -->
+    <section id="dsr-feriados">
+      <div class="section-label">Parte II · Repouso Semanal e Datas Cívico-Religiosas</div>
+      <h2>2. Descanso Semanal Remunerado (DSR) &amp; Feriados (Lei nº 605/1949)</h2>
+
+      <p>O <strong>DSR</strong> (Art. 7º, XV, CF/88 e Art. 67 CLT) consiste no lapso temporal de <strong>24 horas consecutivas</strong> situado entre os módulos semanais, coincidindo preferencialmente com o <strong>domingo</strong>. Atividades que exijam trabalho aos domingos dependem de permissão prévia da autoridade competente (Art. 68 CLT) e <strong>escala de revezamento mensal</strong> (Art. 67, parágrafo único — exceção: elencos teatrais).</p>
+
+      <div class="grid2">
+        <div class="card dark">
+          <h4>Regras Operacionais &amp; OJ 410 SBDI-1 TST</h4>
+          <ul>
+            <li><strong>Prazo em Horas (não em dia civil):</strong> Conta-se em <strong>24h consecutivas</strong>, podendo iniciar em qualquer hora do dia ou da noite.</li>
+            <li><strong>Sábado e Domingo:</strong> Folgando sábado e domingo, o sábado é <em>dia útil não remunerado</em> e o domingo é o <em>DSR</em>.</li>
+            <li><strong>Periodicidade Semanal &amp; 12x36:</strong> Concedido dentro de cada semana (ex.: trabalha Dom–Sex ou Seg–Sáb e folga no 7º dia). Na escala <strong>12x36</strong>, a fruição ocorre em ciclo anterior ao semanal (11h interjornada + 24h DSR).</li>
+            <li><strong>OJ nº 410, SBDI-1, TST:</strong> Viola o Art. 7º, XV, CF a concessão do RSR <strong>após o 7º dia consecutivo de trabalho</strong>, importando no seu <strong>pagamento em dobro</strong>!</li>
+          </ul>
+        </div>
+        <div class="card gold">
+          <h4>Frequência, Pontualidade e Valor (Arts. 6º e 7º, Lei 605/49)</h4>
+          <ul>
+            <li><strong>Perda da Remuneração do DSR (Art. 6º):</strong> Ocorre quando, <em>sem motivo justificado</em>, o empregado não trabalha toda a semana anterior cumprindo integralmente seu horário (critérios: <strong>frequência</strong> e <strong>pontualidade</strong>).</li>
+            <li><strong>Motivos Justificados (Art. 6º, § 1º e Art. 473 CLT):</strong> Faltas legais (falecimento até 2d; casamento até 3d; nascimento/adoção/guarda 5d; doação sangue 1d/12m; alistamento eleitoral até 2d; serviço militar; vestibular), doença comprovada, acidente do trabalho e paralisação por conveniência da empresa.</li>
+            <li><strong>Cálculo (Art. 7º):</strong> Diaristas/mensalistas/quinzenalistas = 1 dia normal; horistas = jornada normal; tarefeiros = produção semanal ÷ dias trabalhados; em domicílio = produção semanal ÷ 6.</li>
+            <li><strong>Reflexo das Horas Extras:</strong> As <strong>horas extras habituais</strong> integram o DSR porque expandem a jornada ordinária, devendo o descanso corresponder ao esforço real empreendido.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="jurisprudence">
+        <span class="box-label">⚖️ Feriados &amp; Súmula nº 146 do TST</span>
+        <p><strong>Feriados (Art. 70 CLT e Art. 8º Lei 605/49):</strong> Lapsos de um dia ao longo do ano-calendário (cívicos ou religiosos) em que é vedado o trabalho, salvo exigências técnicas. Pela <strong>Súmula 146 do TST</strong>: <em>"O trabalho prestado em domingos e feriados, não compensado, deve ser pago em dobro, sem prejuízo da remuneração relativa ao repouso semanal."</em><br>
+        <strong>Lembrete 12x36:</strong> Na escala 12x36 pós-Reforma (Art. 59-A, parágrafo único, CLT), os feriados trabalhados já são considerados compensados pela remuneração mensal (diferente da regra anterior da Súmula 444 do TST).</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 3. FÉRIAS ══════════════════════════════ -->
+    <section id="ferias">
+      <div class="section-label">Parte III · Descanso Anual Remunerado (Arts. 130 a 146 CLT)</div>
+      <h2>3. Férias: Aquisição, Perda, Concessão, Remuneração, Terço &amp; Abono Pecuniário</h2>
+
+      <div class="grid2">
+        <div class="card dark">
+          <h4>Tabela de Duração vs. Faltas Injustificadas (Art. 130 CLT)</h4>
+          <p>Critério de aquisição: <strong>Assiduidade</strong> durante o período aquisitivo (12 meses). Cada fração <strong>&gt; 14 dias</strong> conta como 1 mês; o <strong>aviso prévio</strong> computa para férias. É <strong>vedado descontar</strong> faltas do período de férias (§ 1º) e o gozo conta como tempo de serviço (§ 2º).</p>
+          <div class="table-wrap" style="margin:12px 0 0;">
+            <table>
+              <thead>
+                <tr><th>Faltas Injustificadas</th><th>Duração das Férias</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Até 5 faltas</td><td><strong>30 dias corridos</strong></td></tr>
+                <tr><td>De 6 a 14 faltas</td><td><strong>24 dias corridos</strong></td></tr>
+                <tr><td>De 15 a 23 faltas</td><td><strong>18 dias corridos</strong></td></tr>
+                <tr><td>De 24 a 32 faltas</td><td><strong>12 dias corridos</strong></td></tr>
+                <tr><td>Acima de 32 faltas</td><td>Perde as férias (0 dias)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card teal">
+          <h4>Quando NÃO Conta Falta (Art. 131) vs. Perda das Férias (Art. 133)</h4>
+          <p><strong>Não são faltas (Art. 131 CLT):</strong> I - Art. 473 CLT; II - licenciamento por <strong>maternidade ou aborto</strong>; III - acidente do trabalho ou doença atestada pelo INSS (salvo Art. 133, IV); IV - justificada pela empresa sem desconto; V - suspensão/prisão preventiva se impronunciado ou absolvido; VI - dias sem serviço (salvo Art. 133, III).</p>
+          <p style="margin-top:8px;"><strong>Perde o direito às férias (Art. 133 CLT):</strong></p>
+          <ul>
+            <li><strong>I -</strong> Deixar o emprego e não for readmitido em 60 dias;</li>
+            <li><strong>II -</strong> Licença remunerada por <strong>&gt; 30 dias</strong> (<em>Atenção:</em> <strong>licença-maternidade NÃO entra aqui</strong>, pois tem proteção expressa do Art. 131, II!);</li>
+            <li><strong>III -</strong> Paralisação parcial/total da empresa com salário por <strong>&gt; 30 dias</strong>;</li>
+            <li><strong>IV -</strong> Auxílio-doença ou acidente de trabalho pelo INSS por <strong>&gt; 6 meses</strong> (mesmo descontínuos).</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>3.1 Período Concessivo, Fracionamento, Dobra e Remuneração</h3>
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ Arts. 134, 137, 142 e 143 da CLT — Concessão, Dobra, Médias e Abono Pecuniário</summary>
+          <div class="lei-seca">
+            <strong>Art. 134 (Concessivo):</strong> Concedidas pelo empregador nos <span class="kw">12 meses subsequentes</span> ao período aquisitivo.<br>
+            <strong>§ 1º (Fracionamento — Reforma):</strong> Com concordância do empregado, até <span class="kw">3 períodos</span>, sendo um não inferior a <span class="kw">14 dias corridos</span> e os demais não inferiores a <span class="kw">5 dias corridos</span> cada.<br>
+            <strong>§ 3º (Vedação):</strong> É vedado iniciar férias no período de <span class="kw">2 dias que antecede feriado ou DSR</span>.<br><br>
+            <strong>Art. 137 (Férias Dobradas):</strong> Concedidas após o prazo do Art. 134, o empregador pagará <span class="kw">em dobro</span> a respectiva remuneração (mantém obrigação de conceder, perde prerrogativa de escolher a data e ação judicial comina multa diária de 5% do SM + comunicação ao MTE).<br><br>
+            <strong>Art. 142 (Remuneração):</strong> Remuneração devida na data da concessão + <strong>1/3 constitucional (Art. 7º, XVII, CF)</strong>. Integram parcelas salariais, excluídas gratificações semestrais/anuais/trimestrais (e, pós-Reforma, <em>diárias de viagem e abonos não repercutem</em> pelo Art. 457, § 2º). Hora variável/tarefa = média do período aquisitivo pelo valor atual; comissão/viagem = média dos últimos 12 meses; adicionais (HE, noturno, insalubre, perigoso) integram ou apuram média duodecimal atualizada (§§ 5º–6º).<br><br>
+            <strong>Art. 143 (Abono Pecuniário):</strong> Facultado converter <span class="kw">1/3</span> das férias em abono pecuniário, requerido até <span class="kw">15 dias antes do término do período aquisitivo</span>.
+            <div class="lei-comentario">
+              <strong>Exemplo Numérico da Aula (Abono):</strong> Salário de R$ 2.523,00; 30 dias de férias, vende 10 dias. Recebe: Férias (R$ 2.523) + 1/3 constitucional (R$ 841) + 10 dias trabalhados/vendidos (R$ 841) = <strong>R$ 4.205,00</strong>!
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <div class="note-box">
+        <span class="box-label">📝 Na Extinção Contratual: Vencidas × Simples × Proporcionais (Art. 146 CLT)</span>
+        <p><strong>Férias Vencidas:</strong> período concessivo já venceu → pagamento <strong>dobrado</strong> (+ 1/3). <strong>Férias Simples:</strong> período aquisitivo completo, ainda dentro do período concessivo → pagamento simples (+ 1/3). <strong>Férias Proporcionais:</strong> período aquisitivo incompleto → <strong>1/12 por mês</strong> ou fração <strong>&gt; 14 dias</strong> (+ 1/3), devidas inclusive no pedido de demissão (<strong>Súmula 261 TST</strong>), mas perdidas na dispensa por justa causa (<strong>Súmula 171 TST</strong>).</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 4. AVISO PRÉVIO ══════════════════════════════ -->
+    <section id="aviso-previo">
+      <div class="section-label">Parte IV · Pré-Aviso Rescisório (CF Art. 7º, XXI · Lei 12.506/11)</div>
+      <h2>4. Aviso Prévio: Proporcionalidade, Redução de Jornada &amp; Súmulas 73, 230 e 276</h2>
+
+      <div class="grid2">
+        <div class="card dark">
+          <h4>Proporcionalidade (Lei nº 12.506/2011) &amp; Irrenunciabilidade</h4>
+          <ul>
+            <li><strong>Mínimo Constitucional (Art. 7º, XXI, CF):</strong> 30 dias (o antigo prazo de 8 dias do Art. 487, I, CLT não foi recepcionado).</li>
+            <li><strong>Acréscimo Proporcional:</strong> 30 dias até 1 ano de serviço + <strong>3 dias por ano</strong> trabalhado, até o máximo de +60 dias = <strong>teto de 90 dias</strong> (33 dias no 1º ano completo).</li>
+            <li><strong>Exemplo da Aula (25 anos):</strong> 25 × 3 = 75 → trava no máximo de <strong>60 dias</strong> + 30 = <strong>90 dias</strong>! Trabalha apenas os 30 dias e os demais 60 dias são indenizados.</li>
+            <li><strong>Quando se aplica a proporcionalidade?</strong> Somente na <strong>demissão sem justa causa</strong> e na <strong>rescisão indireta</strong> (em benefício do empregado). No pedido de demissão, permanecem 30 dias.</li>
+            <li><strong>Súmula 276 do TST:</strong> Direito <strong>irrenunciável</strong> pelo empregado; o pedido de dispensa de cumprimento não exime o patrão de pagar, <strong>salvo comprovação de novo emprego</strong>. <em>Obs.:</em> não se aplica ao pedido de demissão do empregado.</li>
+          </ul>
+        </div>
+        <div class="card gold">
+          <h4>Redução de Jornada (Art. 488) &amp; Justa Causa no Curso do Aviso</h4>
+          <ul>
+            <li><strong>Art. 488 CLT (rescisão promovida pelo empregador):</strong> O empregado escolhe entre redução de <strong>2 horas diárias</strong> OU faltar por <strong>7 dias corridos</strong> (trabalhando 23 dias), sem prejuízo do salário integral. <em>Obs.:</em> não se aplica ao pedido de demissão!</li>
+            <li><strong>Súmula 230 do TST:</strong> É <strong>ilegal</strong> substituir a redução de jornada por pagamento em dinheiro das horas correspondentes.</li>
+            <li><strong>Integração (Art. 487, §§ 1º–6º):</strong> O aviso prévio (inclusive indenizado) integra o tempo de serviço para todos os efeitos (inclusive reajuste salarial coletivo no período e horas extras habituais). A falta de aviso pelo empregado autoriza desconto pelo empregador (§ 2º).</li>
+            <li><strong>Justa Causa Durante o Aviso (Arts. 490–491 &amp; Súmula 73 TST):</strong> Se o empregador comete falta grave no aviso, paga o restante + indenizações; se o empregado comete justa causa no aviso (<strong>salvo abandono de emprego</strong>), perde o direito às verbas rescisórias indenizatórias.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 5. FGTS ══════════════════════════════ -->
+    <section id="fgts">
+      <div class="section-label">Parte V · Fundo de Garantia do Tempo de Serviço (Lei nº 8.036/1990)</div>
+      <h2>5. FGTS: Base de Cálculo, Incidências, Penalidades &amp; Hipóteses de Saque</h2>
+
+      <p>Com a CF/88 (Art. 7º, III), o FGTS deixou de ser uma opção e passou a ser <strong>direito constitucional obrigatório</strong>. São titulares o <strong>empregado</strong>, o <strong>trabalhador avulso</strong> e o <strong>diretor não empregado</strong> (se a empresa optar). O <strong>prazo de depósito</strong> é até o <strong>dia 20 de cada mês</strong> (alíquota de <strong>8%</strong> da remuneração paga ou devida no mês anterior, incluindo Arts. 457, 458 e 13º salário — Art. 15). No <strong>empregado doméstico</strong>: 8% + 3,2% (reserva indenizatória ao invés da multa de 40%).</p>
+
+      <div class="jurisprudence">
+        <span class="box-label">⚖️ Súmulas 63 e 305 do TST · Base &amp; Art. 611-B, III CLT</span>
+        <ul>
+          <li><strong>Súmula 63 do TST:</strong> O FGTS incide sobre a remuneração mensal devida, <strong>inclusive horas extras e adicionais eventuais</strong>.</li>
+          <li><strong>Súmula 305 do TST:</strong> O pagamento relativo ao período de <strong>aviso prévio, trabalhado ou indenizado</strong>, está sujeito à contribuição para o FGTS (parcela indenizatória que incide no FGTS!).</li>
+          <li><strong>Art. 611-B, III, CLT:</strong> Constitui objeto <strong>ilícito</strong> de ACT ou CCT suprimir ou reduzir o valor dos depósitos mensais e da indenização rescisória do FGTS.</li>
+          <li><strong>Descumprimento (Art. 22, Lei 8.036/90):</strong> Incide TR + juros de mora de <strong>0,5% a.m.</strong> + multa de <strong>5% no mês de vencimento</strong> e <strong>10% a partir do mês seguinte</strong>.</li>
+          <li><strong>Multa Rescisória (Art. 18):</strong> <strong>40%</strong> na dispensa sem justa causa (ou rescisão indireta); <strong>20%</strong> na culpa recíproca, força maior ou distrato (Art. 484-A).</li>
+        </ul>
+      </div>
+
+      <h3>5.1 Sistemáticas e Hipóteses de Saque (Arts. 20 e 20-A da Lei nº 8.036/1990)</h3>
+      <p>Pelo <strong>Art. 20-A</strong>, o trabalhador opta entre <strong>saque-rescisão</strong> (regra geral; não inclui saque-aniversário) ou <strong>saque-aniversário</strong> (exclui saque nas rescisões dos incisos I, I-A, II, IX e X). Principais hipóteses do <strong>Art. 20</strong>:</p>
+      <div class="grid2">
+        <div class="card">
+          <h4>Hipóteses Rescisórias e Temporais</h4>
+          <ul>
+            <li><strong>I / I-A:</strong> Dispensa sem justa causa, indireta, culpa recíproca, força maior ou distrato do Art. 484-A (este limitado a 80%).</li>
+            <li><strong>II:</strong> Extinção total da empresa, fechamento de filial, falecimento do empregador individual ou nulidade contratual (Art. 19-A).</li>
+            <li><strong>III / IV:</strong> Aposentadoria pelo INSS ou falecimento do trabalhador (dependentes previdenciários ou sucessores civis via alvará).</li>
+            <li><strong>VIII / IX / X:</strong> 3 anos ininterruptos fora do regime do FGTS; término normal de contrato a prazo/temporário; suspensão do avulso ≥ 90 dias.</li>
+            <li><strong>XX / XXI:</strong> Saque-aniversário anual; saldo &lt; R$ 80,00 sem depósitos/saques por ≥ 1 ano.</li>
+          </ul>
+        </div>
+        <div class="card teal">
+          <h4>Hipóteses Sociais, Habitacionais e de Saúde</h4>
+          <ul>
+            <li><strong>V / VI / VII / XIX:</strong> Moradia própria / SFH / amortização / imóveis da União (exige mínimo de 3 anos de trabalho sob FGTS, entre outros requisitos).</li>
+            <li><strong>XI / XIII / XIV / XVIII / XXII:</strong> Neoplasia maligna (câncer), HIV, estágio terminal por doença grave, órtese/prótese de pessoa com deficiência e doença rara reconhecida pelo Ministério da Saúde (trabalhador ou dependentes).</li>
+            <li><strong>XV / XVI:</strong> Idade ≥ 70 anos; desastre natural com calamidade/emergência reconhecida pelo Governo Federal (pedido em até 90 dias).</li>
+            <li><strong>XII / XVII:</strong> Fundos Mútuos de Privatização (até 50%) e FI-FGTS (até 30%).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 6. JUSTA CAUSA E RESCISÃO INDIRETA ══════════════════════════════ -->
+    <section id="extincao-justa-causa">
+      <div class="section-label">Parte VI · Faltas Graves do Empregado (Art. 482) e do Empregador (Art. 483)</div>
+      <h2>6. Dispensa por Justa Causa, Rescisão Indireta &amp; PDV/PDI</h2>
+
+      <h3>6.1 Requisitos de Validade da Justa Causa &amp; PDV/PDI</h3>
+      <div class="note-box">
+        <span class="box-label">📝 Princípios / Requisitos da Justa Causa + Tema 152 STF / Art. 477-B CLT</span>
+        <p><strong>7 Requisitos da Justa Causa:</strong> <strong>1)</strong> Reserva legal (causa prevista em lei); <strong>2)</strong> Nexo causal/caráter determinante entre a conduta e a punição; <strong>3)</strong> Proporcionalidade (gravidade × pena; nem sempre exige gradação se o ato único for gravíssimo); <strong>4)</strong> Imediaticidade; <strong>5)</strong> Ausência de perdão tácito ou expresso; <strong>6)</strong> <em>Non bis in idem</em>; <strong>7)</strong> Simetria das penas (mesma pena para mesma falta). <em>Obs.:</em> Na rescisão indireta aplicam-se os mesmos princípios, <strong>excluindo imediaticidade e simetria da pena</strong>.<br>
+        <strong>PDV / PDI (Tema 152 STF e Art. 477-B CLT):</strong> A adesão voluntária a Plano de Demissão Voluntária/Incentivada previsto em ACT ou CCT enseja <strong>quitação ampla/plena e irrevogável</strong> dos direitos do contrato, desde que tal condição conste expressamente da norma coletiva e dos instrumentos celebrados (Tema 152 STF).</p>
+      </div>
+
+      <h3>6.2 Alíneas do Art. 482 da CLT + Hipóteses Extravagantes</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Alínea / Dispositivo</th>
+              <th>Conduta Tipificada</th>
+              <th>Detalhes, Exemplos &amp; Pegadinhas da Aula</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>a) Improbidade</strong></td><td>Ato desonesto com dolo/má-fé contra patrimônio.</td><td>Ex.: fraude, furto. <strong>A TENTATIVA também enseja punição!</strong> Reversão judicial por improbidade gera dano moral <em>in re ipsa</em>.</td></tr>
+            <tr><td><strong>b) Incontinência de conduta / Mau procedimento</strong></td><td>Desregramento sexual vs. tipo aberto grave.</td><td><em>Incontinência:</em> comportamento sexual obsceno (ex.: assédio sexual). <em>Mau procedimento:</em> tipo aberto — ato grave fora do padrão social.</td></tr>
+            <tr><td><strong>c) Negociação habitual</strong></td><td>Por conta própria/alheia sem permissão, concorrente ou prejudicial.</td><td>Ex.: vendedora que oferece roupas do brechó da amiga ou vende maquiagens sem autorização no expediente.</td></tr>
+            <tr><td><strong>d) Condenação criminal</strong></td><td>Sentença penal transitada em julgado, sem suspensão da execução (<em>sursis</em>).</td><td><strong>Prisões cautelares NÃO geram justa causa</strong> (apenas suspendem o contrato). Exige impossibilidade de prestar serviços.</td></tr>
+            <tr><td><strong>e) Desídia</strong></td><td>Negligência, descuido, preguiça no serviço.</td><td>Em regra, condutas reiteradas; pode ocorrer por ato único gravíssimo (ex.: empregada doméstica).</td></tr>
+            <tr><td><strong>f) Embriaguez habitual ou em serviço</strong></td><td>Alcoolismo/drogas vs. embriaguez pontual.</td><td><strong>OBS.: Alcoolismo é DOENÇA</strong> (e dependência de drogas por analogia) → não gera justa causa, mas afastamento previdenciário!</td></tr>
+            <tr><td><strong>g) Violação de segredo da empresa</strong></td><td>Divulgação de segredo empresarial apto a causar danos.</td><td>Não abrange segredo pessoal, apenas segredo da empresa.</td></tr>
+            <tr><td><strong>h) Indisciplina / Insubordinação</strong></td><td>Descumprimento de ordem geral vs. ordem direta.</td><td><em>Indisciplina (geral):</em> fumar em fábrica de fogos, usar e-mail pessoal na jornada. <em>Insubordinação (direta):</em> desobedecer ordem específica do superior (ex.: enfermeira).</td></tr>
+            <tr><td><strong>i) Abandono de emprego</strong></td><td>Ausência injustificada &gt; 30 dias + <em>animus abandonandi</em>.</td><td>Exige elemento objetivo (&gt; 30 dias) + subjetivo (intenção — ex.: novo emprego em horário incompatível). Recomenda-se carta com AR.</td></tr>
+            <tr><td><strong>j) e k) Ato lesivo da honra/ofensa física</strong></td><td>No serviço contra qualquer pessoa (j) ou contra empregador/superiores (k).</td><td>Salvo <strong>legítima defesa</strong> própria ou de outrem. Ex.: briga por futebol com cliente, divulgação de fotos íntimas de colega; na letra "k" (ex.: briga política fora), flexibiliza-se o princípio da conexão.</td></tr>
+            <tr><td><strong>l) Jogos de azar</strong></td><td>Prática constante no ambiente de trabalho.</td><td>Precisa ser no <strong>ambiente de trabalho</strong> e interferir na prestação de serviços.</td></tr>
+            <tr><td><strong>m) Perda da habilitação (Reforma)</strong></td><td>Perda de requisito legal por conduta <strong>dolosa</strong> do empregado.</td><td>Ex.: médico que perde CRM com <strong>dolo</strong>; motorista que perde CNH dolosamente.</td></tr>
+            <tr><td><strong>Parágrafo único &amp; Outras Causas</strong></td><td>Atos atentatórios à segurança nacional + normas externas.</td><td><strong>Art. 158 CLT:</strong> recusa injustificada a normas de segurança/EPI. <strong>Art. 7º, Dec. 95.247/87:</strong> declaração falsa para vale-transporte.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>6.3 Rescisão Indireta ("Justa Causa do Empregador" — Art. 483 CLT)</h3>
+      <div class="artigo">
+        <details open>
+          <summary>⚖️ Art. 483 da CLT &amp; Súmula nº 13 do TST — Hipóteses e Permanência no Serviço</summary>
+          <div class="lei-seca">
+            <strong>Art. 483, CLT:</strong> O empregado poderá considerar rescindido o contrato e pleitear a devida indenização quando:<br>
+            <strong>a)</strong> exigidos serviços superiores às forças (físicas e mentais), defesos por lei (ex.: farmácia com remédios controlados no estoque), contrários aos bons costumes ou alheios ao contrato;<br>
+            <strong>b)</strong> tratado com rigor excessivo;<br>
+            <strong>c)</strong> correr perigo manifesto de mal considerável (ex.: doente renal impedido de ir ao banheiro — <em>risco inerente da profissão, como segurança, não configura</em>);<br>
+            <strong>d)</strong> <span class="kw">não cumprir o empregador as obrigações do contrato</span> (expressas e implícitas — ex.: mora salarial e atraso/ausência de FGTS. <strong>Súmula 13 TST:</strong> o só pagamento dos salários atrasados em audiência não ilide a mora);<br>
+            <strong>e)</strong> ato lesivo da honra/boa fama contra si ou família;<br>
+            <strong>f)</strong> ofensa física (salvo legítima defesa);<br>
+            <strong>g)</strong> <span class="kw">reduzir o trabalho</span> (por peça ou tarefa) afetando sensivelmente os salários.<br>
+            <strong>§ 1º:</strong> Suspender ou rescindir quando desempenhar obrigações legais incompatíveis. <strong>§ 2º:</strong> Morte do empregador em empresa individual faculta ao empregado rescindir.<br>
+            <strong>§ 3º:</strong> Nas hipóteses das letras <span class="kw">"d" e "g"</span>, o empregado pode pleitear a rescisão <span class="kw">permanecendo ou não no serviço</span> até decisão final. <em>(Se a ação for improcedente após afastamento: efeitos de pedido de demissão; se permaneceu trabalhando no § 3º: mantém o vínculo pelo princípio da continuidade).</em>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 7. VERBAS RESCISÓRIAS POR MODALIDADE ══════════════════════════════ -->
+    <section id="verbas-extincao">
+      <div class="section-label">Parte VII · Quadro Comparativo Completo de Liquidação</div>
+      <h2>7. Quadro Geral das Modalidades de Extinção &amp; Verbas Rescisórias</h2>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Modalidade de Extinção</th>
+              <th>Saldo Salário</th>
+              <th>Aviso Prévio</th>
+              <th>13º Salário</th>
+              <th>Férias Vencidas + 1/3</th>
+              <th>Férias Prop. + 1/3</th>
+              <th>Saque FGTS &amp; Multa</th>
+              <th>Seguro-Desemp.</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Dispensa Sem Justa Causa / Rescisão Indireta</strong> (e Trabalho Proibido ex nunc)</td>
+              <td>Sim (100%)</td>
+              <td>Sim (100% — prop. Lei 12.506)</td>
+              <td>Sim (100%)</td>
+              <td>Sim (100%)</td>
+              <td>Sim (100%)</td>
+              <td>Saque 100% + <strong>Multa 40%</strong></td>
+              <td>Sim</td>
+            </tr>
+            <tr>
+              <td><strong>Pedido de Demissão</strong></td>
+              <td>Sim (100%)</td>
+              <td>Não (deve dar ao patrão, sob pena de desconto)</td>
+              <td>Sim (100%)</td>
+              <td>Sim (100%)</td>
+              <td>Sim (<strong>Súm. 261 TST</strong>)</td>
+              <td>Sem saque / Sem multa</td>
+              <td>Não</td>
+            </tr>
+            <tr>
+              <td><strong>Dispensa Por Justa Causa</strong> (Art. 482 CLT)</td>
+              <td>Sim (100%)</td>
+              <td>Não</td>
+              <td>Não</td>
+              <td>Sim (100%)</td>
+              <td><strong>Não (Súm. 171 TST)</strong></td>
+              <td>Sem saque / Sem multa</td>
+              <td>Não</td>
+            </tr>
+            <tr>
+              <td><strong>Culpa Recíproca</strong> (Art. 484 CLT e Súm. 14 TST)</td>
+              <td>Sim (100%)</td>
+              <td><strong>50% (Metade)</strong></td>
+              <td><strong>50% (Metade)</strong></td>
+              <td>Sim (100%)</td>
+              <td><strong>50% (Metade)</strong></td>
+              <td>Saque 100% + <strong>Multa 20%</strong></td>
+              <td>Não</td>
+            </tr>
+            <tr>
+              <td><strong>Distrato / Acordo</strong> (Art. 484-A CLT — Reforma)</td>
+              <td>Sim (100%)</td>
+              <td><strong>50%</strong> (se indenizado)</td>
+              <td>Sim (100%)</td>
+              <td>Sim (100%)</td>
+              <td>Sim (100%)</td>
+              <td>Saque até <strong>80%</strong> + <strong>Multa 20%</strong></td>
+              <td><strong>Não</strong> (§ 2º)</td>
+            </tr>
+            <tr>
+              <td><strong>Morte do Empregado</strong></td>
+              <td>Sim (100%)</td>
+              <td>Não</td>
+              <td>Sim (prop.)</td>
+              <td>Sim (100%)</td>
+              <td>Sim (100%)</td>
+              <td>Saque 100% (dependentes) / Sem multa</td>
+              <td>Não</td>
+            </tr>
+            <tr>
+              <td><strong>Morte do Empregador</strong> (Empresa Individual — Art. 483, § 2º)</td>
+              <td>Sim (100%)</td>
+              <td>Sim</td>
+              <td>Sim (prop.)</td>
+              <td>Sim (100%)</td>
+              <td>Sim (100%)</td>
+              <td>Saque 100% / <strong>Sem multa</strong></td>
+              <td><strong>Não</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Força Maior</strong> (Extinção)</td>
+              <td>Sim (100%)</td>
+              <td>Não</td>
+              <td>Sim (prop.)</td>
+              <td>Sim (100%)</td>
+              <td>Sim (100%)</td>
+              <td>Saque 100% + <strong>Multa 20%</strong></td>
+              <td>Sim</td>
+            </tr>
+            <tr>
+              <td><strong>Nulidade Sem Concurso</strong> (Súm. 363 TST)</td>
+              <td>Sim (horas trabalhadas SM)</td>
+              <td>Não</td>
+              <td>Não</td>
+              <td>Não</td>
+              <td>Não</td>
+              <td>Depósitos FGTS (sem multa 40%)</td>
+              <td>Não</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 8. MAPAS MENTAIS E MNEMÔNICOS ══════════════════════════════ -->
+    <section id="mapas-mnemonicos">
+      <div class="section-label">Parte VIII · Fixação Visual &amp; Memorização Rápida</div>
+      <h2>8. Mapas Mentais Visuais &amp; Mnemônicos de Alto Contraste</h2>
+
+      <div class="mindmap">
+<span class="hl">MAPA MENTAL 01 · DESCANSOS, DSR &amp; FÉRIAS</span>
+│
+├── <span class="sub">INTERVALOS (Arts. 66, 71 e 72 CLT)</span>
+│   ├── Intrajornada: &gt;6h (1h–2h; ACT/CCT ≥30' pelo Art. 611-A, III) | 4h–6h (15')
+│   │   ├── Especiais remunerados: Digitador 10'/90' (Súm. 346) | Subsolo 15'/3h | Frigorífico 20'/100' (Súm. 438)
+│   │   └── Desrespeito (Art. 71, § 4º): <span class="hl">só período suprimido + 50%</span> (<span class="warn">INDENIZATÓRIA</span>)
+│   └── Interjornada: 11h (regra) | 14h (ferroviário) | 17h (telefonia) | 12h (cinematográfico) | 35h (intersemanal)
+│
+├── <span class="sub">DSR &amp; FERIADOS (Lei 605/49)</span>
+│   ├── 24h consecutivas (preferencialmente domingo) | OJ 410: após 7º dia = <span class="hl">DOBRO</span>
+│   ├── Perde DSR se faltar sem justificativa (Art. 473 CLT preserva!) | HE habituais integram
+│   └── Súmula 146: Domingo/Feriado não compensado = <span class="hl">DOBRO</span> + repouso
+│
+└── <span class="sub">FÉRIAS (Arts. 130–146 CLT)</span>
+    ├── Duração (Art. 130): ≤5 faltas=30d | 6–14=24d | 15–23=18d | 24–32=12d (&gt;32=0d)
+    ├── Concessão: até 3 períodos (1 ≥14d, outros ≥5d); proibido iniciar 2d antes feriado/DSR
+    ├── Vencida após 12m concessivos = <span class="hl">DOBRO</span> (Art. 137) | Abono = 1/3 até 15d antes (Art. 143)
+    └── Perda (Art. 133): &gt;6m INSS / &gt;30d licença remunerada (<span class="warn">maternidade NÃO perde!</span>)
+      </div>
+
+      <div class="mindmap">
+<span class="hl">MAPA MENTAL 02 · AVISO PRÉVIO, FGTS &amp; EXTINÇÃO</span>
+│
+├── <span class="sub">AVISO PRÉVIO</span> → 30d + 3d/ano (máx. +60d = <span class="hl">90d</span>, Lei 12.506 — só dispensa s/ JC e indireta)
+│   ├── Redução (Art. 488): 2h/dia OU 7 dias corridos (Súm. 230: proibido pagar em dinheiro)
+│   └── Súm. 276: Irrenunciável (salvo novo emprego) | Súm. 73: JC no aviso tira indenizatórias
+│
+├── <span class="sub">FGTS (Lei 8.036/90)</span> → 8% até dia 20 (Doméstico: 8% + 3,2%) | Súm. 305: incide no AP indenizado!
+│   └── Multas: 40% (s/ JC e indireta) | 20% (culpa recíproca, força maior e distrato)
+│
+└── <span class="sub">EXTINÇÃO (PONTOS-CHAVE)</span>
+    ├── Justa Causa (Art. 482): só Saldo + Férias Vencidas + 1/3 (<span class="warn">sem proporcionais — Súm. 171</span>)
+    ├── Culpa Recíproca (Art. 484 / Súm. 14): 50% AP, 13º e Férias Prop. + Multa 20% FGTS
+    └── Distrato (Art. 484-A): 50% AP indenizado + 50% Multa (20%) + Saque 80% + <span class="warn">SEM Seguro-Desemprego</span>
+      </div>
+
+      <div class="mnemonic-card">
+        <h3>🧠 Mnemônico 01 · Férias Proporcionais na Tabela do Art. 130 CLT ("Regra do 6 em 6")</h3>
+        <p>Comece em <strong>30 dias</strong> e vá subtraindo <span class="mnemonic-pill">- 6 dias</span> a cada faixa de faltas injustificadas:</p>
+        <p><span class="mnemonic-pill">0–5</span> 30 dias &nbsp;|&nbsp; <span class="mnemonic-pill">6–14</span> 24 dias &nbsp;|&nbsp; <span class="mnemonic-pill">15–23</span> 18 dias &nbsp;|&nbsp; <span class="mnemonic-pill">24–32</span> 12 dias &nbsp;|&nbsp; <span class="mnemonic-pill">33+</span> 0 dias</p>
+      </div>
+
+      <div class="mnemonic-card">
+        <h3>🧠 Mnemônico 02 · O que cai pela METADE no Distrato (Art. 484-A) vs. Culpa Recíproca (Súm. 14)</h3>
+        <p><span class="mnemonic-pill">DISTRATO</span> Só caem pela metade <strong>A</strong>viso prévio indenizado + <strong>M</strong>ulta do FGTS (<span class="mnemonic-pill">A · M</span> — 50% AP + 20% FGTS). 13º e Férias Proporcionais são <strong>100% integrais</strong>! Saque = 80%, Seguro = ZERO.</p>
+        <p><span class="mnemonic-pill">CULPA RECÍPROCA</span> Caem pela metade 4 itens: <strong>AP + 13º + Férias Proporcionais + Multa FGTS (20%)</strong>.</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 9. REVISÃO ATIVA ══════════════════════════════ -->
+    <section id="revisao-ativa">
+      <div class="section-label">Parte IX · Treinamento Direcionado</div>
+      <h2>9. Revisão Ativa: Questões de Exame e Discursivas</h2>
+
+      <div class="exercise">
+        <div class="question-header">
+          <span class="badge-banca">FGV · OAB Exame de Ordem</span>
+          <strong>Questão 01 — Intervalo Intrajornada, DSR e Férias</strong>
+        </div>
+        <p>Ana trabalha em jornada de 8 horas diárias e usufrui apenas de 40 minutos de intervalo intrajornada, sem autorização em norma coletiva ou do MTE. Além disso, iniciou suas férias individuais numa sexta-feira, sendo o domingo seu repouso semanal remunerado. À luz da CLT pós-Reforma, assinale a afirmativa correta:</p>
+        <p>A) Ana receberá 1 hora integral como hora extra com natureza salarial pelos intervalos reduzidos, mas o início das férias na sexta-feira foi regular.<br>
+        B) Ana receberá apenas os 20 minutos suprimidos com acréscimo de 50% e natureza indenizatória; além disso, o início das férias na sexta-feira violou o Art. 134, § 3º da CLT por ocorrer no período de dois dias que antecede o DSR.<br>
+        C) Ana não terá direito a qualquer pagamento pelo intervalo, pois gozou mais de 30 minutos.<br>
+        D) O pagamento do intervalo suprimido integrará o cálculo do DSR, 13º salário e férias.</p>
+        <details class="gabarito">
+          <summary>🔍 Ver resposta comentada</summary>
+          <div style="margin-top:10px;">
+            <strong>Gabarito: B.</strong><br>
+            Pelo <strong>Art. 71, § 4º da CLT</strong>, a concessão parcial do intervalo mínimo de 1h implica pagamento de <strong>natureza indenizatória</strong> apenas do período suprimido (20 minutos), com +50%, sem reflexos. E pelo <strong>Art. 134, § 3º da CLT</strong>, é vedado o início das férias no período de 2 dias que antecede feriado ou DSR (sexta antecede domingo em 2 dias!).
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise">
+        <div class="question-header">
+          <span class="badge-banca">CEBRASPE · Julgamento V / F</span>
+          <strong>Questão 02 — Aviso Prévio, FGTS e Justa Causa</strong>
+        </div>
+        <p><strong>Item I:</strong> O aviso prévio proporcional de até 90 dias (Lei nº 12.506/2011) aplica-se tanto à dispensa sem justa causa quanto ao pedido de demissão do empregado com 10 anos de casa.<br>
+        <strong>Item II:</strong> O aviso prévio indenizado, apesar da denominação, sujeita-se à incidência do FGTS (Súmula 305 do TST).<br>
+        <strong>Item III:</strong> O alcoolismo crônico gera dispensa automática por justa causa com base no Art. 482, "f", da CLT, enquanto a prisão preventiva do empregado rescinde o contrato pela alínea "d".</p>
+        <details class="gabarito">
+          <summary>🔍 Ver resposta comentada</summary>
+          <div style="margin-top:10px;">
+            <strong>Gabarito: I - FALSO | II - VERDADEIRO | III - FALSO.</strong><br>
+            • <strong>Item I (Falso):</strong> No pedido de demissão o aviso prévio é sempre de 30 dias; a proporcionalidade só vale na dispensa sem justa causa e rescisão indireta.<br>
+            • <strong>Item II (Verdadeiro):</strong> Literalidade da <strong>Súmula 305 do TST</strong>.<br>
+            • <strong>Item III (Falso):</strong> Alcoolismo é doença (afastamento previdenciário, não justa causa) e prisão cautelar/preventiva apenas suspende o contrato — a justa causa do Art. 482, "d" exige condenação criminal transitada em julgado sem suspensão da pena.
+          </div>
+        </details>
+      </div>
+
+      <div class="exercise">
+        <div class="question-header">
+          <span class="badge-banca">Questão Discursiva · Prova Acadêmica</span>
+          <strong>Questão 03 — Distrato (Art. 484-A) vs. Culpa Recíproca (Art. 484) e Rescisão Indireta</strong>
+        </div>
+        <p><strong>a)</strong> Diferencie as verbas devidas no distrato trabalhista (Art. 484-A CLT) daquelas devidas na culpa recíproca (Art. 484 CLT e Súmula 14 TST).<br>
+        <strong>b)</strong> Em uma ação de rescisão indireta fundada no atraso contumaz de salários e ausência de depósitos do FGTS (Art. 483, "d", CLT), a empresa deposita os salários atrasados na audiência inicial e alega que o empregado continuou trabalhando após ajuizar a ação. A tese patronal prospera?</p>
+        <details class="gabarito">
+          <summary>🔍 Ver resposta comentada</summary>
+          <div style="margin-top:10px;">
+            <strong>Padrão de Resposta:</strong><br>
+            <strong>a)</strong> No <strong>distrato (Art. 484-A)</strong>, são devidos pela metade apenas o aviso prévio indenizado e a multa do FGTS (20%); 13º salário e férias (vencidas e proporcionais + 1/3) são pagos <strong>integralmente</strong>; o saque do FGTS limita-se a <strong>80%</strong> e não há seguro-desemprego. Na <strong>culpa recíproca (Art. 484 e Súmula 14)</strong>, pagam-se pela metade o aviso prévio, o 13º salário e as férias proporcionais (+ 1/3), além da multa de 20% do FGTS, com saque integral do saldo e sem seguro-desemprego.<br>
+            <strong>b)</strong> <strong>Não prospera.</strong> Pela <strong>Súmula 13 do TST</strong>, o só pagamento dos salários atrasados em audiência não ilide a mora capaz de determinar a rescisão indireta. Ademais, na hipótese da alínea "d" do Art. 483 da CLT, o <strong>§ 3º</strong> autoriza expressamente o empregado a permanecer no serviço até a decisão final do processo.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════ 10. FLASHCARDS E CHEAT SHEET FINAL ══════════════════════════════ -->
+    <section id="flashcards-cheatsheet">
+      <div class="section-label">Parte X · Véspera de Prova</div>
+      <h2>10. Flashcards de Memorização Rápida &amp; Cheat Sheet Final</h2>
+
+      <div class="flashcards-grid">
+        <div class="flashcard">
+          <div class="flashcard-q">Qual a pausa do digitador e a do trabalhador em câmara fria?</div>
+          <div class="flashcard-a">Digitador: <strong>10 min a cada 90 min</strong> (Art. 72 / Súm. 346). Câmara fria: <strong>20 min a cada 1h40min</strong> (Art. 253 / Súm. 438). Ambos remunerados!</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">O que acontece ao conceder o DSR após o 7º dia consecutivo?</div>
+          <div class="flashcard-a">Viola o Art. 7º, XV, CF e gera o <strong>pagamento em dobro</strong> do repouso (OJ nº 410 da SBDI-1 do TST).</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Licença-maternidade faz perder o direito às férias pelo Art. 133, II?</div>
+          <div class="flashcard-a"><strong>Não!</strong> A licença-maternidade é protegida pelo Art. 131, II, da CLT e não acarreta perda nem redução das férias.</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Até quando o empregado deve requerer o abono pecuniário de 1/3 das férias?</div>
+          <div class="flashcard-a">Até <strong>15 dias antes</strong> do término do período aquisitivo (Art. 143, § 1º, CLT).</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">O empregado pode renunciar ao aviso prévio dado pelo empregador?</div>
+          <div class="flashcard-a"><strong>Não</strong> (Súmula 276 TST), salvo se comprovar a obtenção de <strong>novo emprego</strong>.</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Incide FGTS sobre o aviso prévio indenizado?</div>
+          <div class="flashcard-a"><strong>Sim!</strong> Súmula 305 do TST (8% incide sobre aviso prévio trabalhado ou indenizado).</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Dispensa por justa causa dá direito a férias proporcionais?</div>
+          <div class="flashcard-a"><strong>Não</strong> (Súmula 171 TST). Só recebe saldo de salário e férias vencidas + 1/3.</div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-q">Em quais alíneas do Art. 483 o empregado pode continuar trabalhando até a sentença?</div>
+          <div class="flashcard-a">Alíneas <strong>"d"</strong> (descumprimento de obrigações contratuais) e <strong>"g"</strong> (redução do trabalho por peça/tarefa) — Art. 483, § 3º, CLT.</div>
+        </div>
+      </div>
+
+      <div class="cheatsheet">
+        <h3 style="margin-top:0;">⚡ Cheat Sheet de 1 Página · Resumo Denso para Véspera de Prova</h3>
+        <ul>
+          <li><strong>Intervalos Intrajornada:</strong> &gt;6h = 1h–2h (ACT/CCT pode reduzir até 30' — Art. 611-A, III); 4h–6h = 15'. Desrespeito (Art. 71, § 4º): só período suprimido + 50%, <strong>natureza indenizatória</strong>. Especiais remunerados: Digitador 10'/90' (Súm. 346); Subsolo 15'/3h (Art. 298); Telefonia 20'/3h (Art. 229); Frigorífico 20'/100' (Súm. 438). Pausa não prevista em lei soma à jornada se acrescida ao final (Súm. 118). Revogado Art. 384 CLT.</li>
+          <li><strong>Interjornada &amp; DSR:</strong> 11h entre jornadas (desrespeito = analogia Art. 71, § 4º); 35h intersemanal; ferroviário 14h. DSR = 24h consecutivas (preferencialmente domingo; escala mensal Art. 67). Após 7º dia = dobro (OJ 410). Faltas justificadas do Art. 473 preservam DSR; HE habituais integram DSR. Domingo/feriado não compensado = dobro + repouso (Súm. 146).</li>
+          <li><strong>Férias:</strong> 30/24/18/12 dias (Art. 130); fração &gt; 14 dias = 1 mês; aviso prévio computa. Perde (Art. 133): &gt; 6m INSS, &gt; 30d licença remunerada (maternidade não perde!) ou paralisação, saída sem readmissão em 60d. Fracionamento em até 3 períodos (1 ≥ 14d, outros ≥ 5d), vedado início nos 2d antes de feriado/DSR. Fora do concessivo = dobro (Art. 137). Terço (Art. 7º, XVII, CF) + Abono 1/3 até 15d antes (Art. 143).</li>
+          <li><strong>Aviso Prévio:</strong> 30d + 3d/ano até 90d (Lei 12.506 — só dispensa s/ JC e indireta). Redução de 2h/dia ou 7d (Art. 488; vedado pagar em dinheiro Súm. 230). Irrenunciável salvo novo emprego (Súm. 276). Justa causa no aviso (exceto abandono) retira indenizatórias (Súm. 73).</li>
+          <li><strong>FGTS:</strong> 8% até dia 20 (Doméstico 8% + 3,2%), incide sobre HE/adicionais (Súm. 63) e aviso prévio indenizado (Súm. 305). Multa: 40% (s/ JC e indireta) ou 20% (culpa recíproca, força maior e distrato). Descumprimento: TR + 0,5% a.m. + multa 5%/10% (Art. 22). Saque-rescisão vs. saque-aniversário (Art. 20-A).</li>
+          <li><strong>Extinção:</strong> <em>Justa Causa</em> (Art. 482 — tentativa na improbidade; prisão cautelar não rescinde; alcoolismo é doença; perda dolosa CRM/CNH): só saldo + vencidas + 1/3 (Súm. 171). <em>Indireta</em> (Art. 483 — mora salarial não ilide em audiência Súm. 13; pode ficar no emprego nas letras "d" e "g"): todas as verbas. <em>Culpa Recíproca</em> (Súm. 14): 50% AP, 13º, férias prop. + 20% FGTS. <em>Distrato</em> (Art. 484-A): 50% AP indenizado, 20% FGTS, saque 80%, 100% 13º/férias, sem seguro-desemprego. <em>PDV/PDI</em> (Tema 152 STF / Art. 477-B): quitação plena via ACT/CCT.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="text-align: center; color: #94a3b8; font-size: 0.9rem;">
+      <p><strong>Portal de Estudos Acadêmicos · Direito do Trabalho I</strong></p>
+      <p>&copy; 2026 - Material Consolidado, Integral e Atualizado com Foco em Provas, OAB e Concursos.</p>
+    </div>
+  </footer>
+
+  <script src="../../portal-core.js"></script>
+</body>
+
+</html>
